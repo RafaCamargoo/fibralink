@@ -268,7 +268,7 @@
 
   /* HERO: luz que segue o mouse/dedo + entrada em cascata */
   .hero{overflow:hidden;isolation:isolate}
-  .hero::before{content:"";position:absolute;inset:-20%;z-index:-1;pointer-events:none;
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
     background:radial-gradient(520px circle at var(--mx,70%) var(--my,30%),rgba(0,200,255,.38),transparent 60%);
     transition:background .2s}
   .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
