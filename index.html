@@ -2,652 +2,1193 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fibralink</title>
-<meta name="description" content="A Internet mais rápida do Rio de Janeiro, agora com Fibralink TV: 99 canais do Watch.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fibralink | Internet 100% fibra óptica + Fibralink TV</title>
+<meta name="description" content="A internet mais rápida do Rio de Janeiro, agora com Fibralink TV: 99 canais do Watch. Internet 1 Giga por R$ 99,90/mês.">
 <link rel="canonical" href="https://lps.fibralink.com.br/fibralink">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Fibralink | Internet 100% fibra óptica + Fibralink TV">
+<meta property="og:title" content="Fibralink | Internet 1 Giga + Fibralink TV">
 <meta property="og:image" content="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/desktop/pages/3623275/seo_cover/1ZcHzPRUa5kWTvmr9bDIHujW.png">
 <link rel="icon" href="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/desktop/pages/3623275/seo_cover/1ZcHzPRUa5kWTvmr9bDIHujW.png">
+<meta name="theme-color" content="#020d3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@1,700&family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@1,700&display=swap" rel="stylesheet">
 
 <!-- Google Tag Manager (mesmo da LP atual) -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TBWKL635');</script>
+<script>document.documentElement.classList.add('js')</script>
 
 <style>
-  /* Cores do design system da LP original (V4 Pages) */
-  :root{
-    --amarelo:#ffd801;
-    --amarelo-hover:#ffe44d;
-    --azul:#0330b2;        /* secondary */
-    --azul-claro:#1e60ca;  /* accent */
-    --azul-escuro:#04247f; /* custom-0 */
-    --azul-texto:#0435ba;  /* custom-2 */
-    --branco:#fff;
-    --img:'https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/';
-  }
-  *,*::before,*::after{box-sizing:border-box}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{margin:0;font-family:"Rubik",Arial,sans-serif;color:var(--branco);background:var(--azul);overflow-x:hidden}
-  img{display:block;max-width:100%;height:auto}
-  p,h1,h2,h3{margin:0}
-  b,strong{font-weight:700}
-  .wrap{width:100%;max-width:384px;margin:0 auto;padding:0 12px}
-  .center{text-align:center}
+/* ==========================================================
+   FIBRALINK · v7
+   Identidade: azul Fibralink, amarelo, Rubik + Montserrat itálica nos botões.
+   Movimento: poucos momentos grandes ligados ao scroll
+   (abertura, hub de fibra, texto que acende, mapa de cobertura, horizonte).
+   ========================================================== */
+:root{
+  --noite:#020d3a;     /* fundo das seções escuras */
+  --marinho:#04247f;   /* custom-0 da LP original */
+  --azul:#0330b2;      /* secondary */
+  --azul-claro:#1e60ca;/* accent */
+  --amarelo:#ffd801;   /* primary */
+  --amarelo-h:#ffe44d;
+  --gelo:#f2f5ff;      /* seções claras */
+  --tinta:#0a1a4f;     /* texto nas seções claras */
+  --cinza:#5b6483;
+  --linha:rgba(255,255,255,.14);
+  --raio:20px;
+  --sans:"Rubik",Arial,sans-serif;
+  --botao:"Montserrat",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:#fff;background:var(--noite);line-height:1.5;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
 
-  /* Botão padrão da LP: Montserrat itálico 700, amarelo, sem arredondamento */
-  .btn{display:flex;align-items:center;justify-content:center;width:100%;max-width:333px;min-height:66px;margin:0 auto;padding:10px 16px;
-    background:var(--amarelo);color:#000;font-family:"Montserrat",Arial,sans-serif;font-style:italic;font-weight:700;font-size:20px;line-height:1.3;
-    text-align:center;text-decoration:none;border:0;border-radius:0;cursor:pointer;transition:transform .5s, background-color .25s}
-  .btn:hover{background:var(--amarelo-hover);transform:translateY(-5px)}
+/* Títulos: escala única para a página toda */
+.t1{font-size:clamp(40px,11vw,76px);line-height:1.02;font-weight:500;letter-spacing:-.025em}
+.t2{font-size:clamp(32px,8.4vw,54px);line-height:1.05;font-weight:600;letter-spacing:-.02em}
+.t3{font-size:clamp(22px,5.6vw,28px);line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.lede{font-size:clamp(17px,4.4vw,20px);line-height:1.45;color:#c9d4ff;max-width:34em}
 
-  /* ============ HERO ============ */
-  .hero{position:relative;background:#062a9e url("https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/8.webp") center/cover no-repeat;padding:40px 0 48px}
-  .hero .logo{width:119px;margin:0 auto 32px}
-  .hero .logo-d{display:none}
-  .hero h1{font-weight:400;font-size:49px;line-height:1.1;text-align:center;text-wrap:balance}
-  .hero h1 b{font-weight:700}
-  .hero .sub{font-size:21px;line-height:1.3;text-align:center;margin:22px auto 0;text-wrap:balance}
-  .hero .preco{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:20px auto 0;padding:10px 14px;background:rgba(4,36,127,.55);border:1px solid rgba(255,255,255,.25);border-radius:10px;font-size:15px;line-height:1.3;text-align:center}
-  .hero .preco b{color:var(--amarelo)}
-  .hero .guy{display:none}
+/* Botão da marca: Montserrat itálico 700 em amarelo */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 26px;border:0;border-radius:14px;
+  background:var(--amarelo);color:#000;font-family:var(--botao);font-style:italic;font-weight:700;font-size:17px;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer;
+  box-shadow:0 14px 32px -12px rgba(255,216,1,.7);transition:background .2s,transform .2s}
+.btn:hover{background:var(--amarelo-h);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-full{width:100%}
+.btn-linha{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.btn-linha:hover{background:rgba(255,255,255,.08)}
 
-  /* Formulário: copiado da referência (formulario-referencia-lp-watch.html) */
-  .card{position:relative;width:100%;max-width:420px;margin:34px auto 0;background:#fff;color:#0d1330;border-radius:24px;padding:28px 24px 24px;
-    font-family:Inter,system-ui,sans-serif;line-height:1.5;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 6px rgba(63,224,255,.12)}
-  .card .flag{position:absolute;top:-14px;left:24px;background:#ffd600;color:#111;font:800 12px Archivo,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
-  .card h3{font-family:Archivo,Inter,sans-serif;font-size:24px;font-weight:900;line-height:1.02;letter-spacing:-.02em;margin-bottom:4px;color:#0d1330}
-  .card .lead{font-size:14px;color:#5b6483;margin-bottom:18px}
-  #lead-form{display:flex;flex-direction:column;gap:12px}
-  .campo:not([hidden]){display:flex;flex-direction:column;gap:5px}
-  .campo label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5b6483}
-  .campo input,.campo select{width:100%;appearance:none;-webkit-appearance:none;padding:12px 14px;border:1.5px solid #e2e6f3;border-radius:12px;font-size:16px;font-family:inherit;color:#0d1330;background:#f7f8fc}
-  .campo select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23374151' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
-  .campo input:focus,.campo select:focus{outline:none;border-color:#1d4dff;background:#fff;box-shadow:0 0 0 4px rgba(29,77,255,.12)}
-  #bairro-outro{margin-top:6px}
-  .tv-opt{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1.5px dashed #c9d2f2;border-radius:14px;cursor:pointer;user-select:none;transition:.15s}
-  .tv-opt input{position:absolute;opacity:0;pointer-events:none}
-  .tv-opt .sw{flex:0 0 42px;height:24px;border-radius:999px;background:#d7dcee;position:relative;transition:.15s}
-  .tv-opt .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:.15s}
-  .tv-opt input:focus-visible + .sw{outline:3px solid rgba(29,77,255,.4);outline-offset:2px}
-  .tv-opt .txt{font-size:14px;line-height:1.3;color:#0d1330}
-  .tv-opt .txt b{display:block}
-  .tv-opt .txt small{color:#5b6483;font-size:12px}
-  .tv-opt.on{border-style:solid;border-color:#1d4dff;background:#eef2ff}
-  .tv-opt.on .sw{background:#1d4dff}
-  .tv-opt.on .sw::after{left:21px}
-  .plano-pill{display:none;font-size:13px;color:#0d1330;background:#eef2ff;border-radius:12px;padding:9px 12px;line-height:1.3}
-  .plano-pill.on{display:block}
-  .plano-pill b{color:#1d4dff}
-  .btn-enviar{margin-top:4px;padding:16px;border:0;border-radius:14px;background:#ffd600;color:#0a0a0a;font:900 15px Archivo,Inter,sans-serif;text-transform:uppercase;letter-spacing:.02em;cursor:pointer;box-shadow:0 10px 24px rgba(255,214,0,.35)}
-  .btn-enviar:hover{background:#ffcc00}
-  .bloco-cliente:not([hidden]){display:flex;flex-direction:column;gap:10px}
-  .texto-cliente{font-size:14px;color:#3b4466}
-  .btn-whatsapp{display:block;text-align:center;padding:14px;border-radius:14px;background:#25d366;color:#fff;font-weight:800;text-decoration:none}
-  .bloco-novo-lead:not([hidden]){display:flex;flex-direction:column;gap:12px}
-  .legal{margin-top:12px;font-size:11px;color:#8a92ad;text-align:center}
+/* ============ ABERTURA ============ */
+.intro{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:var(--noite)}
+.js .intro{display:grid}
+.intro .marca{position:relative;width:150px}
+.intro img{width:150px;opacity:0;transform:scale(.8);animation:introLogo .6s cubic-bezier(.2,.8,.2,1) .7s forwards}
+.intro .ponto{position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #fff;animation:introPonto .75s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes introPonto{0%{transform:scale(.4)}45%{transform:scale(2.6);box-shadow:0 0 0 3px #fff, 0 0 0 7px rgba(255,255,255,0)}70%{transform:scale(2.6);box-shadow:0 0 0 2px #fff, 0 0 0 9px rgba(255,255,255,.9)}100%{transform:scale(1);opacity:0}}
+.intro .fio{position:absolute;left:50%;bottom:-22px;height:3px;width:0;transform:translateX(-50%);border-radius:3px;background:linear-gradient(90deg,transparent,var(--amarelo),transparent);animation:introFio .7s ease-out 1s forwards}
+.intro.sai{animation:introSai .8s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes introLogo{to{opacity:1;transform:none}}
+@keyframes introFio{to{width:190px}}
+@keyframes introSai{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 100% 0);visibility:hidden}}
 
-  /* ============ SELOS ============ */
-  .selos{background:var(--amarelo);color:var(--azul-texto);padding:30px 0;text-align:center;font-size:21px;line-height:1.3;font-weight:700}
-  .selos p + p{margin-top:12px}
+/* ============ MENU EM PÍLULA ============ */
+.nav{position:fixed;z-index:60;top:12px;left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),760px);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-radius:999px;
+  background:rgba(2,13,58,.55);border:1px solid var(--linha);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .3s,top .3s}
+.nav.solid{background:rgba(2,13,58,.88)}
+.nav img{width:66px;height:auto}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px;font-size:15px}
+.nav ul a{text-decoration:none;color:#d6defd;transition:color .2s}
+.nav ul a:hover{color:#fff}
+.nav .btn{min-height:42px;padding:9px 18px;font-size:14.5px;border-radius:999px;box-shadow:none}
 
-  /* ============ PLANOS ============ */
-  .planos{background:var(--azul);padding:22px 0 56px}
-  .planos h2{font-size:49px;line-height:1.1;font-weight:700;text-align:center;text-wrap:balance}
-  .planos-grid{display:grid;gap:42px;margin-top:34px}
-  .plano{position:relative;width:100%;max-width:337px;margin:0 auto}
-  .plano .selo-top{position:absolute;z-index:2;top:-14px;left:50%;transform:translateX(-50%);background:var(--amarelo);color:#000;font-family:"Montserrat",Arial,sans-serif;font-style:italic;font-weight:700;font-size:13px;padding:6px 14px;white-space:nowrap}
-  .pc-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 14px 14px;border-radius:8px;background:linear-gradient(90deg,#1b8fe6 0%,#17c6ef 100%);box-shadow:0 6px 16px rgba(0,0,0,.25)}
-  .pc-top .num{font-size:86px;font-weight:700;line-height:.9;letter-spacing:-3px}
-  .pc-top .lbl{display:flex;flex-direction:column;line-height:1}
-  .pc-top .lbl small{display:inline-block;align-self:flex-start;font-size:17px;font-weight:400;padding:2px 22px 2px 0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25));margin-bottom:6px}
-  .pc-top .lbl span{font-size:22px;font-weight:700;line-height:.95}
-  .pc-tv{margin:0 6px;background:var(--amarelo);color:#000;text-align:center;padding:9px 10px 8px;font-weight:700;font-size:20px;letter-spacing:.02em;line-height:1.1}
-  .pc-tv small{display:block;font-weight:500;font-size:13px;letter-spacing:0;margin-top:3px}
-  .pc-body{margin:0 6px;padding:18px 18px 22px;background:linear-gradient(180deg,#1a4fd6 0%,#0b33b8 100%);border:1.5px solid rgba(255,255,255,.65);border-top:0;border-radius:0 0 10px 10px}
-  .preco-linha{display:flex;align-items:baseline;justify-content:center;gap:6px;white-space:nowrap}
-  .preco-linha .por{font-size:14px;line-height:1;text-transform:uppercase;text-align:right}
-  .preco-linha .val{font-size:40px;font-weight:700;line-height:1}
-  .preco-linha .mes{font-size:16px;text-transform:uppercase}
-  .pc-body .fibra{text-align:center;font-size:19px;font-weight:600;margin:10px 0 14px}
-  .pc-body ul{list-style:none;margin:0;padding:0 0 0 4px;display:grid;gap:9px}
-  .pc-body li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.3}
-  .pc-body li svg{flex:none;margin-top:2px}
-  .pc-body li b{display:block;font-size:19px;margin-top:3px}
-  .pc-body li.tvi{color:var(--amarelo)}
-  .pc-body .add-tv{margin-top:14px;padding:10px 12px;border:1px dashed rgba(255,255,255,.55);font-size:14px;line-height:1.35;text-align:center}
-  .pc-body .add-tv b{color:var(--amarelo)}
-  .plano .btn{margin-top:22px}
-  .plano.destaque .pc-body{border-color:var(--amarelo);border-width:2px}
-  .planos .obs{margin:30px auto 0;max-width:340px;text-align:center;font-size:13px;line-height:1.4;opacity:.85}
+/* ============ HERO ============ */
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:104px 0 56px;
+  background:radial-gradient(120% 70% at 50% 0%,#0b2aa8 0%,#041a6e 45%,var(--noite) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.28;mix-blend-mode:screen;
+  background:url("https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/8.webp") center/cover no-repeat}
+.feixe{position:absolute;z-index:-1;top:-30%;right:-30%;width:70%;height:160%;pointer-events:none;transform:rotate(32deg);
+  background:linear-gradient(90deg,transparent 0%,rgba(0,200,255,.0) 30%,rgba(120,220,255,.32) 48%,rgba(255,216,1,.42) 50%,rgba(120,220,255,.25) 53%,transparent 70%);
+  filter:blur(18px);opacity:0}
+.pronto .feixe{animation:feixe 1.6s cubic-bezier(.2,.7,.2,1) .2s forwards, feixeVai 9s ease-in-out 2s infinite alternate}
+@keyframes feixe{from{opacity:0;transform:rotate(32deg) translateX(40%)}to{opacity:1;transform:rotate(32deg) translateX(0)}}
+@keyframes feixeVai{to{transform:rotate(29deg) translateX(-6%)}}
+.hero-grid{display:grid;gap:26px}
+.hero-copy{text-align:center}
+.selo-novo{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--linha);font-size:13.5px;color:#dfe6ff;margin-bottom:18px}
+.selo-novo b{background:var(--amarelo);color:#000;font-weight:700;font-size:12px;padding:3px 9px;border-radius:999px}
+.hero h1 .w{display:inline-block}
+.js .hero h1 .w{opacity:.12;transform:translateY(.45em)}
+.pronto .hero h1 .w{animation:palavra .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes palavra{60%{opacity:.85}to{opacity:1;transform:none}}
+.hero h1 .fim{font-weight:700}
+.hero .lede{margin:18px auto 0}
+.js .hero .entra{opacity:0;transform:translateY(16px)}
+.pronto .hero .entra{animation:entra .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,.9s)}
+@keyframes entra{to{opacity:1;transform:none}}
 
-  /* ============ FIBRALINK TV ============ */
-  .tv{background:var(--azul-escuro);padding:50px 0 56px}
-  .tv h2{font-size:42px;line-height:1.1;font-weight:700;text-align:center;text-wrap:balance}
-  .tv h2 span{color:var(--amarelo)}
-  .tv .txt{font-size:19px;line-height:1.3;text-align:center;margin-top:16px;text-wrap:balance}
-  .destaques{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
-  .destaques div{background:var(--azul);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 12px}
-  .destaques b{display:block;font-size:22px;line-height:1.1}
-  .destaques span{display:block;font-size:13px;opacity:.8;margin-top:4px}
-  .tv-preco{margin-top:22px;background:var(--amarelo);color:#000;text-align:center;padding:18px 16px}
-  .tv-preco .v{font-size:38px;font-weight:700;line-height:1}
-  .tv-preco .v small{font-size:17px;font-weight:500}
-  .tv-preco p{font-size:15px;line-height:1.35;margin-top:8px}
-  .grade{margin-top:34px}
-  .grade h3{font-size:24px;font-weight:700;text-align:center}
-  .grade .hint{font-size:14px;text-align:center;opacity:.75;margin-top:4px}
-  .tabs{display:flex;gap:8px;overflow-x:auto;margin:16px -12px 12px;padding:0 12px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .tabs::-webkit-scrollbar{display:none}
-  .tab{flex:none;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-family:inherit;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
-  .tab[aria-selected="true"]{background:var(--amarelo);border-color:var(--amarelo);color:#000;font-weight:700}
-  .panel{display:none;flex-wrap:wrap;gap:8px;min-height:110px;align-content:flex-start}
-  .panel.on{display:flex}
-  .ch{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;background:var(--azul);border:1px solid rgba(255,255,255,.18);border-radius:8px;font-size:14px;font-weight:500}
-  .ch i{font-style:normal;font-size:10px;font-weight:700;color:#000;background:var(--amarelo);padding:2px 5px;border-radius:4px}
-  .legenda{font-size:12.5px;opacity:.8;text-align:center;margin-top:14px}
-  .legenda i{font-style:normal;font-size:10px;font-weight:700;color:#000;background:var(--amarelo);padding:2px 5px;border-radius:4px}
-  .tv .btn{margin-top:30px}
+/* Hub de fibra (equivalente ao "chip AI" da referência) */
+.hub{position:relative;width:100%;max-width:520px;margin:0 auto}
+.hub svg{display:block;width:100%;height:auto;overflow:visible}
+.hub .via{fill:none;stroke:rgba(150,180,255,.28);stroke-width:1.4}
+.hub .via-luz{fill:none;stroke:url(#gLuz);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:28 260;stroke-dashoffset:288;opacity:0}
+.pronto .hub .via-luz{opacity:1;animation:luz 3.2s linear infinite;animation-delay:calc(var(--k)*.45s + 1.2s)}
+@keyframes luz{to{stroke-dashoffset:0}}
+.hub .no rect{fill:#0a1a5c;stroke:rgba(180,200,255,.28)}
+.hub .no path,.hub .no circle.ic{fill:none;stroke:#dfe6ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hub .chip rect.base{fill:url(#gChip);stroke:rgba(255,255,255,.35)}
+.hub .chip .halo{fill:rgba(0,200,255,.25);filter:blur(16px)}
+.hub text{font-family:var(--sans);fill:#fff}
+.hub .tv-tag rect{fill:var(--amarelo)}
+.hub .tv-tag text{fill:#000;font-weight:700}
 
-  /* ============ Nº1 ============ */
-  .n1{background:var(--amarelo);color:var(--azul-texto);padding:35px 0 40px;text-align:center}
-  .n1 .t{font-size:21px;font-weight:700}
-  .n1 p.d{font-size:21px;line-height:1.3;margin-top:14px;text-wrap:balance}
+/* Formulário (estrutura da referência, fontes da página) */
+.card{position:relative;width:100%;max-width:420px;margin:0 auto;background:#fff;color:#0d1330;border-radius:24px;padding:28px 22px 20px;
+  box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 0 6px rgba(120,180,255,.14)}
+.card .flag{position:absolute;top:-14px;left:22px;background:var(--amarelo);color:#111;font-weight:700;font-size:13px;padding:6px 13px;border-radius:999px}
+.card h3{font-size:25px;font-weight:700;line-height:1.1;letter-spacing:-.015em;margin-bottom:4px}
+.card .lead{font-size:15px;color:var(--cinza);margin-bottom:18px}
+#lead-form{display:flex;flex-direction:column;gap:13px}
+.campo:not([hidden]){display:flex;flex-direction:column;gap:6px}
+.campo label{font-size:13px;font-weight:600;color:#3b4466}
+.campo input,.campo select{width:100%;appearance:none;-webkit-appearance:none;height:50px;padding:0 14px;border:1.5px solid #e2e6f3;border-radius:12px;font:400 16px var(--sans);color:#0d1330;background:#f7f8fc;transition:border-color .2s,box-shadow .2s,background .2s}
+.campo select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23374151' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.campo input::placeholder{color:#8a92ad}
+.campo input:focus,.campo select:focus{outline:none;border-color:#1d4dff;background:#fff;box-shadow:0 0 0 4px rgba(29,77,255,.12)}
+#bairro-outro{margin-top:6px}
+.tv-opt{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1.5px dashed #c9d2f2;border-radius:14px;cursor:pointer;user-select:none;transition:background .2s,border-color .2s}
+.tv-opt input{position:absolute;opacity:0;pointer-events:none}
+.tv-opt .sw{flex:0 0 42px;height:24px;border-radius:999px;background:#d7dcee;position:relative;transition:background .2s}
+.tv-opt .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .2s}
+.tv-opt input:focus-visible + .sw{outline:3px solid rgba(29,77,255,.45);outline-offset:2px}
+.tv-opt .txt{font-size:14.5px;line-height:1.3;color:#0d1330}
+.tv-opt .txt b{display:block;font-weight:600}
+.tv-opt .txt small{color:var(--cinza);font-size:12.5px}
+.tv-opt.on{border-style:solid;border-color:#1d4dff;background:#eef2ff}
+.tv-opt.on .sw{background:#1d4dff}
+.tv-opt.on .sw::after{left:21px}
+.plano-pill{display:none;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:#0d1330;background:#eef2ff;border-radius:12px;padding:10px 12px;line-height:1.3}
+.plano-pill.on{display:flex}
+.plano-pill b{color:#1d4dff;font-weight:600}
+.plano-pill button{border:0;background:none;color:#1d4dff;font-size:13px;text-decoration:underline;cursor:pointer;padding:0}
+.btn-enviar{margin-top:2px;min-height:56px;padding:14px;border:0;border-radius:14px;background:var(--amarelo);color:#000;font-family:var(--botao);font-style:italic;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 10px 24px rgba(255,214,0,.35);transition:background .2s}
+.btn-enviar:hover{background:var(--amarelo-h)}
+.bloco-cliente:not([hidden]){display:flex;flex-direction:column;gap:10px}
+.texto-cliente{font-size:15px;color:#3b4466}
+.btn-whatsapp{display:block;text-align:center;padding:15px;border-radius:14px;background:#25d366;color:#fff;font-weight:600;text-decoration:none}
+.bloco-novo-lead:not([hidden]){display:flex;flex-direction:column;gap:13px}
+.legal{margin-top:12px;font-size:12px;color:#8a92ad;text-align:center}
 
-  /* ============ BENEFÍCIOS ============ */
-  .beneficios{background:var(--azul-claro);padding:38px 0 60px}
-  .beneficios .wrap{padding-left:50px;padding-right:30px}
-  .beneficios h2{font-size:35px;line-height:1.1;font-weight:400}
-  .beneficios h2 span{font-weight:600}
-  .beneficios h2 b{display:block}
-  .ben{margin-top:36px}
-  .ben img{width:71px;height:71px}
-  .ben p{font-size:22px;line-height:1.15;margin-top:22px;max-width:250px}
+/* Janela do formulário (abre pelos botões da página) */
+dialog.janela{width:min(100% - 20px,460px);max-height:calc(100dvh - 20px);padding:22px 0 0;border:0;background:transparent;overflow:visible}
+dialog.janela::backdrop{background:rgba(2,8,35,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+dialog.janela[open]{animation:janela .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes janela{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.janela .fechar{position:absolute;top:-8px;right:4px;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#0d1330;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.janela .rolagem{max-height:calc(100dvh - 60px);overflow:auto;padding:14px 0 8px;border-radius:24px}
+.janela .card{box-shadow:none}
 
-  /* ============ DEPOIMENTOS ============ */
-  .depo{background:#0d3cc0 url("https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/32.png") center/cover no-repeat;padding:38px 0 30px;overflow:hidden}
-  .depo h2{font-size:35px;line-height:1.1;font-weight:700;padding:0 21px}
-  .depo-list{margin-top:22px}
-  .depo-list img{width:calc(100% + 30px);max-width:none;margin-left:-18px}
+/* ============ SELOS ============ */
+.selos{background:var(--amarelo);color:var(--tinta)}
+.selos ul{list-style:none;margin:0 auto;padding:16px 18px;max-width:1120px;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;font-weight:600;font-size:15px;line-height:1.25}
+.selos li{display:flex;align-items:center;gap:9px}
+.selos li:last-child{grid-column:1/-1;justify-content:center}
+.selos svg{flex:none}
 
-  /* ============ MESH ============ */
-  .mesh{background:var(--azul);padding:44px 0 50px}
-  .mesh h2{font-size:33px;line-height:1.2;font-weight:700;text-align:center;text-wrap:balance}
-  .mesh img{width:326px;margin:30px auto 0}
-  .mesh .txt{font-size:17px;line-height:1.3;margin:30px 8px 0}
-  .mesh .txt p + p{margin-top:20px}
-  .mesh .btn{margin-top:36px}
+/* ============ TEXTO QUE ACENDE (Nº1) ============ */
+.acende{background:var(--gelo);color:var(--tinta);padding:84px 0 90px}
+.acende .rotulo{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--azul);margin-bottom:22px}
+.acende .rotulo svg{flex:none}
+.acende p.frase{font-size:clamp(30px,8.2vw,58px);line-height:1.12;font-weight:500;letter-spacing:-.02em;max-width:17em}
+.acende p.frase .w{color:var(--tinta);transition:color .25s}
+.js .acende p.frase .w{color:rgba(10,26,79,.14)}
+.js .acende p.frase .w.on{color:var(--tinta)}
+.js .acende p.frase .w.on.dest{color:var(--azul)}
+.acende .fonte{margin-top:22px;font-size:14.5px;color:var(--cinza)}
 
-  /* ============ EMPRESARIAL ============ */
-  .emp{background:var(--azul);padding:48px 0 50px}
-  .emp h2{font-size:32px;line-height:1.2;font-weight:400;color:var(--amarelo);text-align:center;text-wrap:balance}
-  .emp img{width:279px;margin:30px auto 0}
-  .emp .txt{font-size:15px;line-height:1.3;margin:30px 11px 0}
-  .emp .txt p + p{margin-top:16px}
-  .emp .btn{margin-top:30px;max-width:347px}
+/* ============ PLANOS ============ */
+.planos{background:linear-gradient(180deg,var(--azul) 0%,#0428a0 100%);padding:80px 0 84px;overflow:hidden}
+.planos .topo{max-width:640px;margin:0 auto 40px;text-align:center}
+.planos .topo .lede{margin:14px auto 0}
+.planos-grid{display:grid;gap:44px;max-width:780px;margin:0 auto;perspective:1100px}
+.plano{position:relative;width:100%;max-width:350px;margin:0 auto}
+.tilt{position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tilt.on{transition:transform .08s linear}
+.tilt .reflexo{position:absolute;inset:0;z-index:5;pointer-events:none;border-radius:12px;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.26),transparent 45%)}
+.tilt.on .reflexo{opacity:1}
+.plano .selo-top{position:absolute;z-index:6;top:-14px;left:50%;transform:translateX(-50%);background:var(--amarelo);color:#000;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.pc-top{display:flex;align-items:center;justify-content:center;gap:10px;padding:18px 14px 14px;border-radius:10px;background:linear-gradient(90deg,#1b8fe6 0%,#17c6ef 100%);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.pc-top .num{font-size:84px;font-weight:700;line-height:.9;letter-spacing:-3px}
+.pc-top .lbl{display:flex;flex-direction:column;line-height:1}
+.pc-top .lbl small{font-size:17px;font-weight:400;margin-bottom:6px}
+.pc-top .lbl span{font-size:22px;font-weight:700;line-height:.95}
+.pc-tv{margin:0 6px;background:var(--amarelo);color:#000;text-align:center;padding:9px 10px 8px;font-weight:700;font-size:19px;line-height:1.1}
+.pc-tv small{display:block;font-weight:500;font-size:13px;margin-top:3px}
+.pc-body{margin:0 6px;padding:20px 20px 22px;background:linear-gradient(180deg,#1a4fd6 0%,#0b33b8 100%);border:1.5px solid rgba(255,255,255,.6);border-top:0;border-radius:0 0 12px 12px}
+.plano.destaque .pc-body{border-color:var(--amarelo);border-width:2px}
+.preco-linha{display:flex;align-items:baseline;justify-content:center;gap:6px;white-space:nowrap}
+.preco-linha .por{font-size:13px;line-height:1.05;text-align:right;color:#d6e0ff}
+.preco-linha .val{font-size:clamp(36px,10vw,42px);font-weight:700;line-height:1}
+.preco-linha .mes{font-size:16px;color:#d6e0ff}
+.pc-body .fibra{text-align:center;font-size:17px;font-weight:500;margin:10px 0 16px;color:#e6ecff}
+.pc-body ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pc-body li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.3}
+.pc-body li svg{flex:none;margin-top:2px}
+.pc-body li b{font-weight:600}
+.pc-body li.tvi{color:var(--amarelo)}
+.pc-body .add-tv{margin-top:16px;padding:10px 12px;border:1px dashed rgba(255,255,255,.5);border-radius:10px;font-size:14px;line-height:1.35;text-align:center}
+.pc-body .add-tv b{color:var(--amarelo);font-weight:600}
+.plano .btn{width:100%;margin-top:20px}
+.planos .obs{margin:34px auto 0;max-width:520px;text-align:center;font-size:13.5px;line-height:1.45;color:#c9d4ff}
 
-  /* ============ APP ============ */
-  .app{background:var(--azul);padding:46px 0 56px}
-  .app h2{font-size:34px;line-height:1.2;font-weight:400;color:var(--amarelo);text-align:center;text-wrap:balance}
-  .app .foto{width:319px;margin:28px auto 0}
-  .app .intro{font-size:17px;line-height:1.3;margin:30px 32px 0}
-  .app .intro b{display:block;margin-top:18px}
-  .app ul{list-style:none;margin:24px 0 0;padding:0 0 0 0;display:grid;gap:24px}
-  .app li{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.35}
-  .app li img{width:55px;height:55px;flex:none}
-  .app li b{color:var(--amarelo);font-weight:600}
-  .lojas{display:flex;align-items:center;gap:20px;margin-top:30px;padding-left:8px}
-  .lojas img{width:108px}
-  .lojas p{font-size:17px;line-height:1.5;font-weight:300}
-  .lojas p b{font-weight:600}
+/* ============ FIBRALINK TV ============ */
+.tv{position:relative;background:var(--noite);padding:88px 0 90px;overflow:hidden;isolation:isolate}
+.tv::before{content:"";position:absolute;z-index:-1;left:50%;top:-180px;width:900px;height:520px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(30,96,202,.45),transparent);pointer-events:none}
+.tv .topo{max-width:680px;margin:0 auto;text-align:center}
+.tv .topo .lede{margin:16px auto 0}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:34px auto 0;max-width:900px}
+.bento div{position:relative;overflow:hidden;padding:18px 16px;border-radius:16px;background:linear-gradient(160deg,#0c2275,#08174f);border:1px solid var(--linha)}
+.bento div::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,216,1,.35),transparent)}
+.bento b{display:block;font-size:22px;font-weight:600;line-height:1.1}
+.bento span{display:block;font-size:13.5px;color:#a9b8ea;margin-top:6px}
+.marquee{margin:26px -18px 0;display:grid;gap:10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq-row{display:flex;width:max-content;gap:10px;animation:correr 46s linear infinite}
+.mq-row.rev{animation-direction:reverse;animation-duration:52s}
+.marquee:hover .mq-row{animation-play-state:paused}
+.mq-row span{flex:none;padding:9px 16px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;background:rgba(255,255,255,.06);border:1px solid var(--linha)}
+@keyframes correr{to{transform:translateX(-50%)}}
+.tv-preco{display:grid;gap:8px;margin:28px auto 0;max-width:900px;padding:22px 20px;border-radius:18px;background:var(--amarelo);color:#000;text-align:center}
+.tv-preco .v{font-size:40px;font-weight:700;line-height:1}
+.tv-preco .v small{font-size:17px;font-weight:500}
+.tv-preco p{font-size:15.5px;line-height:1.4}
+.grade{max-width:900px;margin:40px auto 0}
+.grade h3{text-align:center}
+.grade .hint{text-align:center;font-size:14.5px;color:#a9b8ea;margin-top:4px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:18px -18px 14px;padding:0 18px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:14.5px;padding:9px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.tab[aria-selected="true"]{background:#fff;border-color:#fff;color:var(--tinta);font-weight:600}
+.panel{display:none;flex-wrap:wrap;gap:8px;min-height:120px;align-content:flex-start}
+.panel.on{display:flex}
+.ch{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:#0a1c63;border:1px solid var(--linha);border-radius:10px;font-size:14.5px}
+.ch i{font-style:normal;font-size:10.5px;font-weight:700;color:#000;background:var(--amarelo);padding:2px 5px;border-radius:4px}
+.legenda{font-size:13px;color:#a9b8ea;text-align:center;margin-top:16px}
+.legenda i{font-style:normal;font-size:10.5px;font-weight:700;color:#000;background:var(--amarelo);padding:2px 5px;border-radius:4px}
+.tv .acao{text-align:center;margin-top:34px}
 
-  /* ============ RODAPÉ ============ */
-  .rod1{background:#0d3cc0 url("https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/32.png") center/cover no-repeat;padding:40px 0;text-align:center}
-  .rod1 h2{font-size:13px;line-height:1.4;font-weight:700}
-  .rod2{background:var(--azul-escuro);padding:40px 0;text-align:center;font-size:13px;line-height:1.4}
+/* ============ COBERTURA (momento do "globo") ============ */
+.cobertura{position:relative;background:var(--noite);padding:80px 0 0;overflow:hidden;isolation:isolate}
+.cobertura .topo{position:relative;z-index:2;max-width:640px;margin:0 auto;text-align:center}
+.cobertura .topo .lede{margin:16px auto 0}
+.cidades{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 0;padding:0}
+.cidades li{padding:8px 14px;border-radius:999px;border:1px solid var(--linha);font-size:14.5px;color:#dfe6ff;transition:background .4s,color .4s,border-color .4s}
+.cidades li.on{background:var(--amarelo);border-color:var(--amarelo);color:#000;font-weight:600}
+.cobertura .acao{text-align:center;margin-top:26px}
+.palco{position:relative;height:380px;margin-top:10px}
+.palco canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%)}
 
-  /* ============ DESKTOP ============ */
-  @media (min-width:900px){
-    .wrap{max-width:980px;padding:0 10px}
-    .hero{padding:34px 0 60px}
-    .hero .wrap{display:grid;grid-template-columns:600px 1fr;grid-template-areas:"logo logo" "copy guy" "form guy";column-gap:20px}
-    .hero .logo{grid-area:logo;width:138px;margin:0 0 20px}
-    .hero .logo-m{display:none}.hero .logo-d{display:block}
-    .hero .copy{grid-area:copy}
-    .hero h1{font-size:61px;text-align:left}
-    .hero .sub{font-size:20px;text-align:left;margin-left:0;max-width:410px}
-    .hero .preco{justify-content:flex-start;max-width:520px;margin-left:0}
-    .hero .card{grid-area:form;margin:34px 0 0;max-width:420px}
-    .hero .guy{display:block;grid-area:guy;align-self:end;width:640px;max-width:none;margin:0 -160px -60px -60px}
-    .selos{padding:24px 0}
-    .selos .wrap{display:flex;justify-content:center;gap:80px}
-    .selos p + p{margin-top:0}
-    .planos h2{font-size:48px;max-width:460px;margin:0 auto}
-    .planos-grid{grid-template-columns:repeat(2,348px);justify-content:center;gap:40px}
-    .tv .wrap{max-width:860px}
-    .destaques{grid-template-columns:repeat(4,1fr)}
-    .tv-preco{display:flex;align-items:center;justify-content:center;gap:28px;text-align:left}
-    .tv-preco p{margin-top:0;max-width:430px}
-    .tabs{justify-content:center;flex-wrap:wrap;overflow:visible;margin:16px 0 14px;padding:0}
-    .panel{justify-content:center}
-    .beneficios .wrap{display:grid;grid-template-columns:420px 1fr 1fr;column-gap:40px;padding:0 10px}
-    .beneficios h2{font-size:50px;grid-row:span 2;align-self:start;margin-top:40px}
-    .depo .wrap{max-width:980px}
-    .depo h2{font-size:50px;text-align:center}
-    .depo-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
-    .depo-list img{width:100%;margin:0}
-    .mesh .wrap,.emp .wrap,.app .wrap{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;align-items:center}
-    .mesh img{grid-row:span 4;width:420px;margin:0}
-    .mesh h2{font-size:39px}
-    .mesh .btn,.emp .btn{margin-left:0}
-    .emp h2,.app h2{text-align:left;font-size:42px}
-    .emp img{grid-column:2;grid-row:1 / span 4;width:383px;margin:0 auto}
-    .emp h2,.emp .txt,.emp .btn{grid-column:1}
-    .emp .txt{margin:24px 0 0;font-size:20px}
-    .app .foto{grid-row:1 / span 6;width:384px;margin:0}
-    .app .intro{margin:24px 0 0}
-    .app .lojas{padding-left:0}
-  }
+/* ============ VELOCIDADE (mesh + benefícios) ============ */
+.vel{background:var(--azul-claro);padding:84px 0}
+.vel .topo{max-width:640px;margin-bottom:34px}
+.vel .topo .lede{color:#e3eaff;margin-top:14px}
+.vel-grid{display:grid;gap:12px}
+.vel .grande{position:relative;overflow:hidden;border-radius:var(--raio);background:linear-gradient(160deg,#2a72e0,#1550bf);padding:24px 22px 0;border:1px solid rgba(255,255,255,.2)}
+.vel .grande p{font-size:16.5px;line-height:1.5;color:#eaf0ff;max-width:30em}
+.vel .grande img{width:min(100%,380px);margin:18px auto 0}
+.vel .peq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vel .peq div{border-radius:var(--raio);background:rgba(2,13,58,.22);border:1px solid rgba(255,255,255,.18);padding:18px 16px}
+.vel .peq img{width:46px;height:46px}
+.vel .peq p{font-size:15px;line-height:1.35;margin-top:14px}
 
-  /* =====================================================
-     ANIMAÇÕES E INTERAÇÕES (v3)
-     ===================================================== */
-  /* Barra de progresso de leitura */
-  .progress{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--amarelo),#fff3a0);z-index:999;pointer-events:none;box-shadow:0 0 12px rgba(255,216,1,.7)}
+/* ============ DEPOIMENTOS ============ */
+.depo{background:var(--gelo);color:var(--tinta);padding:84px 0}
+.depo .topo{margin-bottom:30px}
+.depo-grid{display:grid;gap:12px}
+.depo figure{margin:0;padding:22px 22px 20px;border-radius:var(--raio);background:#fff;border:1px solid #e1e7fb}
+.depo .estrelas{color:#f5b301;letter-spacing:2px;font-size:16px}
+.depo blockquote{margin:10px 0 16px;font-size:18px;line-height:1.45;font-weight:500}
+.depo figcaption{font-size:14.5px;color:var(--cinza)}
 
-  /* Revelar ao rolar (só com JS ativo, pra nunca esconder conteúdo) */
-  .js .rv{opacity:0;transform:translate3d(0,36px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);will-change:opacity,transform}
-  .js .rv.rv-l{transform:translate3d(-60px,0,0)}
-  .js .rv.rv-r{transform:translate3d(60px,0,0)}
-  .js .rv.rv-z{transform:scale(.86)}
-  .js .rv.rv-up{transform:translate3d(0,70px,0) rotate(-2deg)}
-  .js .rv.in{opacity:1;transform:none}
+/* ============ APP ============ */
+.app{background:var(--azul);padding:84px 0}
+.app-grid{display:grid;gap:30px;align-items:center}
+.app .foto{width:min(100%,330px);margin:0 auto}
+.app .lede{color:#dfe6ff;margin-top:14px}
+.app ul{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px}
+.app li{display:flex;gap:14px;align-items:center;font-size:15.5px;line-height:1.4;color:#e6ecff}
+.app li img{width:50px;height:50px;flex:none}
+.app li b{display:block;color:#fff;font-weight:600}
+.lojas{display:flex;align-items:center;gap:16px;margin-top:26px}
+.lojas img{width:96px}
+.lojas p{font-size:15px;color:#dfe6ff}
 
-  /* HERO: luz que segue o mouse/dedo + entrada em cascata */
-  .hero{overflow:hidden;isolation:isolate}
-  .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-    background:radial-gradient(520px circle at var(--mx,70%) var(--my,30%),rgba(0,200,255,.38),transparent 60%);
-    transition:background .2s}
-  .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-    background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
-    background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 80%);
-    animation:grade 14s linear infinite}
-  @keyframes grade{to{background-position:0 48px,48px 0}}
-  .hero .logo{animation:flutuar 4s ease-in-out infinite}
-  @keyframes flutuar{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
-  .hero h1 .w{display:inline-block;opacity:0;transform:translateY(.6em) rotate(4deg);filter:blur(6px);animation:palavra .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms + .15s)}
-  @keyframes palavra{to{opacity:1;transform:none;filter:none}}
-  .hero h1 b{position:relative;display:inline-block}
-  .hero h1 b::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.09em;background:var(--amarelo);transform:scaleX(0);transform-origin:0 50%;animation:sublinha .9s cubic-bezier(.2,.8,.2,1) 1.3s forwards}
-  @keyframes sublinha{to{transform:scaleX(1)}}
-  .hero .preco{position:relative;overflow:hidden}
-  .hero .preco::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);animation:varrer 3.6s ease-in-out 2s infinite}
-  .hero .card{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
-  .hero .card:focus-within{transform:translateY(-6px) scale(1.015);box-shadow:0 35px 80px rgba(0,0,0,.55),0 0 0 4px rgba(255,216,1,.55)}
-  .hero .guy{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+/* ============ EMPRESAS ============ */
+.empresas{background:var(--azul);padding:0 0 84px}
+.emp-box{display:grid;gap:18px;align-items:center;padding:24px 22px;border-radius:var(--raio);background:linear-gradient(140deg,#0a2a9e,#061c73);border:1px solid var(--linha)}
+.emp-box img{width:110px;border-radius:14px}
+.emp-box p{color:#c9d4ff;margin-top:6px;font-size:15.5px}
 
-  /* Botões: brilho passando + efeito magnético no desktop */
-  .btn{position:relative;overflow:hidden;isolation:isolate;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-  .btn::after{content:"";position:absolute;inset:0;z-index:-1;width:45%;left:-70%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:varrer 3.2s ease-in-out infinite}
-  @keyframes varrer{0%{left:-70%}55%,100%{left:130%}}
-  .btn:active{transform:scale(.97)}
+/* ============ HORIZONTE (chamada final) ============ */
+.horizonte{position:relative;overflow:hidden;isolation:isolate;background:var(--noite);padding:110px 0 190px;text-align:center}
+.horizonte .sol{position:absolute;z-index:-1;left:50%;bottom:-62vw;width:180vw;height:120vw;border-radius:50%;
+  transform:translate(-50%,var(--sobe,30%));
+  background:radial-gradient(closest-side,#fffbe0 0%,#ffe766 22%,#ffd801 38%,#1e60ca 62%,rgba(3,48,178,0) 80%);
+  filter:blur(6px);opacity:var(--brilho,.4)}
+.horizonte .lede{margin:16px auto 0}
+.horizonte .acao{margin-top:30px}
 
-  /* Selos: contador */
-  .selos p{will-change:transform}
+/* ============ RODAPÉ ============ */
+footer{background:#010824;padding:34px 0 110px;text-align:center;font-size:13.5px;color:#8d97c4}
+footer img{width:96px;margin:0 auto 14px}
+footer .t{color:#dfe6ff;font-weight:600;margin-bottom:4px}
 
-  /* Planos: tilt 3D + reflexo + borda animada no destaque */
-  .planos{overflow:hidden}
-  .planos-grid{perspective:1100px}
-  .plano .tilt{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);position:relative}
-  .plano .tilt.on{transition:transform .08s linear}
-  .plano .glare{position:absolute;inset:0;z-index:5;pointer-events:none;border-radius:10px;opacity:0;transition:opacity .4s;
-    background:radial-gradient(400px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.28),transparent 45%)}
-  .plano .tilt.on .glare{opacity:1}
-  .plano.destaque .pc-body{position:relative;border-color:transparent}
-  .plano.destaque::before{content:"";position:absolute;z-index:0;left:2px;right:2px;top:40px;bottom:84px;border-radius:14px;
-    background:conic-gradient(from var(--ang,0deg),var(--amarelo),#00c8f2,#fff,var(--amarelo));filter:blur(14px);opacity:.75;animation:girar 4s linear infinite}
-  .plano.destaque > *{position:relative;z-index:1}
-  .plano.destaque .selo-top{position:absolute;z-index:3;animation:pulsar 2s ease-in-out infinite}
-  @property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
-  @keyframes girar{to{--ang:360deg}}
-  @keyframes pulsar{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.08)}}
-  .pc-top .num{display:inline-block;background:linear-gradient(180deg,#fff 55%,#d7f6ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
-  .pc-body li{transition:transform .3s}
-  .pc-body li:hover{transform:translateX(6px)}
-  .pc-tv{position:relative;overflow:hidden}
-  .pc-tv::after{content:"";position:absolute;top:0;bottom:0;width:35%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);animation:varrer 2.8s ease-in-out .6s infinite}
+/* ============ BARRA FIXA NO CELULAR ============ */
+.barra{position:fixed;z-index:55;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;padding:10px 10px 10px 16px;border-radius:18px;
+  background:rgba(2,13,58,.9);border:1px solid var(--linha);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.barra.on{transform:none}
+.barra .txt{flex:1;min-width:0;font-size:13px;line-height:1.25;color:#c9d4ff}
+.barra .txt b{display:block;color:#fff;font-size:15px;font-weight:600}
+.barra .btn{min-height:46px;padding:10px 16px;font-size:14.5px;flex:none}
 
-  /* Fibralink TV: holofote do mouse + faixas de canais correndo */
-  .tv{position:relative;overflow:hidden;isolation:isolate}
-  .tv::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-    background:radial-gradient(600px circle at var(--mx,50%) var(--my,20%),rgba(255,216,1,.16),transparent 55%)}
-  .marquee{margin:28px -12px 0;display:grid;gap:10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-  .mq-row{display:flex;width:max-content;gap:10px;animation:correr 38s linear infinite}
-  .mq-row.rev{animation-direction:reverse;animation-duration:44s}
-  .marquee:hover .mq-row{animation-play-state:paused}
-  .mq-row span{flex:none;padding:9px 16px;border-radius:999px;font-size:15px;font-weight:600;white-space:nowrap;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);transition:background .25s,color .25s,transform .25s}
-  .mq-row span:hover{background:var(--amarelo);color:#000;transform:scale(1.08)}
-  @keyframes correr{to{transform:translateX(-50%)}}
-  .destaques div{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
-  .destaques div:hover{transform:translateY(-6px);border-color:var(--amarelo);box-shadow:0 16px 30px rgba(0,0,0,.35)}
-  .tv-preco{position:relative;overflow:hidden}
-  .tv-preco::after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);animation:varrer 3.4s ease-in-out 1s infinite}
-  .tab{transition:background .25s,color .25s,transform .25s}
-  .tab:hover{transform:translateY(-2px)}
-  .panel.on .ch{animation:chip .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*35ms)}
-  @keyframes chip{from{opacity:0;transform:translateY(10px) scale(.9)}}
-  .ch{transition:background .25s,transform .25s}
-  .ch:hover{background:var(--azul-claro);transform:translateY(-2px)}
+/* ============ DESKTOP ============ */
+@media (min-width:900px){
+  .wrap{padding:0 32px}
+  .nav ul{display:flex}
+  .hero{padding:140px 0 90px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;grid-template-areas:"copy form" "hub form";column-gap:56px;row-gap:34px;align-items:start}
+  .hero-copy{grid-area:copy;text-align:left}
+  .hero .lede{margin-left:0}
+  .hub{grid-area:hub;margin:0;max-width:430px}
+  .hero .card{grid-area:form;margin:8px 0 0;max-width:420px;justify-self:end}
+  .selos ul{grid-template-columns:repeat(3,auto);justify-content:center;gap:56px}
+  .selos li:last-child{grid-column:auto}
+  .acende{padding:130px 0 140px}
+  .planos-grid{grid-template-columns:repeat(2,350px);justify-content:center;gap:44px}
+  .bento{grid-template-columns:repeat(4,1fr)}
+  .tv-preco{grid-template-columns:auto 1fr;align-items:center;gap:28px;text-align:left;padding:24px 30px}
+  .tabs{justify-content:center;flex-wrap:wrap;overflow:visible;margin:18px 0 16px;padding:0}
+  .panel{justify-content:center}
+  .palco{height:520px}
+  .vel-grid{grid-template-columns:1.15fr 1fr}
+  .vel .grande{display:flex;flex-direction:column;justify-content:space-between}
+  .depo-grid{grid-template-columns:repeat(3,1fr)}
+  .app-grid{grid-template-columns:1fr 1fr;gap:56px}
+  .app .foto{margin:0}
+  .emp-box{grid-template-columns:auto 1fr auto;padding:24px 28px}
+  .horizonte{padding:150px 0 260px}
+  .horizonte .sol{bottom:-50vw;width:130vw;height:80vw}
+  .barra{display:none}
+  footer{padding-bottom:40px}
+}
 
-  /* Nº1: troféu de brilho */
-  .n1{position:relative;overflow:hidden}
-  .n1 .t{display:inline-block;animation:pulsar2 2.4s ease-in-out infinite}
-  @keyframes pulsar2{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
 
-  /* Benefícios: ícones flutuando e reagindo */
-  .ben img{animation:flutuar 3.4s ease-in-out infinite;animation-delay:calc(var(--i,0)*.4s);transition:filter .3s}
-  .ben:hover img{filter:drop-shadow(0 0 14px rgba(255,255,255,.75))}
-  .ben p{transition:transform .3s}
-  .ben:hover p{transform:translateX(6px)}
+/* ============ v8: HERO CENTRAL + ONDA ============ */
+.hero{padding:132px 0 40px;background:radial-gradient(90% 60% at 50% -10%,#123bc4 0%,#061f86 38%,var(--noite) 78%)}
+.hero::before{opacity:.16}
+.hero-c{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero h1{max-width:13.5em}
+.hero .lede{margin:20px auto 0;max-width:36em}
+.selo-novo{text-decoration:none;transition:background .2s}
+.selo-novo:hover{background:rgba(255,255,255,.14)}
+.hero-acoes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 22px;margin-top:30px}
+.btn-texto{display:inline-flex;align-items:center;min-height:56px;padding:0 6px;color:#fff;font-weight:500;font-size:17px;text-decoration:none;border-bottom:1.5px solid transparent;transition:border-color .2s}
+.btn-texto:hover{border-color:rgba(255,255,255,.6)}
+.hero-trust{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;font-size:14.5px;color:#c9d4ff}
+.hero-trust li{display:flex;align-items:center;gap:8px;padding:0 16px}
+.hero-trust li + li{border-left:1px solid var(--linha)}
+.hero-trust svg{color:var(--amarelo)}
+.onda-faixa{display:flex;align-items:center;gap:22px;padding:22px 18px;background:linear-gradient(180deg,transparent,rgba(2,13,58,.85) 45%)}
+.onda-faixa p{flex:none;font-size:13px;line-height:1.25;color:#a9b8ea;max-width:6.5em}
+.onda-canais{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.onda-canais .mq-row{gap:34px;animation-duration:40s}
+.onda-canais .mq-row span{background:none;border:0;padding:0;border-radius:0}
+.onda-canais span{flex:none;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#fff;white-space:nowrap;opacity:.9}
+@media (max-width:640px){.hero-trust{gap:10px 18px;margin-top:30px}.hero-trust li{padding:0;font-size:14px}.hero-trust li + li{border-left:0}}
+@media (min-width:900px){
+  .hero{padding:170px 0 50px}
+  .hero-acoes .btn{min-width:240px}
+  .onda-faixa{padding:26px 32px;gap:40px}
+  .onda-faixa p{font-size:14px}
+}
 
-  /* Depoimentos e imagens: hover */
-  .depo-list img{transition:transform .4s cubic-bezier(.2,.7,.2,1),filter .4s}
-  .depo-list img:hover{transform:scale(1.03) rotate(-.6deg);filter:drop-shadow(0 18px 28px rgba(0,0,0,.35))}
-  .mesh img,.emp img,.app .foto{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-  .mesh img{animation:flutuar 4.5s ease-in-out infinite}
-  .app li img{transition:transform .35s}
-  .app li:hover img{transform:rotate(-8deg) scale(1.1)}
+/* ============ v9: pesos no título + ondas atrás do hero ============ */
+.hero{padding-bottom:0}
+.hero h1{font-weight:300}
+.hero h1 .fino{font-weight:300}
+.hero h1 .grosso{font-weight:700}
+.hero h1 .fim{font-weight:800;white-space:nowrap}
+.hero #onda{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.12;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 82%,transparent 100%)}
+.hero .onda-faixa{position:relative;margin-top:64px;background:linear-gradient(180deg,transparent,rgba(2,13,58,.6))}
+@media (min-width:900px){.hero .onda-faixa{margin-top:96px}}
 
-  @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important}
-    .js .rv{opacity:1;transform:none}
-    .hero h1 .w{opacity:1;transform:none;filter:none}
-  }
+/* ==========================================================
+   v10 · animações seguindo a referência (Gcore)
+   ========================================================== */
+/* 3. Menu: barra larga que vira pílula ao rolar */
+.nav{width:min(calc(100% - 24px),1120px);background:transparent;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;
+  transition:width .6s cubic-bezier(.2,.8,.2,1),background .4s,border-color .4s,top .4s}
+.nav.solid{width:min(calc(100% - 24px),760px);background:rgba(2,13,58,.82);border-color:var(--linha);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+
+/* 4. Seções empilhando: a próxima sobe por cima da anterior */
+.pilha{position:sticky;top:var(--fix,0px)}
+.pilha + .pilha, .pilha + .selos + .pilha{box-shadow:0 -40px 80px -20px rgba(0,0,0,.45)}
+.selos,.empresas,.horizonte-wrap,footer{position:relative;z-index:20}
+
+/* 2. Títulos palavra por palavra (cinza -> cor final, em escada) */
+.tw .w{display:inline-block}
+.js .tw .w{opacity:.12;transform:translateY(.4em);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms)}
+.js .tw.in .w{opacity:1;transform:none}
+
+/* 5. Entradas em sequência */
+.js .rv{opacity:0;transform:translate3d(0,44px,0);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.rv-z{transform:translateY(60px) scale(.94)}
+.js .rv.in{opacity:1;transform:none}
+
+/* 8. Planos: destaque acende depois de entrar; os outros acendem no hover */
+.plano .btn{transition:background .45s,color .45s,box-shadow .45s,transform .2s}
+.plano:not(.destaque) .btn{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.plano:not(.destaque):hover .btn,.plano:not(.destaque) .btn:focus-visible{background:var(--amarelo);color:#000;box-shadow:0 14px 32px -12px rgba(255,216,1,.7)}
+.js .plano.destaque .btn{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.js .plano.destaque.in .btn{background:var(--amarelo);color:#000;box-shadow:0 14px 32px -12px rgba(255,216,1,.7);transition-delay:.9s}
+.plano.destaque .tilt::before{content:"";position:absolute;z-index:7;left:-1px;top:22%;width:3px;height:0;border-radius:3px;background:linear-gradient(180deg,transparent,var(--amarelo),transparent);box-shadow:0 0 14px var(--amarelo);transition:height 1s cubic-bezier(.2,.8,.2,1) .6s}
+.plano.destaque.in .tilt::before{height:46%}
+
+/* 6. Cobertura: rede sobe e cresce; título sai */
+.cobertura .topo{will-change:transform,opacity}
+.palco{transform-origin:50% 100%;will-change:transform}
+
+/* 7. Grade como card que cresce com o scroll */
+.grade{padding:26px 18px 24px;border-radius:24px;background:linear-gradient(170deg,#0b1f6e,#06134a);border:1px solid var(--linha);transform-origin:50% 0;will-change:transform}
+
+/* 9. Chamada final em painel arredondado */
+.horizonte-wrap{background:var(--noite);padding:14px 10px 0}
+.horizonte{border-radius:28px;transform-origin:50% 100%;will-change:transform}
+
+/* 10. Mouse: bolinha que segue o cursor e luz nos cards */
+.cursor{position:fixed;left:0;top:0;z-index:400;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;opacity:0;
+  transition:width .3s cubic-bezier(.2,.8,.2,1),height .3s cubic-bezier(.2,.8,.2,1),margin .3s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.cursor.on{opacity:1}
+.cursor.grande{width:46px;height:46px;margin:-23px 0 0 -23px}
+html.cur-on, html.cur-on a, html.cur-on button, html.cur-on label{cursor:none}
+html.cur-on input, html.cur-on select{cursor:auto}
+.spot{position:relative;overflow:hidden}
+.spot::before{content:"";position:absolute;inset:0;z-index:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(280px circle at var(--sx,50%) var(--sy,50%),var(--spot,rgba(255,216,1,.16)),transparent 60%)}
+.spot:hover::before{opacity:1}
+.spot > *{position:relative;z-index:1}
+.depo figure.spot{--spot:rgba(3,48,178,.10)}
+
+@media (min-width:900px){
+  .grade{padding:34px 30px 30px}
+  .horizonte-wrap{padding:16px 16px 0}
+}
+
+/* ==========================================================
+   v11 · Liquid Glass + elementos dos criativos (Figma)
+   ========================================================== */
+.hero::before{display:none}
+
+/* Vidro líquido: desfoque + saturação do que está atrás, borda clara, brilho especular */
+.glass,.bento div,.tv-preco,.grade,.pc-body,.vel .grande,.depo figure:not(.foto-card),.emp-box,.app ul,.nav.solid,.barra,.selo-novo,.janela .card{
+  --g-top:rgba(255,255,255,.18);--g-bot:rgba(255,255,255,.05);--g-borda:rgba(255,255,255,.28);
+  background:linear-gradient(145deg,var(--g-top),var(--g-bot));
+  -webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);
+  border:1px solid var(--g-borda);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.10),inset 1px 0 0 rgba(255,255,255,.18),inset -1px 0 0 rgba(255,255,255,.06),0 24px 60px -24px rgba(0,8,40,.6)}
+.glass{position:relative;isolation:isolate}
+.glass::after,.bento div::after,.tv-preco::after,.grade::after,.pc-body::after,.vel .grande::after,.depo figure:not(.foto-card)::after,.emp-box::after,.app ul::after{
+  content:"";position:absolute;inset:0;z-index:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,.06) 22%,transparent 40%,transparent 70%,rgba(255,255,255,.10) 100%);mix-blend-mode:screen;opacity:.7;
+  width:auto;height:auto;right:0;bottom:0}
+.bento div,.tv-preco,.grade,.pc-body,.vel .grande,.depo figure,.emp-box,.app ul{position:relative;isolation:isolate}
+.bento div > *,.tv-preco > *,.grade > *,.pc-body > *,.vel .grande > *,.emp-box > *,.app ul > *{position:relative;z-index:1}
+
+/* variações de tom */
+.tv-preco{--g-top:rgba(255,226,60,.92);--g-bot:rgba(255,206,0,.78);--g-borda:rgba(255,245,180,.9);color:#000}
+.pc-body{--g-top:rgba(120,170,255,.22);--g-bot:rgba(20,60,200,.18);border-top:0}
+.plano.destaque .pc-body{--g-borda:rgba(255,216,1,.85);border-color:var(--g-borda)}
+.nav.solid{--g-top:rgba(30,60,160,.45);--g-bot:rgba(2,13,58,.55)}
+.barra{--g-top:rgba(30,60,160,.55);--g-bot:rgba(2,13,58,.7)}
+.janela .card{--g-top:rgba(255,255,255,.94);--g-bot:rgba(240,244,255,.88);--g-borda:rgba(255,255,255,.9)}
+.depo figure:not(.foto-card){--g-top:rgba(255,255,255,.78);--g-bot:rgba(255,255,255,.5);--g-borda:rgba(255,255,255,.95);box-shadow:inset 0 1px 0 #fff,0 24px 50px -28px rgba(10,26,79,.35)}
+.app ul{padding:18px;border-radius:22px}
+
+/* bolhas de cor atrás do vidro (é o que o vidro refrata) */
+.planos,.tv,.vel,.depo,.app{position:relative;isolation:isolate;overflow:hidden}
+.bolha{position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);pointer-events:none;opacity:.75}
+.b1{width:420px;height:420px;left:-120px;top:22%;background:#17c6ef}
+.b2{width:360px;height:360px;right:-100px;top:48%;background:var(--amarelo);opacity:.35}
+.b3{width:520px;height:520px;left:50%;top:6%;transform:translateX(-50%);background:#1e60ca;opacity:.55}
+.b4{width:300px;height:300px;right:-60px;bottom:18%;background:var(--amarelo);opacity:.25}
+.b5{width:460px;height:460px;right:-140px;top:10%;background:#17c6ef;opacity:.45}
+.b6{width:420px;height:420px;left:-140px;top:20%;background:#7fb2ff;opacity:.45}
+
+/* Wi‑Fi 3D dos criativos */
+.wifi3d{position:absolute;z-index:-1;pointer-events:none;filter:drop-shadow(0 30px 40px rgba(0,10,60,.5))}
+.w-planos{width:230px;right:-36px;top:300px;transform:rotate(8deg)}
+.w-tv{width:170px;left:-30px;top:470px;transform:rotate(-14deg);opacity:.9}
+@media (min-width:900px){
+  .w-planos{width:320px;right:calc(50% - 560px);top:200px}
+  .w-tv{width:220px;left:calc(50% - 600px);top:300px}
+}
+
+/* Fotos com legenda em vidro */
+.foto-card{position:relative;margin:0;overflow:hidden;border-radius:var(--raio);background:#06134a;isolation:isolate}
+.foto-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.foto-card:hover img{transform:scale(1.04)}
+.foto-card figcaption{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.3;color:#fff;
+  --g-top:rgba(255,255,255,.20);--g-bot:rgba(255,255,255,.06)}
+.foto-card figcaption b{color:var(--amarelo);font-weight:700}
+.vel .peq{grid-template-columns:1fr 1fr}
+.vel .peq .foto-card{aspect-ratio:4/5}
+.vel .peq .foto-card img{width:100%;height:100%;object-fit:cover}
+.vel .peq .foto-card figcaption{font-size:13.5px;padding:10px 12px}
+.acende-grid{display:grid;gap:34px;align-items:center}
+.acende-foto{aspect-ratio:10/9;max-width:520px;width:100%;justify-self:center}
+.depo-foto{aspect-ratio:4/5}
+.depo-foto figcaption{font-weight:600}
+.depo .foto-card{padding:0;border:0}
+@media (min-width:900px){
+  .acende-grid{grid-template-columns:1.2fr 1fr;gap:56px}
+  .vel .peq{grid-template-columns:1fr 1fr}
+  .depo-grid{grid-template-columns:1.1fr 1fr 1fr 1fr;align-items:stretch}
+  .depo-foto{aspect-ratio:auto;min-height:320px}
+}
+@media (max-width:899px){ .depo-foto{aspect-ratio:16/11} }
+
+/* ==========================================================
+   v12 · seção de velocidade sem a casa, sem sobreposição,
+   amarelo só em botões e pontos de atenção
+   ========================================================== */
+:root{--ciano:#9fe3ff}
+.pilha{position:relative}
+
+/* Velocidade: cabeçalho em duas colunas + quatro cards iguais */
+.vel{padding:88px 0 96px}
+.vel-topo{display:grid;gap:14px;margin-bottom:34px}
+.vel-topo .lede{color:#e3eaff;margin:0}
+.vel .peq.vel-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vel .peq.vel-cards .foto-card{aspect-ratio:3/4}
+.vel .peq.vel-cards .foto-card img{width:100%;height:100%;object-fit:cover}
+.vel .peq.vel-cards .foto-card figcaption{font-size:14px}
+@media (min-width:900px){
+  .vel{padding:120px 0 130px}
+  .vel-topo{grid-template-columns:1.1fr 1fr;align-items:end;gap:56px;margin-bottom:44px}
+  .vel .peq.vel-cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .vel .peq.vel-cards .foto-card{aspect-ratio:3/4.2}
+  .vel .peq.vel-cards .foto-card figcaption{font-size:15px;padding:14px 16px}
+}
+
+/* Selos: faixa azul-marinho com vidro, sem fundo amarelo */
+.selos{background:linear-gradient(180deg,#041a6e,#03145a);color:#e6ecff;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.selos ul{font-weight:500}
+.selos svg{color:var(--ciano)}
+
+/* Planos: faixa da TV e textos sem amarelo de fundo */
+.pc-tv{background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(255,255,255,.12));color:#fff;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-left:1px solid rgba(255,255,255,.25);border-right:1px solid rgba(255,255,255,.25)}
+.pc-tv small{color:#dfe8ff}
+.pc-body li.tvi{color:#fff;font-weight:500}
+.pc-body .add-tv b{color:var(--ciano)}
+.plano.destaque .tilt::before{background:linear-gradient(180deg,transparent,var(--ciano),transparent);box-shadow:0 0 14px var(--ciano)}
+
+/* Fibralink TV: preço em vidro azul, etiquetas em ciano */
+.tv-preco{--g-top:rgba(120,170,255,.26);--g-bot:rgba(20,60,200,.2);--g-borda:rgba(255,255,255,.3);color:#fff}
+.tv-preco p{color:#e3eaff}
+.ch i,.legenda i{background:var(--ciano);color:#03145a}
+
+/* Cobertura: cidades acesas em branco/gelo */
+.cidades li.on{background:#fff;border-color:#fff;color:var(--tinta)}
+
+/* Bolhas, luzes e detalhes em azul/ciano */
+.b2{background:#17c6ef;opacity:.35}
+.b4{background:#7fb2ff;opacity:.35}
+.spot::before{--spot:rgba(255,255,255,.14)}
+.depo figure.spot{--spot:rgba(3,48,178,.10)}
+.hero-trust svg{color:var(--ciano)}
+.foto-card figcaption b{color:var(--ciano)}
+.intro .fio{background:linear-gradient(90deg,transparent,var(--ciano),transparent)}
+
+/* Chamada final: horizonte azul e branco */
+.horizonte .sol{background:radial-gradient(closest-side,#ffffff 0%,#d8f3ff 18%,#7fd3ff 34%,#1e60ca 60%,rgba(3,48,178,0) 80%)}
+
+/* ============ v13 · escala de texto mais contida ============ */
+.t1{font-size:clamp(32px,8.4vw,56px);line-height:1.06}
+.t2{font-size:clamp(28px,7vw,42px)}
+.t3{font-size:clamp(20px,5vw,24px)}
+.lede{font-size:clamp(15.5px,4.1vw,18px)}
+.hero{padding:118px 0 34px}
+.hero .lede{margin-top:16px}
+.selo-novo{font-size:13px;margin-bottom:16px}
+.hero-acoes{margin-top:26px}
+.btn{min-height:52px;font-size:16px;padding:12px 24px}
+.btn-texto{min-height:52px;font-size:16px}
+.hero-trust{margin-top:30px;font-size:13.5px}
+.hero .onda-faixa{margin-top:52px}
+.onda-canais span{font-size:16.5px}
+.acende p.frase{font-size:clamp(26px,6.8vw,46px)}
+.pc-top .num{font-size:76px}
+.preco-linha .val{font-size:clamp(34px,9vw,40px)}
+.tv-preco .v{font-size:36px}
+.bento b{font-size:20px}
+@media (min-width:900px){
+  .hero{padding:150px 0 40px}
+  .hero-acoes .btn{min-width:220px}
+  .hero .onda-faixa{margin-top:80px}
+  .acende{padding:110px 0 120px}
+}
+
+/* v14 · Wi‑Fi 3D da seção da TV fora dos textos */
+.w-tv{width:96px;left:auto;right:-14px;top:18px;transform:rotate(-12deg);opacity:.9}
+@media (min-width:900px){ .w-tv{width:170px;right:auto;left:calc(50% - 600px);top:6px} }
+@media (min-width:900px) and (max-width:1280px){ .w-tv{left:24px;width:140px;top:10px} }
+
+/* ==========================================================
+   v16 · cobertura: mapa só da região, cidades clicáveis
+   ========================================================== */
+.cobertura{padding:80px 0 88px}
+.regiao{display:grid;gap:22px;margin-top:34px;align-items:center}
+.mapa-reg{position:relative;width:100%;border-radius:24px;overflow:hidden;background:radial-gradient(80% 70% at 50% 40%,#0a2a8c 0%,#051661 55%,#030f45 100%);border:1px solid rgba(255,255,255,.14)}
+.mapa-reg svg{display:block;width:100%;height:auto}
+.terra{fill:rgba(30,96,202,.28)}
+.costa{fill:none;stroke:#a9e6ff;stroke-width:3;stroke-linejoin:round;stroke-dasharray:var(--L,9000);stroke-dashoffset:var(--L,9000);transition:stroke-dashoffset 2.6s cubic-bezier(.4,0,.2,1)}
+.serra{fill:none;stroke:rgba(169,230,255,.16);stroke-width:2.4;stroke-linejoin:round}
+.rot-geo{font:italic 400 26px var(--sans);fill:rgba(159,227,255,.6);text-anchor:middle}
+.fio{fill:none;stroke:#9fe3ff;stroke-width:4;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1);transition-delay:calc(1.2s + var(--k)*.25s)}
+.fio-pulso{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-dasharray:18 600;stroke-dashoffset:618;opacity:0}
+.regiao.on .costa{stroke-dashoffset:0}
+.regiao.on .fio{stroke-dashoffset:0}
+.regiao.on .fio-pulso{opacity:1;animation:pulsoFio 3.2s linear infinite;animation-delay:calc(2.6s + var(--k)*.7s)}
+@keyframes pulsoFio{to{stroke-dashoffset:0}}
+
+.pino{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;flex-direction:column-reverse;align-items:center;gap:6px;padding:0;border:0;background:none;cursor:pointer;
+  opacity:0;transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1);transition-delay:calc(1.6s + var(--k)*.15s)}
+.pino{transform:translate(-50%,calc(-100% + 9px)) scale(.8)}
+.pino.rot-baixo{flex-direction:column;transform:translate(-50%,-9px) scale(.8)}
+.regiao.on .pino{opacity:1;transform:translate(-50%,calc(-100% + 9px))}
+.regiao.on .pino.rot-baixo{transform:translate(-50%,-9px)}
+.pino-ponto{position:relative;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid #1e60ca;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 0 16px rgba(159,227,255,.9)}
+.pino-ponto::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #9fe3ff;animation:pulsoPino 2s ease-out infinite;animation-delay:calc(var(--k)*.35s)}
+@keyframes pulsoPino{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
+.pino-nome{padding:5px 10px;border-radius:999px;font-size:12.5px;font-weight:600;line-height:1.1;white-space:nowrap;color:#fff;
+  background:rgba(2,13,58,.62);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background .25s,color .25s,border-color .25s}
+.pino:hover .pino-nome{border-color:#fff}
+.pino[aria-pressed="true"] .pino-nome{background:#fff;color:var(--tinta);border-color:#fff}
+.pino[aria-pressed="true"] .pino-ponto{border-color:var(--amarelo)}
+
+.cob-card{position:relative;padding:18px;border-radius:24px}
+.cob-card > *{position:relative;z-index:1}
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:16px;background:rgba(2,13,58,.45)}
+.aba{min-height:44px;padding:8px 10px;border:0;border-radius:12px;background:transparent;color:#cfdaff;font-size:14px;font-weight:500;line-height:1.2;cursor:pointer;transition:background .25s,color .25s}
+.aba:hover{color:#fff;background:rgba(255,255,255,.08)}
+.aba[aria-pressed="true"]{background:#fff;color:var(--tinta);font-weight:600}
+.cob-info{padding:18px 4px 4px}
+.cob-sub{margin-top:6px;font-size:14.5px;color:#c9d4ff}
+.bairros{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px;max-height:236px;overflow:auto;scrollbar-width:thin}
+.bairro{padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.07);color:#fff;font-size:14px;line-height:1.2;cursor:pointer;transition:background .2s,border-color .2s}
+.bairro:hover{background:rgba(255,255,255,.18);border-color:#fff}
+.bairros.troca .bairro{animation:bairroEntra .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--k)*22ms)}
+@keyframes bairroEntra{from{opacity:0;transform:translateY(8px)}}
+.cob-nota{margin-top:12px;font-size:13px;line-height:1.4;color:#a9b8ea;text-align:center}
+.mapa-fonte{margin-top:16px;font-size:11.5px;color:#6f7fb3;text-align:center}
+.pino.rot-baixo,.regiao.on .pino.rot-baixo{transform:translate(-50%,-50%)}
+.pino.rot-baixo .pino-nome{position:absolute;top:22px;left:-12px}
+.cob-card .btn{font-size:15.5px}
+.aba{font-size:13.5px}
+@media (max-width:420px){ .pino-nome{font-size:11.5px;padding:4px 8px} .rot-geo{font-size:30px} }
+@media (min-width:900px){
+  .cobertura{padding:110px 0 120px}
+  .regiao{grid-template-columns:1.35fr 1fr;gap:28px;margin-top:46px}
+  .cob-card{padding:22px}
+  .pino-nome{font-size:14px;padding:6px 12px}
+  .bairros{max-height:none}
+}
+@media (prefers-reduced-motion:reduce){ .regiao .costa,.regiao .fio{stroke-dashoffset:0} .regiao .pino{opacity:1} }
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .intro{display:none!important}
+  .js .hero h1 .w,.js .hero .entra{opacity:1;transform:none;filter:none}
+  .feixe{opacity:1}
+  .js .acende p.frase .w{color:var(--tinta)}
+  .mq-row{animation:none}
+  .js .tw .w,.js .rv{opacity:1;transform:none}
+  .pilha{position:relative}
+  .cursor{display:none}
+}
 </style>
-<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="progress" id="progress"></div>
+
+<!-- ABERTURA -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="marca">
+    <span class="ponto"></span>
+    <img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/logo.webp" alt="" width="216" height="145">
+    <span class="fio"></span>
+  </div>
+</div>
+
+<!-- MENU -->
+<nav class="nav" id="nav" aria-label="Principal">
+  <a href="#topo" aria-label="Fibralink, voltar ao início"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/logo.webp" alt="Fibralink" width="216" height="145"></a>
+  <ul>
+    <li><a href="#planos">Planos</a></li>
+    <li><a href="#fibralink-tv">Fibralink TV</a></li>
+    <li><a href="#cobertura">Onde atendemos</a></li>
+    <li><a href="#app">App</a></li>
+  </ul>
+  <a href="#consulta" class="btn" data-consultar>Consultar</a>
+</nav>
 
 <!-- ============ HERO ============ -->
-<section class="hero" id="topo">
-  <div class="wrap">
-    <img class="logo logo-m" src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/2.png" alt="Fibralink · Internet 100% fibra óptica" width="119" height="80">
-    <img class="logo logo-d" src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/1.png" alt="Fibralink · Internet 100% fibra óptica" width="138" height="93">
-
-    <div class="copy">
-      <h1>A Internet mais rápida do Rio de Janeiro? <b>É Fibralink.</b></h1>
-      <p class="sub">Ultravelocidade e estabilidade com tecnologia mesh que <b>deixa a casa inteira conectada.</b></p>
-      <p class="preco"><span>Internet 1 Giga por <b>R$ 99,90/mês</b></span><span>+ Fibralink TV por <b>R$ 39,90/mês</b></span></p>
+<header class="hero" id="topo">
+  <canvas id="onda" aria-hidden="true"></canvas>
+  <div class="wrap hero-c">
+    <a class="selo-novo entra" style="--d:.15s" href="#fibralink-tv"><b>Novo</b> Fibralink TV com 99 canais</a>
+    <h1 class="t1" id="h1"><span class="fino">A internet</span> <span class="grosso">mais rápida</span> <span class="fino">do Rio de Janeiro?</span> <span class="fim">É Fibralink.</span></h1>
+    <p class="lede entra" style="--d:1.0s">Fibra óptica com Wi‑Fi 6 e tecnologia mesh pra casa inteira. E agora com Premiere, SporTV, ESPN e Telecine na Fibralink TV.</p>
+    <div class="hero-acoes entra" style="--d:1.15s">
+      <a href="#consulta" class="btn" data-consultar>Consultar disponibilidade</a>
+      <a href="#planos" class="btn-texto">Ver planos</a>
     </div>
-
-    <img class="guy" src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/4.png" alt="" width="711" height="717" loading="lazy">
-
-    <!-- FORMULÁRIO: mesmo da LP atual (webhooks n8n + WhatsApp) com o campo opcional do Watch -->
-    <div class="card" id="formulario">
-      <div class="flag">Consulte em 30 segundos</div>
-      <h3>Chega no seu endereço?</h3>
-      <p class="lead">Preencha e fale direto com um consultor no WhatsApp.</p>
-      <form id="lead-form" novalidate>
-        <div class="plano-pill" id="plano-pill">Plano escolhido: <b id="plano-pill-txt"></b></div>
-        <input type="hidden" name="plano_interesse" id="plano_interesse" value="">
-        <div class="campo">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" autocomplete="name" required>
-        </div>
-        <div class="campo">
-          <label for="telefone">WhatsApp</label>
-          <input type="tel" id="telefone" name="telefone" inputmode="numeric" maxlength="15" placeholder="(21) 91234-5678" autocomplete="tel" required>
-        </div>
-        <div class="campo">
-          <label for="ja-cliente">Você já é cliente?</label>
-          <select id="ja-cliente" name="ja_cliente" required>
-            <option value="" disabled selected>Selecione uma opção</option>
-            <option value="Sim">Sim</option>
-            <option value="Não">Não</option>
-          </select>
-        </div>
-
-        <!-- Já é cliente = Sim -->
-        <div class="bloco-cliente" id="bloco-cliente" hidden>
-          <p class="texto-cliente">Como você já é nosso cliente, vamos te direcionar direto para o suporte ao cliente.</p>
-          <a class="btn-whatsapp" id="btn-suporte-whatsapp" href="#" target="_blank" rel="noopener">Falar com o suporte no WhatsApp</a>
-        </div>
-
-        <!-- Já é cliente = Não -->
-        <div class="bloco-novo-lead" id="bloco-novo-lead" hidden>
-          <div class="campo">
-            <label for="cidade">Cidade</label>
-            <select id="cidade" name="cidade" required>
-              <option value="" disabled selected>Selecione a cidade</option>
-              <option value="Petrópolis">Petrópolis</option>
-              <option value="Santa Cruz da Serra">Santa Cruz da Serra</option>
-              <option value="Guapimirim">Guapimirim</option>
-              <option value="Piabetá">Piabetá</option>
-            </select>
-          </div>
-          <div class="campo" id="campo-bairro" hidden></div>
-
-          <!-- NOVO: interesse opcional nos canais do Watch -->
-          <label class="tv-opt" id="tv-opt">
-            <input type="checkbox" id="interesse-tv" value="Sim">
-            <span class="sw" aria-hidden="true"></span>
-            <span class="txt"><b>Também quero os canais do Watch</b><small>Opcional · + R$ 39,90/mês, com a internet de 600 Mega ou 1 Giga</small></span>
-          </label>
-
-          <button type="submit" class="btn-enviar">Conversar com o consultor no WhatsApp</button>
-        </div>
-      </form>
-      <p class="legal">Seus dados são usados só para o atendimento da Fibralink.</p>
-    </div>
+    <ul class="hero-trust entra" style="--d:1.3s">
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>1 Giga por R$ 99,90/mês</li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="m17 2-5 5-5-5"/></svg>Fibralink TV + R$ 39,90/mês</li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg>Wi‑Fi 6 incluso</li>
+    </ul>
   </div>
-</section>
+  <div class="onda-faixa" aria-hidden="true">
+    <p>Na Fibralink TV</p>
+    <div class="onda-canais"><div class="mq-row" id="mq0"></div></div>
+  </div>
+</header>
 
 <!-- ============ SELOS ============ -->
-<section class="selos">
-  <div class="wrap">
-    <p>+<span data-count="10">10</span> anos de atuação</p>
-    <p>Instalação Grátis mediante análise interna</p>
+<section class="selos" aria-label="Diferenciais">
+  <ul>
+    <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.2 7 22l5-3 5 3-1.2-8.8"/></svg>Mais de 10 anos de atuação</li>
+    <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/></svg>Wi‑Fi 6 incluso</li>
+    <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4Z"/></svg>Instalação grátis mediante análise interna</li>
+  </ul>
+</section>
+
+<!-- ============ TEXTO QUE ACENDE: Nº1 ============ -->
+<section class="acende" aria-label="Número 1 em velocidade no Rio de Janeiro">
+  <div class="wrap acende-grid">
+    <div>
+    <p class="rotulo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Nº1 estadual</p>
+    <p class="frase" id="frase">Eleita <span data-d>3 vezes</span> a <span data-d>internet mais rápida</span> de todo o Estado do Rio de Janeiro.</p>
+    <p class="fonte">Segundo o Minha Conexão, o maior site de medições de velocidade do Brasil.</p>
+    </div>
+    <figure class="foto-card acende-foto">
+      <img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/gamer.webp" alt="Rapaz jogando videogame com fone, conectado à Fibralink" width="900" height="807" loading="lazy">
+      <figcaption class="glass"><b>600 Mega</b> de ultravelocidade real, sem quedas</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ============ PLANOS ============ -->
 <section class="planos" id="planos">
+  <span class="bolha b1" aria-hidden="true"></span><span class="bolha b2" aria-hidden="true"></span>
+  <img class="wifi3d w-planos" src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/wifi-3d.webp" alt="" width="369" height="400" aria-hidden="true">
   <div class="wrap">
-    <h2>Conheça o plano perfeito pra você:</h2>
-
+    <div class="topo">
+      <h2 class="t2">Escolha o seu plano</h2>
+      <p class="lede">Internet 100% fibra óptica com Wi‑Fi 6. No plano de 1 Giga, a Fibralink TV já vem junto.</p>
+    </div>
     <div class="planos-grid">
-      <!-- 1 GIGA + FIBRALINK TV (destaque) -->
       <article class="plano destaque">
-        <span class="selo-top">O MAIS COMPLETO</span>
-        <div class="tilt"><span class="glare"></span>
-        <div class="pc-top">
-          <span class="num">1000</span>
-          <span class="lbl"><small>MEGA</small><span>ULTRA<br>FIBRA</span></span>
+        <span class="selo-top">O mais completo</span>
+        <div class="tilt"><span class="reflexo"></span>
+          <div class="pc-top"><span class="num">1000</span><span class="lbl"><small>Mega</small><span>Ultra<br>fibra</span></span></div>
+          <div class="pc-tv">+ Fibralink TV<small>99 canais do Watch por + R$ 39,90/mês</small></div>
+          <div class="pc-body">
+            <div class="preco-linha"><span class="por">Por<br>apenas</span><span class="val">R$ 99,90</span><span class="mes">/mês</span></div>
+            <p class="fibra">Internet 100% fibra óptica</p>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span><b>1000 Mbps</b> de download e <b>500 Mbps</b> de upload</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.3" fill="#fff"/></svg>Ultra Wi‑Fi 6 incluso</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4Z"/></svg>Instalação grátis</li>
+              <li class="tvi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9fe3ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="m17 2-5 5-5-5"/></svg>Fibralink TV: Premiere, SporTV, ESPN, Telecine e mais</li>
+            </ul>
+          </div>
         </div>
-        <div class="pc-tv">+ FIBRALINK TV<small>99 canais do Watch por + R$ 39,90/mês</small></div>
-        <div class="pc-body">
-          <div class="preco-linha"><span class="por">Por<br>apenas</span><span class="val">R$ 99,90</span><span class="mes">/mês</span></div>
-          <p class="fibra">Internet 100% fibra óptica</p>
-          <ul>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>Velocidade de 1 GIGA!</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.3" fill="#fff"/></svg>Ultra Wi‑Fi 6 incluso</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4Z"/></svg>Instalação Grátis</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span>Velocidade de Download:<b>1000Mbps</b></span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span>Velocidade de Upload:<b>500Mbps</b></span></li>
-            <li class="tvi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffd801" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="m17 2-5 5-5-5"/></svg>Fibralink TV: Premiere, SporTV, ESPN, Telecine e mais</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M11 9h1.5v7" stroke-linecap="round"/></svg>A número um do RJ!</li>
-          </ul>
-        </div>
-        </div>
-        <a href="#formulario" class="btn" data-plano="1 Giga + Fibralink TV" data-tv="1">ASSINAR PLANO</a>
+        <a href="#consulta" class="btn" data-consultar data-plano="1 Giga + Fibralink TV" data-tv="1">Consultar 1 Giga + TV</a>
       </article>
 
-      <!-- 600 MEGA -->
       <article class="plano">
-        <div class="tilt"><span class="glare"></span>
-        <div class="pc-top">
-          <span class="num">600</span>
-          <span class="lbl"><small>MEGA</small><span>ULTRA<br>FIBRA</span></span>
+        <div class="tilt"><span class="reflexo"></span>
+          <div class="pc-top"><span class="num">600</span><span class="lbl"><small>Mega</small><span>Ultra<br>fibra</span></span></div>
+          <div class="pc-body">
+            <div class="preco-linha"><span class="por">Por<br>apenas</span><span class="val">R$ 89,90</span><span class="mes">/mês</span></div>
+            <p class="fibra">Internet 100% fibra óptica</p>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span><b>600 Mbps</b> de download e <b>300 Mbps</b> de upload</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.3" fill="#fff"/></svg>Ultra Wi‑Fi 6 incluso</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4Z"/></svg>Instalação grátis</li>
+            </ul>
+            <p class="add-tv">Adicione a <b>Fibralink TV</b> por + R$ 39,90/mês</p>
+          </div>
         </div>
-        <div class="pc-body">
-          <div class="preco-linha"><span class="por">Por<br>apenas</span><span class="val">R$ 89,90</span><span class="mes">/mês</span></div>
-          <p class="fibra">Internet 100% fibra óptica</p>
-          <ul>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>Velocidade de 600 MEGA!</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.3" fill="#fff"/></svg>Ultra Wi‑Fi 6 incluso</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4Z"/></svg>Instalação Grátis</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span>Velocidade de Download:<b>600Mbps</b></span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><span>Velocidade de Upload:<b>300Mbps</b></span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M11 9h1.5v7" stroke-linecap="round"/></svg>A número um do RJ!</li>
-          </ul>
-          <p class="add-tv">Adicione a <b>Fibralink TV</b> por<br>+ R$ 39,90/mês</p>
-        </div>
-        </div>
-        <a href="#formulario" class="btn" data-plano="600 Mega">ASSINAR PLANO</a>
+        <a href="#consulta" class="btn" data-consultar data-plano="600 Mega">Consultar 600 Mega</a>
       </article>
     </div>
-
     <p class="obs">Instalação grátis mediante análise interna. A Fibralink TV é um adicional de R$ 39,90/mês, disponível somente com a internet Fibralink de 600 Mega ou 1 Giga.</p>
   </div>
 </section>
 
-<!-- ============ FIBRALINK TV (NOVO) ============ -->
+<!-- ============ FIBRALINK TV ============ -->
 <section class="tv" id="fibralink-tv">
+  <span class="bolha b3" aria-hidden="true"></span><span class="bolha b4" aria-hidden="true"></span>
+  <img class="wifi3d w-tv" src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/wifi-3d.webp" alt="" width="369" height="400" aria-hidden="true">
   <div class="wrap">
-    <h2>Agora com <span>FIBRALINK TV</span></h2>
-    <p class="txt">99 canais do Watch pra ver futebol, filmes, séries e TV aberta, junto com a internet mais rápida do RJ.</p>
-
-    <div class="destaques">
+    <div class="topo">
+      <h2 class="t2">Agora com Fibralink TV</h2>
+      <p class="lede">99 canais do Watch pra ver futebol, filmes, séries e TV aberta, junto com a internet mais rápida do RJ.</p>
+    </div>
+    <div class="bento">
       <div><b>Premiere</b><span>Premiere 1 a 8</span></div>
       <div><b>SporTV</b><span>SporTV, SporTV 2, SporTV 3 e ge tv</span></div>
       <div><b>ESPN</b><span>ESPN 1 a 6</span></div>
       <div><b>Telecine</b><span>6 canais de filmes</span></div>
     </div>
-
-
     <div class="marquee" aria-hidden="true">
       <div class="mq-row" id="mq1"></div>
       <div class="mq-row rev" id="mq2"></div>
     </div>
-
     <div class="tv-preco">
       <div class="v">+ R$ 39,90<small>/mês</small></div>
-      <p>Exclusivo para clientes da internet Fibralink de <b>600 Mega ou 1 Giga</b>.</p>
+      <p>Exclusivo para clientes da internet Fibralink de <b>600 Mega ou 1 Giga</b>. A TV é sempre contratada junto com a internet.</p>
     </div>
-
     <div class="grade">
-      <h3>Veja a grade completa</h3>
-      <p class="hint">Pacote Power Elite WBD · <span data-count="99">99</span> canais</p>
+      <h3 class="t3">Veja a grade completa</h3>
+      <p class="hint">Pacote Power Elite WBD, com 99 canais</p>
       <div class="tabs" role="tablist" id="tabs"></div>
       <div id="panels"></div>
       <p class="legenda"><i>VOD</i> também disponível sob demanda</p>
     </div>
-
-    <a href="#formulario" class="btn" data-plano="1 Giga + Fibralink TV" data-tv="1">QUERO INTERNET + TV</a>
+    <div class="acao"><a href="#consulta" class="btn" data-consultar data-plano="1 Giga + Fibralink TV" data-tv="1">Quero internet + TV</a></div>
   </div>
 </section>
 
-<!-- ============ Nº1 ============ -->
-<section class="n1">
+<!-- ============ COBERTURA ============ -->
+<section class="cobertura" id="cobertura">
   <div class="wrap">
-    <p class="t">Nº1 ESTADUAL!</p>
-    <p class="d">Eleita por 3 vezes a <b>Internet mais rápida de todo Estado do Rio de Janeiro</b> pelo site <b>Minha Conexão,</b> o maior site de medições de velocidade que existe no Brasil.</p>
+    <div class="topo">
+      <h2 class="t2">Fibra óptica até a sua casa</h2>
+      <p class="lede">Rede própria com fibra do começo ao fim. Toque na sua cidade para ver os bairros atendidos.</p>
+    </div>
+
+    <div class="regiao" id="regiao">
+      <div class="mapa-reg">
+        <svg viewBox="0 0 1000 895" aria-hidden="true">
+          <defs>
+            <pattern id="pts" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="rgba(170,205,255,.35)"/></pattern>
+            <clipPath id="terra"><path d="M-1388.6 1559.4 L-1389.9 1545.7 L-1390.1 1533.1 L-1389.4 1521.6 L-1387.6 1511.3 L-1384.9 1502.0 L-1381.3 1493.9 L-1376.6 1486.9 L-1371.0 1481.0 L-1364.4 1476.3 L-1351.6 1472.6 L-1332.8 1470.0 L-1307.9 1468.5 L-1276.8 1468.1 L-1239.6 1468.7 L-1196.3 1470.4 L-1146.9 1473.2 L-1091.4 1477.1 L-1037.2 1479.2 L-984.3 1479.5 L-932.8 1478.0 L-882.5 1474.7 L-833.5 1469.7 L-785.8 1462.9 L-739.4 1454.3 L-694.4 1443.9 L-660.4 1431.4 L-637.6 1416.8 L-626.0 1400.1 L-625.5 1381.3 L-636.1 1360.3 L-657.8 1337.3 L-690.7 1312.1 L-734.7 1284.9 L-776.3 1259.9 L-815.4 1237.2 L-852.1 1216.9 L-886.2 1198.9 L-918.0 1183.1 L-947.3 1169.7 L-974.1 1158.6 L-998.4 1149.8 L-1025.9 1143.6 L-1056.4 1140.0 L-1089.9 1139.0 L-1126.5 1140.6 L-1166.2 1144.8 L-1209.0 1151.5 L-1254.8 1160.9 L-1303.7 1172.9 L-1349.5 1186.9 L-1392.1 1202.9 L-1431.5 1220.9 L-1467.8 1241.0 L-1500.9 1263.0 L-1530.9 1287.1 L-1557.7 1313.3 L-1581.3 1341.4 L-1604.3 1366.8 L-1626.5 1389.3 L-1648.0 1409.0 L-1668.8 1425.9 L-1688.9 1440.0 L-1708.3 1451.2 L-1726.9 1459.7 L-1744.8 1465.3 L-1762.0 1470.1 L-1778.5 1474.1 L-1794.3 1477.3 L-1809.3 1479.7 L-1823.7 1481.2 L-1837.3 1482.0 L-1850.2 1481.9 L-1862.4 1481.0 L-1876.0 1475.5 L-1891.0 1465.4 L-1907.4 1450.7 L-1925.2 1431.3 L-1944.5 1407.4 L-1965.1 1378.8 L-1987.2 1345.6 L-2010.7 1307.7 L-2032.3 1274.6 L-2052.0 1246.3 L-2069.8 1222.6 L-2085.7 1203.7 L-2099.8 1189.5 L-2111.9 1180.1 L-2122.1 1175.3 L-2130.5 1175.3 L-2139.8 1176.3 L-2149.9 1178.1 L-2161.0 1180.9 L-2173.0 1184.6 L-2186.0 1189.2 L-2199.8 1194.7 L-2214.5 1201.2 L-2230.2 1208.6 L-2246.0 1217.4 L-2261.9 1227.6 L-2278.0 1239.2 L-2294.1 1252.2 L-2310.5 1266.6 L-2326.9 1282.5 L-2343.5 1299.7 L-2360.2 1318.4 L-2381.6 1336.5 L-2407.9 1354.0 L-2438.9 1370.9 L-2474.6 1387.3 L-2515.2 1403.0 L-2560.4 1418.3 L-2610.5 1432.9 L-2665.3 1447.0 L-2714.0 1461.3 L-2756.6 1475.9 L-2793.1 1490.7 L-2823.4 1505.7 L-2847.7 1521.0 L-2865.8 1536.5 L-2877.8 1552.3 L-2883.8 1568.3 L-2889.3 1586.5 L-2894.6 1606.9 L-2899.5 1629.4 L-2904.2 1654.1 L-2908.4 1681.0 L-2912.4 1710.1 L-2916.0 1741.3 L-2919.3 1774.8 L-2917.5 1804.3 L-2910.4 1830.0 L-2898.2 1851.7 L-2880.8 1869.6 L-2858.2 1883.5 L-2830.5 1893.6 L-2797.5 1899.8 L-2759.4 1902.1 L-2723.8 1906.3 L-2690.5 1912.5 L-2659.7 1920.5 L-2631.4 1930.6 L-2605.4 1942.5 L-2581.9 1956.4 L-2560.9 1972.3 L-2542.3 1990.0 L-2528.5 2008.0 L-2519.5 2026.0 L-2515.4 2044.3 L-2516.1 2062.7 L-2521.6 2081.2 L-2532.0 2099.9 L-2547.1 2118.7 L-2567.2 2137.7 L-2586.7 2154.0 L-2605.8 2167.5 L-2624.4 2178.3 L-2642.6 2186.3 L-2660.4 2191.5 L-2677.6 2194.0 L-2694.4 2193.8 L-2710.8 2190.8 L-2728.2 2188.6 L-2746.6 2187.1 L-2766.1 2186.3 L-2786.7 2186.3 L-2808.2 2187.1 L-2830.9 2188.6 L-2854.5 2190.8 L-2879.2 2193.8 L-2900.8 2196.4 L-2919.4 2198.6 L-2934.8 2200.5 L-2947.2 2202.0 L-2956.4 2203.1 L-2962.6 2203.9 L-2965.7 2204.3 L-2965.7 2204.3 L-2966.8 2203.7 L-2968.8 2202.5 L-2972.0 2200.8 L-2976.1 2198.5 L-2981.4 2195.7 L-2987.6 2192.2 L-2994.9 2188.2 L-3003.3 2183.7 L-3014.1 2175.9 L-3027.5 2164.8 L-3043.4 2150.5 L-3061.7 2133.0 L-3082.6 2112.3 L-3105.9 2088.3 L-3131.8 2061.1 L-3160.2 2030.7 L-3185.1 2003.1 L-3206.6 1978.5 L-3224.6 1956.8 L-3239.2 1938.0 L-3250.4 1922.0 L-3258.2 1909.0 L-3262.5 1898.9 L-3263.3 1891.7 L-3261.7 1877.7 L-3257.6 1856.9 L-3251.1 1829.3 L-3242.0 1794.9 L-3230.5 1753.7 L-3216.5 1705.7 L-3200.0 1650.9 L-3181.0 1589.3 L-3162.1 1532.9 L-3143.1 1481.7 L-3124.1 1435.6 L-3105.2 1394.7 L-3086.2 1359.0 L-3067.2 1328.4 L-3048.3 1303.0 L-3029.3 1282.7 L-3007.6 1262.8 L-2983.2 1243.2 L-2956.0 1223.9 L-2926.0 1204.9 L-2893.4 1186.2 L-2858.0 1167.8 L-2819.8 1149.7 L-2778.9 1132.0 L-2742.1 1116.7 L-2709.2 1104.1 L-2680.4 1094.0 L-2655.6 1086.4 L-2634.8 1081.4 L-2618.1 1078.9 L-2605.4 1079.0 L-2596.7 1081.6 L-2583.0 1083.2 L-2564.4 1083.6 L-2540.9 1082.8 L-2512.5 1081.0 L-2479.1 1078.0 L-2440.8 1073.9 L-2397.5 1068.7 L-2349.3 1062.4 L-2303.9 1055.3 L-2261.2 1047.4 L-2221.3 1038.8 L-2184.1 1029.3 L-2149.7 1019.2 L-2118.1 1008.2 L-2089.3 996.5 L-2063.2 984.0 L-2036.7 968.3 L-2010.0 949.5 L-1982.9 927.5 L-1955.5 902.4 L-1927.8 874.0 L-1899.7 842.5 L-1871.3 807.9 L-1842.6 770.0 L-1819.1 733.3 L-1800.9 697.8 L-1787.8 663.3 L-1780.0 630.0 L-1777.4 597.7 L-1780.0 566.6 L-1787.8 536.7 L-1800.9 507.8 L-1816.0 482.5 L-1833.1 460.8 L-1852.4 442.7 L-1873.7 428.2 L-1897.1 417.3 L-1922.5 410.0 L-1950.1 406.2 L-1979.6 406.0 L-2012.4 407.0 L-2048.3 409.2 L-2087.3 412.6 L-2129.5 417.2 L-2174.8 423.0 L-2223.3 429.9 L-2275.0 438.0 L-2329.8 447.4 L-2381.6 454.7 L-2430.4 459.9 L-2476.2 463.2 L-2519.0 464.4 L-2558.8 463.6 L-2595.6 460.8 L-2629.4 456.0 L-2660.2 449.1 L-2689.9 439.6 L-2718.3 427.5 L-2745.6 412.7 L-2771.7 395.3 L-2796.6 375.2 L-2820.4 352.5 L-2843.0 327.2 L-2864.4 299.2 L-2884.3 272.2 L-2902.8 246.0 L-2919.8 220.8 L-2935.4 196.6 L-2949.5 173.2 L-2962.2 150.8 L-2973.4 129.3 L-2983.1 108.7 L-2994.4 89.5 L-3007.2 71.7 L-3021.6 55.2 L-3037.5 40.2 L-3055.0 26.5 L-3074.0 14.3 L-3094.6 3.4 L-3116.7 -6.1 L-3136.0 -14.4 L-3152.6 -21.6 L-3166.4 -27.5 L-3177.4 -32.3 L-3185.7 -35.8 L-3191.2 -38.2 L-3194.0 -39.4 L-3194.0 -39.4 L-3192.5 -40.5 L-3189.6 -42.6 L-3185.1 -45.9 L-3179.2 -50.2 L-3171.8 -55.5 L-3162.9 -62.0 L-3152.6 -69.6 L-3140.8 -78.2 L-3125.1 -87.4 L-3105.7 -97.1 L-3082.6 -107.3 L-3055.6 -118.2 L-3024.8 -129.5 L-2990.3 -141.5 L-2952.0 -153.9 L-2909.9 -166.9 L-2866.7 -181.3 L-2822.4 -196.9 L-2777.1 -213.9 L-2730.8 -232.2 L-2683.3 -251.8 L-2634.8 -272.8 L-2585.3 -295.0 L-2534.6 -318.6 L-2484.7 -339.6 L-2435.5 -358.0 L-2387.0 -373.9 L-2339.3 -387.2 L-2292.2 -397.9 L-2245.9 -406.0 L-2200.3 -411.6 L-2155.4 -414.6 L-2115.0 -416.6 L-2079.2 -417.7 L-2047.8 -417.8 L-2021.1 -416.9 L-1998.8 -415.0 L-1981.0 -412.2 L-1967.8 -408.4 L-1959.1 -403.7 L-1947.8 -401.2 L-1933.7 -401.0 L-1917.1 -403.1 L-1897.8 -407.5 L-1875.8 -414.2 L-1851.2 -423.2 L-1823.9 -434.5 L-1794.0 -448.0 L-1765.5 -461.6 L-1738.5 -475.1 L-1712.9 -488.7 L-1688.8 -502.2 L-1666.2 -515.8 L-1645.0 -529.3 L-1625.3 -542.8 L-1607.0 -556.4 L-1582.1 -572.2 L-1550.6 -590.2 L-1512.5 -610.5 L-1467.8 -633.0 L-1416.5 -657.8 L-1358.5 -684.8 L-1294.0 -714.0 L-1222.8 -745.5 L-1159.4 -773.2 L-1103.8 -797.2 L-1055.9 -817.3 L-1015.8 -833.7 L-983.5 -846.3 L-958.9 -855.1 L-942.1 -860.1 L-933.0 -861.3 L-924.3 -861.7 L-916.0 -861.3 L-908.0 -860.0 L-900.3 -857.9 L-893.0 -854.9 L-886.0 -851.1 L-879.4 -846.5 L-873.2 -841.1 L-860.7 -836.5 L-842.1 -832.7 L-817.3 -829.7 L-786.3 -827.6 L-749.2 -826.3 L-705.9 -825.9 L-656.3 -826.3 L-600.7 -827.5 L-549.2 -829.0 L-502.0 -830.6 L-459.1 -832.5 L-420.4 -834.7 L-385.9 -837.0 L-355.7 -839.5 L-329.7 -842.3 L-307.9 -845.3 L-285.3 -850.0 L-261.9 -856.4 L-237.7 -864.4 L-212.6 -874.2 L-186.8 -885.7 L-160.1 -898.8 L-132.5 -913.6 L-104.2 -930.2 L-78.1 -944.8 L-54.3 -957.5 L-32.9 -968.2 L-13.8 -977.0 L3.1 -983.9 L17.6 -988.8 L29.8 -991.8 L39.7 -992.8 L53.9 -993.2 L72.4 -992.8 L95.1 -991.6 L122.1 -989.8 L153.3 -987.2 L188.8 -983.9 L228.5 -979.9 L272.6 -975.1 L312.1 -970.6 L347.3 -966.3 L378.0 -962.2 L404.3 -958.3 L426.1 -954.7 L443.5 -951.3 L456.5 -948.0 L465.0 -945.1 L472.4 -941.4 L478.7 -937.1 L483.9 -932.1 L488.0 -926.5 L491.0 -920.2 L492.9 -913.3 L493.6 -905.6 L493.3 -897.4 L496.0 -890.6 L501.7 -885.3 L510.5 -881.4 L522.3 -879.0 L537.2 -878.1 L555.1 -878.7 L576.1 -880.7 L600.1 -884.3 L641.8 -897.3 L701.2 -919.9 L778.3 -952.0 L873.0 -993.6 L985.4 -1044.7 L1115.5 -1105.4 L1263.3 -1175.5 L1428.8 -1255.2 L1579.1 -1327.2 L1714.2 -1391.3 L1834.1 -1447.6 L1938.9 -1496.2 L2028.5 -1537.0 L2102.9 -1570.0 L2162.1 -1595.2 L2206.1 -1612.6 L2245.1 -1629.0 L2279.0 -1644.3 L2307.9 -1658.6 L2331.7 -1671.9 L2350.5 -1684.2 L2364.2 -1695.4 L2372.9 -1705.6 L2376.6 -1714.7 L2379.2 -1724.1 L2380.7 -1733.6 L2381.2 -1743.4 L2380.6 -1753.3 L2378.9 -1763.4 L2376.1 -1773.8 L2372.3 -1784.3 L2367.5 -1795.0 L2360.1 -1804.7 L2350.2 -1813.3 L2337.7 -1820.9 L2322.7 -1827.4 L2305.3 -1832.9 L2285.2 -1837.3 L2262.7 -1840.6 L2237.7 -1842.9 L2215.9 -1846.5 L2197.5 -1851.6 L2182.5 -1857.9 L2170.7 -1865.7 L2162.3 -1874.8 L2157.2 -1885.3 L2155.4 -1897.1 L2157.0 -1910.3 L2162.5 -1930.0 L2171.9 -1956.2 L2185.2 -1988.9 L2202.4 -2028.2 L2223.6 -2073.9 L2248.6 -2126.2 L2277.6 -2184.9 L2310.5 -2250.2 L2344.4 -2320.6 L2379.3 -2396.1 L2415.3 -2476.8 L2452.2 -2562.6 L2490.2 -2653.4 L2529.3 -2749.5 L2569.3 -2850.6 L2610.4 -2956.9 L2644.7 -3051.4 L2672.3 -3134.3 L2693.2 -3205.4 L2707.4 -3264.7 L2714.9 -3312.4 L2715.6 -3348.3 L2709.6 -3372.6 L2696.9 -3385.0 L2687.0 -3397.1 L2680.0 -3408.6 L2675.7 -3419.6 L2674.2 -3430.2 L2675.5 -3440.2 L2679.6 -3449.8 L2686.6 -3458.9 L2696.3 -3467.6 L2707.6 -3475.7 L2720.3 -3483.4 L2734.4 -3490.5 L2750.1 -3497.2 L2767.2 -3503.4 L2785.9 -3509.1 L2806.0 -3514.4 L2827.5 -3519.1 L2851.9 -3528.5 L2879.1 -3542.4 L2909.1 -3560.9 L2941.9 -3584.1 L2977.5 -3611.8 L3015.9 -3644.1 L3057.1 -3681.1 L3101.1 -3722.6 L3139.7 -3758.9 L3172.7 -3790.1 L3200.2 -3816.0 L3222.2 -3836.8 L3238.7 -3852.4 L3249.7 -3862.7 L3255.2 -3867.9 L3255.2 -3867.9 L3259.4 -3866.3 L3267.8 -3862.9 L3280.4 -3857.9 L3297.2 -3851.2 L3318.2 -3842.9 L3343.4 -3832.8 L3372.8 -3821.1 L3406.3 -3807.8 L3437.2 -3785.7 L3465.3 -3754.9 L3490.7 -3715.5 L3513.3 -3667.4 L3533.2 -3610.6 L3550.3 -3545.1 L3564.7 -3470.9 L3576.3 -3388.0 L3592.0 -3313.0 L3611.6 -3245.9 L3635.2 -3186.7 L3662.8 -3135.3 L3694.3 -3091.8 L3729.9 -3056.2 L3769.4 -3028.4 L3812.9 -3008.5 L3860.4 -2988.9 L3911.8 -2969.6 L3967.3 -2950.5 L4026.7 -2931.6 L4090.1 -2913.1 L4157.5 -2894.8 L4228.9 -2876.7 L4304.2 -2859.0 L4376.6 -2844.2 L4446.1 -2832.5 L4512.7 -2823.9 L4576.4 -2818.2 L4637.2 -2815.6 L4695.1 -2816.1 L4750.0 -2819.6 L4802.0 -2826.1 L4851.1 -2829.4 L4897.1 -2829.7 L4940.2 -2826.7 L4980.3 -2820.7 L5017.5 -2811.4 L5051.6 -2799.1 L5082.8 -2783.6 L5111.0 -2764.9 L5135.6 -2748.6 L5156.8 -2734.6 L5174.4 -2723.0 L5188.5 -2713.6 L5199.0 -2706.7 L5206.1 -2702.0 L5209.6 -2699.7 L5209.6 -2699.7 L5209.4 -2696.9 L5209.1 -2691.3 L5208.6 -2682.9 L5207.9 -2671.7 L5207.0 -2657.8 L5206.0 -2641.0 L5204.7 -2621.4 L5203.4 -2599.1 L5200.1 -2576.0 L5195.0 -2552.2 L5188.0 -2527.6 L5179.1 -2502.2 L5168.3 -2476.2 L5155.7 -2449.3 L5141.2 -2421.8 L5124.9 -2393.4 L5110.1 -2364.0 L5096.9 -2333.3 L5085.2 -2301.6 L5075.1 -2268.7 L5066.6 -2234.6 L5059.6 -2199.4 L5054.2 -2163.1 L5050.4 -2125.6 L5049.5 -2077.9 L5051.6 -2020.0 L5056.7 -1951.9 L5064.7 -1873.5 L5075.6 -1784.9 L5089.6 -1686.0 L5106.4 -1577.0 L5126.3 -1457.7 L5142.5 -1351.8 L5155.2 -1259.3 L5164.4 -1180.3 L5169.9 -1114.7 L5171.9 -1062.5 L5170.4 -1023.7 L5165.2 -998.3 L5156.5 -986.3 L5142.2 -972.0 L5122.3 -955.3 L5096.8 -936.3 L5065.6 -914.9 L5028.9 -891.2 L4986.5 -865.1 L4938.5 -836.7 L4884.9 -805.9 L4825.1 -774.7 L4758.9 -743.0 L4686.4 -711.0 L4607.7 -678.5 L4522.7 -645.7 L4431.4 -612.4 L4333.8 -578.7 L4229.9 -544.5 L4132.8 -510.9 L4042.6 -477.7 L3959.2 -445.0 L3882.7 -412.8 L3812.9 -381.1 L3750.0 -349.9 L3694.0 -319.1 L3644.7 -288.9 L3594.0 -254.3 L3541.9 -215.4 L3488.3 -172.1 L3433.2 -124.5 L3376.7 -72.6 L3318.7 -16.3 L3259.2 44.3 L3198.3 109.2 L3144.8 169.7 L3098.6 225.7 L3059.9 277.2 L3028.5 324.2 L3004.4 366.8 L2987.8 405.0 L2978.5 438.7 L2976.6 467.9 L2975.6 496.0 L2975.5 523.2 L2976.3 549.3 L2978.0 574.4 L2980.7 598.4 L2984.3 621.4 L2988.7 643.4 L2994.1 664.3 L2998.4 686.2 L3001.7 709.0 L3003.8 732.8 L3004.8 757.5 L3004.8 783.2 L3003.7 809.8 L3001.4 837.3 L2998.1 865.8 L2993.7 894.0 L2988.0 921.9 L2981.2 949.5 L2973.2 976.8 L2964.0 1003.7 L2953.6 1030.4 L2942.1 1056.7 L2929.4 1082.8 L2914.3 1106.7 L2896.9 1128.5 L2877.1 1148.1 L2854.9 1165.6 L2830.3 1181.0 L2803.4 1194.2 L2774.1 1205.3 L2742.4 1214.3 L2700.5 1221.8 L2648.2 1227.8 L2585.7 1232.3 L2512.9 1235.2 L2429.8 1236.7 L2336.4 1236.7 L2232.7 1235.2 L2118.7 1232.3 L2006.4 1231.2 L1895.7 1232.0 L1786.7 1234.8 L1679.4 1239.4 L1573.7 1246.0 L1469.6 1254.5 L1367.2 1264.9 L1266.5 1277.2 L1173.1 1287.0 L1087.2 1294.2 L1008.6 1298.8 L937.4 1301.0 L873.7 1300.5 L817.3 1297.5 L768.3 1292.0 L726.7 1283.9 L689.3 1276.0 L655.9 1268.2 L626.7 1260.7 L601.7 1253.3 L580.8 1246.1 L564.0 1239.0 L551.3 1232.2 L542.8 1225.5 L535.2 1218.1 L528.5 1210.1 L522.8 1201.5 L518.0 1192.1 L514.2 1182.2 L511.3 1171.5 L509.3 1160.2 L508.2 1148.2 L509.6 1134.5 L513.3 1119.0 L519.3 1101.8 L527.8 1082.8 L538.6 1062.0 L551.8 1039.5 L567.3 1015.2 L585.2 989.2 L602.4 963.2 L618.7 937.3 L634.3 911.5 L649.1 885.7 L663.1 860.0 L676.3 834.3 L688.8 808.8 L700.4 783.2 L710.4 759.6 L718.8 737.7 L725.5 717.7 L730.5 699.4 L733.9 683.1 L735.7 668.5 L735.8 655.8 L734.2 644.9 L731.1 634.9 L726.6 625.9 L720.5 617.9 L712.9 610.9 L703.8 604.8 L693.3 599.7 L681.2 595.6 L667.6 592.4 L649.7 592.2 L627.4 594.9 L600.7 600.5 L569.6 609.0 L534.2 620.5 L494.4 634.9 L450.2 652.2 L401.7 672.4 L358.6 691.6 L321.1 709.8 L289.0 727.0 L262.5 743.2 L241.5 758.4 L226.0 772.6 L215.9 785.7 L211.4 797.8 L208.1 810.2 L206.1 822.8 L205.3 835.6 L205.7 848.6 L207.4 861.8 L210.3 875.3 L214.4 889.0 L219.8 902.9 L227.6 917.6 L237.6 933.2 L250.0 949.6 L264.7 966.8 L281.7 984.9 L301.1 1003.8 L322.8 1023.6 L346.8 1044.2 L368.3 1064.3 L387.4 1084.0 L404.1 1103.3 L418.2 1122.1 L430.0 1140.5 L439.2 1158.4 L446.0 1175.9 L450.4 1193.0 L452.9 1209.1 L453.6 1224.2 L452.5 1238.3 L449.5 1251.4 L444.7 1263.5 L438.1 1274.6 L429.7 1284.8 L419.4 1293.9 L406.9 1303.0 L392.1 1312.2 L375.0 1321.2 L355.7 1330.3 L334.2 1339.3 L310.3 1348.4 L284.2 1357.3 L255.9 1366.3 L227.6 1374.1 L199.5 1380.7 L171.6 1386.1 L143.7 1390.3 L116.0 1393.4 L88.4 1395.2 L61.0 1395.9 L33.7 1395.4 L-7.7 1397.2 L-63.2 1401.6 L-132.7 1408.3 L-216.3 1417.4 L-314.0 1429.0 L-425.8 1443.0 L-551.6 1459.4 L-691.5 1478.2 L-817.1 1495.7 L-928.4 1511.8 L-1025.3 1526.5 L-1108.0 1539.9 L-1176.3 1551.9 L-1230.3 1562.5 L-1270.1 1571.8 L-1295.5 1579.7 L-1317.7 1586.7 L-1336.7 1592.6 L-1352.6 1597.6 L-1365.3 1601.5 L-1374.8 1604.5 L-1381.2 1606.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.5 1605.7 L-1384.8 1602.3 L-1385.3 1597.2 L-1385.9 1590.3 L-1386.7 1581.7 L-1387.6 1571.4 Z M-2136.5 1827.8 L-2148.2 1810.8 L-2153.8 1792.4 L-2153.3 1772.8 L-2146.9 1751.9 L-2134.3 1729.7 L-2115.8 1706.3 L-2091.1 1681.6 L-2060.5 1655.6 L-2023.7 1628.3 L-1987.6 1606.5 L-1951.9 1590.2 L-1916.9 1579.3 L-1882.3 1574.0 L-1848.3 1574.1 L-1814.9 1579.7 L-1782.0 1590.7 L-1749.6 1607.3 L-1720.4 1623.3 L-1694.2 1638.8 L-1671.2 1653.7 L-1651.3 1668.2 L-1634.4 1682.1 L-1620.7 1695.4 L-1610.1 1708.3 L-1602.7 1720.6 L-1601.5 1732.5 L-1606.6 1743.9 L-1617.9 1754.9 L-1635.6 1765.4 L-1659.5 1775.6 L-1689.8 1785.2 L-1726.3 1794.5 L-1769.1 1803.3 L-1807.4 1810.2 L-1841.3 1815.3 L-1870.8 1818.5 L-1895.7 1819.8 L-1916.2 1819.2 L-1932.3 1816.8 L-1943.9 1812.5 L-1951.0 1806.4 L-1958.3 1801.0 L-1965.7 1796.3 L-1973.2 1792.5 L-1980.9 1789.4 L-1988.6 1787.1 L-1996.6 1785.6 L-2004.6 1784.8 L-2012.8 1784.8 L-2020.8 1786.4 L-2028.6 1789.6 L-2036.3 1794.4 L-2043.8 1800.9 L-2051.1 1808.9 L-2058.2 1818.5 L-2065.2 1829.8 L-2071.9 1842.6 L-2077.9 1853.8 L-2083.0 1863.5 L-2087.2 1871.5 L-2090.6 1877.9 L-2093.2 1882.7 L-2094.8 1885.9 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2097.2 1885.4 L-2100.1 1881.2 L-2104.4 1874.8 L-2110.3 1866.2 L-2117.6 1855.6 L-2126.3 1842.8 Z"/></clipPath>
+            <filter id="brilho" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path class="terra" d="M-1388.6 1559.4 L-1389.9 1545.7 L-1390.1 1533.1 L-1389.4 1521.6 L-1387.6 1511.3 L-1384.9 1502.0 L-1381.3 1493.9 L-1376.6 1486.9 L-1371.0 1481.0 L-1364.4 1476.3 L-1351.6 1472.6 L-1332.8 1470.0 L-1307.9 1468.5 L-1276.8 1468.1 L-1239.6 1468.7 L-1196.3 1470.4 L-1146.9 1473.2 L-1091.4 1477.1 L-1037.2 1479.2 L-984.3 1479.5 L-932.8 1478.0 L-882.5 1474.7 L-833.5 1469.7 L-785.8 1462.9 L-739.4 1454.3 L-694.4 1443.9 L-660.4 1431.4 L-637.6 1416.8 L-626.0 1400.1 L-625.5 1381.3 L-636.1 1360.3 L-657.8 1337.3 L-690.7 1312.1 L-734.7 1284.9 L-776.3 1259.9 L-815.4 1237.2 L-852.1 1216.9 L-886.2 1198.9 L-918.0 1183.1 L-947.3 1169.7 L-974.1 1158.6 L-998.4 1149.8 L-1025.9 1143.6 L-1056.4 1140.0 L-1089.9 1139.0 L-1126.5 1140.6 L-1166.2 1144.8 L-1209.0 1151.5 L-1254.8 1160.9 L-1303.7 1172.9 L-1349.5 1186.9 L-1392.1 1202.9 L-1431.5 1220.9 L-1467.8 1241.0 L-1500.9 1263.0 L-1530.9 1287.1 L-1557.7 1313.3 L-1581.3 1341.4 L-1604.3 1366.8 L-1626.5 1389.3 L-1648.0 1409.0 L-1668.8 1425.9 L-1688.9 1440.0 L-1708.3 1451.2 L-1726.9 1459.7 L-1744.8 1465.3 L-1762.0 1470.1 L-1778.5 1474.1 L-1794.3 1477.3 L-1809.3 1479.7 L-1823.7 1481.2 L-1837.3 1482.0 L-1850.2 1481.9 L-1862.4 1481.0 L-1876.0 1475.5 L-1891.0 1465.4 L-1907.4 1450.7 L-1925.2 1431.3 L-1944.5 1407.4 L-1965.1 1378.8 L-1987.2 1345.6 L-2010.7 1307.7 L-2032.3 1274.6 L-2052.0 1246.3 L-2069.8 1222.6 L-2085.7 1203.7 L-2099.8 1189.5 L-2111.9 1180.1 L-2122.1 1175.3 L-2130.5 1175.3 L-2139.8 1176.3 L-2149.9 1178.1 L-2161.0 1180.9 L-2173.0 1184.6 L-2186.0 1189.2 L-2199.8 1194.7 L-2214.5 1201.2 L-2230.2 1208.6 L-2246.0 1217.4 L-2261.9 1227.6 L-2278.0 1239.2 L-2294.1 1252.2 L-2310.5 1266.6 L-2326.9 1282.5 L-2343.5 1299.7 L-2360.2 1318.4 L-2381.6 1336.5 L-2407.9 1354.0 L-2438.9 1370.9 L-2474.6 1387.3 L-2515.2 1403.0 L-2560.4 1418.3 L-2610.5 1432.9 L-2665.3 1447.0 L-2714.0 1461.3 L-2756.6 1475.9 L-2793.1 1490.7 L-2823.4 1505.7 L-2847.7 1521.0 L-2865.8 1536.5 L-2877.8 1552.3 L-2883.8 1568.3 L-2889.3 1586.5 L-2894.6 1606.9 L-2899.5 1629.4 L-2904.2 1654.1 L-2908.4 1681.0 L-2912.4 1710.1 L-2916.0 1741.3 L-2919.3 1774.8 L-2917.5 1804.3 L-2910.4 1830.0 L-2898.2 1851.7 L-2880.8 1869.6 L-2858.2 1883.5 L-2830.5 1893.6 L-2797.5 1899.8 L-2759.4 1902.1 L-2723.8 1906.3 L-2690.5 1912.5 L-2659.7 1920.5 L-2631.4 1930.6 L-2605.4 1942.5 L-2581.9 1956.4 L-2560.9 1972.3 L-2542.3 1990.0 L-2528.5 2008.0 L-2519.5 2026.0 L-2515.4 2044.3 L-2516.1 2062.7 L-2521.6 2081.2 L-2532.0 2099.9 L-2547.1 2118.7 L-2567.2 2137.7 L-2586.7 2154.0 L-2605.8 2167.5 L-2624.4 2178.3 L-2642.6 2186.3 L-2660.4 2191.5 L-2677.6 2194.0 L-2694.4 2193.8 L-2710.8 2190.8 L-2728.2 2188.6 L-2746.6 2187.1 L-2766.1 2186.3 L-2786.7 2186.3 L-2808.2 2187.1 L-2830.9 2188.6 L-2854.5 2190.8 L-2879.2 2193.8 L-2900.8 2196.4 L-2919.4 2198.6 L-2934.8 2200.5 L-2947.2 2202.0 L-2956.4 2203.1 L-2962.6 2203.9 L-2965.7 2204.3 L-2965.7 2204.3 L-2966.8 2203.7 L-2968.8 2202.5 L-2972.0 2200.8 L-2976.1 2198.5 L-2981.4 2195.7 L-2987.6 2192.2 L-2994.9 2188.2 L-3003.3 2183.7 L-3014.1 2175.9 L-3027.5 2164.8 L-3043.4 2150.5 L-3061.7 2133.0 L-3082.6 2112.3 L-3105.9 2088.3 L-3131.8 2061.1 L-3160.2 2030.7 L-3185.1 2003.1 L-3206.6 1978.5 L-3224.6 1956.8 L-3239.2 1938.0 L-3250.4 1922.0 L-3258.2 1909.0 L-3262.5 1898.9 L-3263.3 1891.7 L-3261.7 1877.7 L-3257.6 1856.9 L-3251.1 1829.3 L-3242.0 1794.9 L-3230.5 1753.7 L-3216.5 1705.7 L-3200.0 1650.9 L-3181.0 1589.3 L-3162.1 1532.9 L-3143.1 1481.7 L-3124.1 1435.6 L-3105.2 1394.7 L-3086.2 1359.0 L-3067.2 1328.4 L-3048.3 1303.0 L-3029.3 1282.7 L-3007.6 1262.8 L-2983.2 1243.2 L-2956.0 1223.9 L-2926.0 1204.9 L-2893.4 1186.2 L-2858.0 1167.8 L-2819.8 1149.7 L-2778.9 1132.0 L-2742.1 1116.7 L-2709.2 1104.1 L-2680.4 1094.0 L-2655.6 1086.4 L-2634.8 1081.4 L-2618.1 1078.9 L-2605.4 1079.0 L-2596.7 1081.6 L-2583.0 1083.2 L-2564.4 1083.6 L-2540.9 1082.8 L-2512.5 1081.0 L-2479.1 1078.0 L-2440.8 1073.9 L-2397.5 1068.7 L-2349.3 1062.4 L-2303.9 1055.3 L-2261.2 1047.4 L-2221.3 1038.8 L-2184.1 1029.3 L-2149.7 1019.2 L-2118.1 1008.2 L-2089.3 996.5 L-2063.2 984.0 L-2036.7 968.3 L-2010.0 949.5 L-1982.9 927.5 L-1955.5 902.4 L-1927.8 874.0 L-1899.7 842.5 L-1871.3 807.9 L-1842.6 770.0 L-1819.1 733.3 L-1800.9 697.8 L-1787.8 663.3 L-1780.0 630.0 L-1777.4 597.7 L-1780.0 566.6 L-1787.8 536.7 L-1800.9 507.8 L-1816.0 482.5 L-1833.1 460.8 L-1852.4 442.7 L-1873.7 428.2 L-1897.1 417.3 L-1922.5 410.0 L-1950.1 406.2 L-1979.6 406.0 L-2012.4 407.0 L-2048.3 409.2 L-2087.3 412.6 L-2129.5 417.2 L-2174.8 423.0 L-2223.3 429.9 L-2275.0 438.0 L-2329.8 447.4 L-2381.6 454.7 L-2430.4 459.9 L-2476.2 463.2 L-2519.0 464.4 L-2558.8 463.6 L-2595.6 460.8 L-2629.4 456.0 L-2660.2 449.1 L-2689.9 439.6 L-2718.3 427.5 L-2745.6 412.7 L-2771.7 395.3 L-2796.6 375.2 L-2820.4 352.5 L-2843.0 327.2 L-2864.4 299.2 L-2884.3 272.2 L-2902.8 246.0 L-2919.8 220.8 L-2935.4 196.6 L-2949.5 173.2 L-2962.2 150.8 L-2973.4 129.3 L-2983.1 108.7 L-2994.4 89.5 L-3007.2 71.7 L-3021.6 55.2 L-3037.5 40.2 L-3055.0 26.5 L-3074.0 14.3 L-3094.6 3.4 L-3116.7 -6.1 L-3136.0 -14.4 L-3152.6 -21.6 L-3166.4 -27.5 L-3177.4 -32.3 L-3185.7 -35.8 L-3191.2 -38.2 L-3194.0 -39.4 L-3194.0 -39.4 L-3192.5 -40.5 L-3189.6 -42.6 L-3185.1 -45.9 L-3179.2 -50.2 L-3171.8 -55.5 L-3162.9 -62.0 L-3152.6 -69.6 L-3140.8 -78.2 L-3125.1 -87.4 L-3105.7 -97.1 L-3082.6 -107.3 L-3055.6 -118.2 L-3024.8 -129.5 L-2990.3 -141.5 L-2952.0 -153.9 L-2909.9 -166.9 L-2866.7 -181.3 L-2822.4 -196.9 L-2777.1 -213.9 L-2730.8 -232.2 L-2683.3 -251.8 L-2634.8 -272.8 L-2585.3 -295.0 L-2534.6 -318.6 L-2484.7 -339.6 L-2435.5 -358.0 L-2387.0 -373.9 L-2339.3 -387.2 L-2292.2 -397.9 L-2245.9 -406.0 L-2200.3 -411.6 L-2155.4 -414.6 L-2115.0 -416.6 L-2079.2 -417.7 L-2047.8 -417.8 L-2021.1 -416.9 L-1998.8 -415.0 L-1981.0 -412.2 L-1967.8 -408.4 L-1959.1 -403.7 L-1947.8 -401.2 L-1933.7 -401.0 L-1917.1 -403.1 L-1897.8 -407.5 L-1875.8 -414.2 L-1851.2 -423.2 L-1823.9 -434.5 L-1794.0 -448.0 L-1765.5 -461.6 L-1738.5 -475.1 L-1712.9 -488.7 L-1688.8 -502.2 L-1666.2 -515.8 L-1645.0 -529.3 L-1625.3 -542.8 L-1607.0 -556.4 L-1582.1 -572.2 L-1550.6 -590.2 L-1512.5 -610.5 L-1467.8 -633.0 L-1416.5 -657.8 L-1358.5 -684.8 L-1294.0 -714.0 L-1222.8 -745.5 L-1159.4 -773.2 L-1103.8 -797.2 L-1055.9 -817.3 L-1015.8 -833.7 L-983.5 -846.3 L-958.9 -855.1 L-942.1 -860.1 L-933.0 -861.3 L-924.3 -861.7 L-916.0 -861.3 L-908.0 -860.0 L-900.3 -857.9 L-893.0 -854.9 L-886.0 -851.1 L-879.4 -846.5 L-873.2 -841.1 L-860.7 -836.5 L-842.1 -832.7 L-817.3 -829.7 L-786.3 -827.6 L-749.2 -826.3 L-705.9 -825.9 L-656.3 -826.3 L-600.7 -827.5 L-549.2 -829.0 L-502.0 -830.6 L-459.1 -832.5 L-420.4 -834.7 L-385.9 -837.0 L-355.7 -839.5 L-329.7 -842.3 L-307.9 -845.3 L-285.3 -850.0 L-261.9 -856.4 L-237.7 -864.4 L-212.6 -874.2 L-186.8 -885.7 L-160.1 -898.8 L-132.5 -913.6 L-104.2 -930.2 L-78.1 -944.8 L-54.3 -957.5 L-32.9 -968.2 L-13.8 -977.0 L3.1 -983.9 L17.6 -988.8 L29.8 -991.8 L39.7 -992.8 L53.9 -993.2 L72.4 -992.8 L95.1 -991.6 L122.1 -989.8 L153.3 -987.2 L188.8 -983.9 L228.5 -979.9 L272.6 -975.1 L312.1 -970.6 L347.3 -966.3 L378.0 -962.2 L404.3 -958.3 L426.1 -954.7 L443.5 -951.3 L456.5 -948.0 L465.0 -945.1 L472.4 -941.4 L478.7 -937.1 L483.9 -932.1 L488.0 -926.5 L491.0 -920.2 L492.9 -913.3 L493.6 -905.6 L493.3 -897.4 L496.0 -890.6 L501.7 -885.3 L510.5 -881.4 L522.3 -879.0 L537.2 -878.1 L555.1 -878.7 L576.1 -880.7 L600.1 -884.3 L641.8 -897.3 L701.2 -919.9 L778.3 -952.0 L873.0 -993.6 L985.4 -1044.7 L1115.5 -1105.4 L1263.3 -1175.5 L1428.8 -1255.2 L1579.1 -1327.2 L1714.2 -1391.3 L1834.1 -1447.6 L1938.9 -1496.2 L2028.5 -1537.0 L2102.9 -1570.0 L2162.1 -1595.2 L2206.1 -1612.6 L2245.1 -1629.0 L2279.0 -1644.3 L2307.9 -1658.6 L2331.7 -1671.9 L2350.5 -1684.2 L2364.2 -1695.4 L2372.9 -1705.6 L2376.6 -1714.7 L2379.2 -1724.1 L2380.7 -1733.6 L2381.2 -1743.4 L2380.6 -1753.3 L2378.9 -1763.4 L2376.1 -1773.8 L2372.3 -1784.3 L2367.5 -1795.0 L2360.1 -1804.7 L2350.2 -1813.3 L2337.7 -1820.9 L2322.7 -1827.4 L2305.3 -1832.9 L2285.2 -1837.3 L2262.7 -1840.6 L2237.7 -1842.9 L2215.9 -1846.5 L2197.5 -1851.6 L2182.5 -1857.9 L2170.7 -1865.7 L2162.3 -1874.8 L2157.2 -1885.3 L2155.4 -1897.1 L2157.0 -1910.3 L2162.5 -1930.0 L2171.9 -1956.2 L2185.2 -1988.9 L2202.4 -2028.2 L2223.6 -2073.9 L2248.6 -2126.2 L2277.6 -2184.9 L2310.5 -2250.2 L2344.4 -2320.6 L2379.3 -2396.1 L2415.3 -2476.8 L2452.2 -2562.6 L2490.2 -2653.4 L2529.3 -2749.5 L2569.3 -2850.6 L2610.4 -2956.9 L2644.7 -3051.4 L2672.3 -3134.3 L2693.2 -3205.4 L2707.4 -3264.7 L2714.9 -3312.4 L2715.6 -3348.3 L2709.6 -3372.6 L2696.9 -3385.0 L2687.0 -3397.1 L2680.0 -3408.6 L2675.7 -3419.6 L2674.2 -3430.2 L2675.5 -3440.2 L2679.6 -3449.8 L2686.6 -3458.9 L2696.3 -3467.6 L2707.6 -3475.7 L2720.3 -3483.4 L2734.4 -3490.5 L2750.1 -3497.2 L2767.2 -3503.4 L2785.9 -3509.1 L2806.0 -3514.4 L2827.5 -3519.1 L2851.9 -3528.5 L2879.1 -3542.4 L2909.1 -3560.9 L2941.9 -3584.1 L2977.5 -3611.8 L3015.9 -3644.1 L3057.1 -3681.1 L3101.1 -3722.6 L3139.7 -3758.9 L3172.7 -3790.1 L3200.2 -3816.0 L3222.2 -3836.8 L3238.7 -3852.4 L3249.7 -3862.7 L3255.2 -3867.9 L3255.2 -3867.9 L3259.4 -3866.3 L3267.8 -3862.9 L3280.4 -3857.9 L3297.2 -3851.2 L3318.2 -3842.9 L3343.4 -3832.8 L3372.8 -3821.1 L3406.3 -3807.8 L3437.2 -3785.7 L3465.3 -3754.9 L3490.7 -3715.5 L3513.3 -3667.4 L3533.2 -3610.6 L3550.3 -3545.1 L3564.7 -3470.9 L3576.3 -3388.0 L3592.0 -3313.0 L3611.6 -3245.9 L3635.2 -3186.7 L3662.8 -3135.3 L3694.3 -3091.8 L3729.9 -3056.2 L3769.4 -3028.4 L3812.9 -3008.5 L3860.4 -2988.9 L3911.8 -2969.6 L3967.3 -2950.5 L4026.7 -2931.6 L4090.1 -2913.1 L4157.5 -2894.8 L4228.9 -2876.7 L4304.2 -2859.0 L4376.6 -2844.2 L4446.1 -2832.5 L4512.7 -2823.9 L4576.4 -2818.2 L4637.2 -2815.6 L4695.1 -2816.1 L4750.0 -2819.6 L4802.0 -2826.1 L4851.1 -2829.4 L4897.1 -2829.7 L4940.2 -2826.7 L4980.3 -2820.7 L5017.5 -2811.4 L5051.6 -2799.1 L5082.8 -2783.6 L5111.0 -2764.9 L5135.6 -2748.6 L5156.8 -2734.6 L5174.4 -2723.0 L5188.5 -2713.6 L5199.0 -2706.7 L5206.1 -2702.0 L5209.6 -2699.7 L5209.6 -2699.7 L5209.4 -2696.9 L5209.1 -2691.3 L5208.6 -2682.9 L5207.9 -2671.7 L5207.0 -2657.8 L5206.0 -2641.0 L5204.7 -2621.4 L5203.4 -2599.1 L5200.1 -2576.0 L5195.0 -2552.2 L5188.0 -2527.6 L5179.1 -2502.2 L5168.3 -2476.2 L5155.7 -2449.3 L5141.2 -2421.8 L5124.9 -2393.4 L5110.1 -2364.0 L5096.9 -2333.3 L5085.2 -2301.6 L5075.1 -2268.7 L5066.6 -2234.6 L5059.6 -2199.4 L5054.2 -2163.1 L5050.4 -2125.6 L5049.5 -2077.9 L5051.6 -2020.0 L5056.7 -1951.9 L5064.7 -1873.5 L5075.6 -1784.9 L5089.6 -1686.0 L5106.4 -1577.0 L5126.3 -1457.7 L5142.5 -1351.8 L5155.2 -1259.3 L5164.4 -1180.3 L5169.9 -1114.7 L5171.9 -1062.5 L5170.4 -1023.7 L5165.2 -998.3 L5156.5 -986.3 L5142.2 -972.0 L5122.3 -955.3 L5096.8 -936.3 L5065.6 -914.9 L5028.9 -891.2 L4986.5 -865.1 L4938.5 -836.7 L4884.9 -805.9 L4825.1 -774.7 L4758.9 -743.0 L4686.4 -711.0 L4607.7 -678.5 L4522.7 -645.7 L4431.4 -612.4 L4333.8 -578.7 L4229.9 -544.5 L4132.8 -510.9 L4042.6 -477.7 L3959.2 -445.0 L3882.7 -412.8 L3812.9 -381.1 L3750.0 -349.9 L3694.0 -319.1 L3644.7 -288.9 L3594.0 -254.3 L3541.9 -215.4 L3488.3 -172.1 L3433.2 -124.5 L3376.7 -72.6 L3318.7 -16.3 L3259.2 44.3 L3198.3 109.2 L3144.8 169.7 L3098.6 225.7 L3059.9 277.2 L3028.5 324.2 L3004.4 366.8 L2987.8 405.0 L2978.5 438.7 L2976.6 467.9 L2975.6 496.0 L2975.5 523.2 L2976.3 549.3 L2978.0 574.4 L2980.7 598.4 L2984.3 621.4 L2988.7 643.4 L2994.1 664.3 L2998.4 686.2 L3001.7 709.0 L3003.8 732.8 L3004.8 757.5 L3004.8 783.2 L3003.7 809.8 L3001.4 837.3 L2998.1 865.8 L2993.7 894.0 L2988.0 921.9 L2981.2 949.5 L2973.2 976.8 L2964.0 1003.7 L2953.6 1030.4 L2942.1 1056.7 L2929.4 1082.8 L2914.3 1106.7 L2896.9 1128.5 L2877.1 1148.1 L2854.9 1165.6 L2830.3 1181.0 L2803.4 1194.2 L2774.1 1205.3 L2742.4 1214.3 L2700.5 1221.8 L2648.2 1227.8 L2585.7 1232.3 L2512.9 1235.2 L2429.8 1236.7 L2336.4 1236.7 L2232.7 1235.2 L2118.7 1232.3 L2006.4 1231.2 L1895.7 1232.0 L1786.7 1234.8 L1679.4 1239.4 L1573.7 1246.0 L1469.6 1254.5 L1367.2 1264.9 L1266.5 1277.2 L1173.1 1287.0 L1087.2 1294.2 L1008.6 1298.8 L937.4 1301.0 L873.7 1300.5 L817.3 1297.5 L768.3 1292.0 L726.7 1283.9 L689.3 1276.0 L655.9 1268.2 L626.7 1260.7 L601.7 1253.3 L580.8 1246.1 L564.0 1239.0 L551.3 1232.2 L542.8 1225.5 L535.2 1218.1 L528.5 1210.1 L522.8 1201.5 L518.0 1192.1 L514.2 1182.2 L511.3 1171.5 L509.3 1160.2 L508.2 1148.2 L509.6 1134.5 L513.3 1119.0 L519.3 1101.8 L527.8 1082.8 L538.6 1062.0 L551.8 1039.5 L567.3 1015.2 L585.2 989.2 L602.4 963.2 L618.7 937.3 L634.3 911.5 L649.1 885.7 L663.1 860.0 L676.3 834.3 L688.8 808.8 L700.4 783.2 L710.4 759.6 L718.8 737.7 L725.5 717.7 L730.5 699.4 L733.9 683.1 L735.7 668.5 L735.8 655.8 L734.2 644.9 L731.1 634.9 L726.6 625.9 L720.5 617.9 L712.9 610.9 L703.8 604.8 L693.3 599.7 L681.2 595.6 L667.6 592.4 L649.7 592.2 L627.4 594.9 L600.7 600.5 L569.6 609.0 L534.2 620.5 L494.4 634.9 L450.2 652.2 L401.7 672.4 L358.6 691.6 L321.1 709.8 L289.0 727.0 L262.5 743.2 L241.5 758.4 L226.0 772.6 L215.9 785.7 L211.4 797.8 L208.1 810.2 L206.1 822.8 L205.3 835.6 L205.7 848.6 L207.4 861.8 L210.3 875.3 L214.4 889.0 L219.8 902.9 L227.6 917.6 L237.6 933.2 L250.0 949.6 L264.7 966.8 L281.7 984.9 L301.1 1003.8 L322.8 1023.6 L346.8 1044.2 L368.3 1064.3 L387.4 1084.0 L404.1 1103.3 L418.2 1122.1 L430.0 1140.5 L439.2 1158.4 L446.0 1175.9 L450.4 1193.0 L452.9 1209.1 L453.6 1224.2 L452.5 1238.3 L449.5 1251.4 L444.7 1263.5 L438.1 1274.6 L429.7 1284.8 L419.4 1293.9 L406.9 1303.0 L392.1 1312.2 L375.0 1321.2 L355.7 1330.3 L334.2 1339.3 L310.3 1348.4 L284.2 1357.3 L255.9 1366.3 L227.6 1374.1 L199.5 1380.7 L171.6 1386.1 L143.7 1390.3 L116.0 1393.4 L88.4 1395.2 L61.0 1395.9 L33.7 1395.4 L-7.7 1397.2 L-63.2 1401.6 L-132.7 1408.3 L-216.3 1417.4 L-314.0 1429.0 L-425.8 1443.0 L-551.6 1459.4 L-691.5 1478.2 L-817.1 1495.7 L-928.4 1511.8 L-1025.3 1526.5 L-1108.0 1539.9 L-1176.3 1551.9 L-1230.3 1562.5 L-1270.1 1571.8 L-1295.5 1579.7 L-1317.7 1586.7 L-1336.7 1592.6 L-1352.6 1597.6 L-1365.3 1601.5 L-1374.8 1604.5 L-1381.2 1606.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.5 1605.7 L-1384.8 1602.3 L-1385.3 1597.2 L-1385.9 1590.3 L-1386.7 1581.7 L-1387.6 1571.4 Z M-2136.5 1827.8 L-2148.2 1810.8 L-2153.8 1792.4 L-2153.3 1772.8 L-2146.9 1751.9 L-2134.3 1729.7 L-2115.8 1706.3 L-2091.1 1681.6 L-2060.5 1655.6 L-2023.7 1628.3 L-1987.6 1606.5 L-1951.9 1590.2 L-1916.9 1579.3 L-1882.3 1574.0 L-1848.3 1574.1 L-1814.9 1579.7 L-1782.0 1590.7 L-1749.6 1607.3 L-1720.4 1623.3 L-1694.2 1638.8 L-1671.2 1653.7 L-1651.3 1668.2 L-1634.4 1682.1 L-1620.7 1695.4 L-1610.1 1708.3 L-1602.7 1720.6 L-1601.5 1732.5 L-1606.6 1743.9 L-1617.9 1754.9 L-1635.6 1765.4 L-1659.5 1775.6 L-1689.8 1785.2 L-1726.3 1794.5 L-1769.1 1803.3 L-1807.4 1810.2 L-1841.3 1815.3 L-1870.8 1818.5 L-1895.7 1819.8 L-1916.2 1819.2 L-1932.3 1816.8 L-1943.9 1812.5 L-1951.0 1806.4 L-1958.3 1801.0 L-1965.7 1796.3 L-1973.2 1792.5 L-1980.9 1789.4 L-1988.6 1787.1 L-1996.6 1785.6 L-2004.6 1784.8 L-2012.8 1784.8 L-2020.8 1786.4 L-2028.6 1789.6 L-2036.3 1794.4 L-2043.8 1800.9 L-2051.1 1808.9 L-2058.2 1818.5 L-2065.2 1829.8 L-2071.9 1842.6 L-2077.9 1853.8 L-2083.0 1863.5 L-2087.2 1871.5 L-2090.6 1877.9 L-2093.2 1882.7 L-2094.8 1885.9 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2097.2 1885.4 L-2100.1 1881.2 L-2104.4 1874.8 L-2110.3 1866.2 L-2117.6 1855.6 L-2126.3 1842.8 Z"/>
+          <rect width="1000" height="895" fill="url(#pts)" clip-path="url(#terra)"/>
+          <path class="costa" id="costa" d="M-1388.6 1559.4 L-1389.9 1545.7 L-1390.1 1533.1 L-1389.4 1521.6 L-1387.6 1511.3 L-1384.9 1502.0 L-1381.3 1493.9 L-1376.6 1486.9 L-1371.0 1481.0 L-1364.4 1476.3 L-1351.6 1472.6 L-1332.8 1470.0 L-1307.9 1468.5 L-1276.8 1468.1 L-1239.6 1468.7 L-1196.3 1470.4 L-1146.9 1473.2 L-1091.4 1477.1 L-1037.2 1479.2 L-984.3 1479.5 L-932.8 1478.0 L-882.5 1474.7 L-833.5 1469.7 L-785.8 1462.9 L-739.4 1454.3 L-694.4 1443.9 L-660.4 1431.4 L-637.6 1416.8 L-626.0 1400.1 L-625.5 1381.3 L-636.1 1360.3 L-657.8 1337.3 L-690.7 1312.1 L-734.7 1284.9 L-776.3 1259.9 L-815.4 1237.2 L-852.1 1216.9 L-886.2 1198.9 L-918.0 1183.1 L-947.3 1169.7 L-974.1 1158.6 L-998.4 1149.8 L-1025.9 1143.6 L-1056.4 1140.0 L-1089.9 1139.0 L-1126.5 1140.6 L-1166.2 1144.8 L-1209.0 1151.5 L-1254.8 1160.9 L-1303.7 1172.9 L-1349.5 1186.9 L-1392.1 1202.9 L-1431.5 1220.9 L-1467.8 1241.0 L-1500.9 1263.0 L-1530.9 1287.1 L-1557.7 1313.3 L-1581.3 1341.4 L-1604.3 1366.8 L-1626.5 1389.3 L-1648.0 1409.0 L-1668.8 1425.9 L-1688.9 1440.0 L-1708.3 1451.2 L-1726.9 1459.7 L-1744.8 1465.3 L-1762.0 1470.1 L-1778.5 1474.1 L-1794.3 1477.3 L-1809.3 1479.7 L-1823.7 1481.2 L-1837.3 1482.0 L-1850.2 1481.9 L-1862.4 1481.0 L-1876.0 1475.5 L-1891.0 1465.4 L-1907.4 1450.7 L-1925.2 1431.3 L-1944.5 1407.4 L-1965.1 1378.8 L-1987.2 1345.6 L-2010.7 1307.7 L-2032.3 1274.6 L-2052.0 1246.3 L-2069.8 1222.6 L-2085.7 1203.7 L-2099.8 1189.5 L-2111.9 1180.1 L-2122.1 1175.3 L-2130.5 1175.3 L-2139.8 1176.3 L-2149.9 1178.1 L-2161.0 1180.9 L-2173.0 1184.6 L-2186.0 1189.2 L-2199.8 1194.7 L-2214.5 1201.2 L-2230.2 1208.6 L-2246.0 1217.4 L-2261.9 1227.6 L-2278.0 1239.2 L-2294.1 1252.2 L-2310.5 1266.6 L-2326.9 1282.5 L-2343.5 1299.7 L-2360.2 1318.4 L-2381.6 1336.5 L-2407.9 1354.0 L-2438.9 1370.9 L-2474.6 1387.3 L-2515.2 1403.0 L-2560.4 1418.3 L-2610.5 1432.9 L-2665.3 1447.0 L-2714.0 1461.3 L-2756.6 1475.9 L-2793.1 1490.7 L-2823.4 1505.7 L-2847.7 1521.0 L-2865.8 1536.5 L-2877.8 1552.3 L-2883.8 1568.3 L-2889.3 1586.5 L-2894.6 1606.9 L-2899.5 1629.4 L-2904.2 1654.1 L-2908.4 1681.0 L-2912.4 1710.1 L-2916.0 1741.3 L-2919.3 1774.8 L-2917.5 1804.3 L-2910.4 1830.0 L-2898.2 1851.7 L-2880.8 1869.6 L-2858.2 1883.5 L-2830.5 1893.6 L-2797.5 1899.8 L-2759.4 1902.1 L-2723.8 1906.3 L-2690.5 1912.5 L-2659.7 1920.5 L-2631.4 1930.6 L-2605.4 1942.5 L-2581.9 1956.4 L-2560.9 1972.3 L-2542.3 1990.0 L-2528.5 2008.0 L-2519.5 2026.0 L-2515.4 2044.3 L-2516.1 2062.7 L-2521.6 2081.2 L-2532.0 2099.9 L-2547.1 2118.7 L-2567.2 2137.7 L-2586.7 2154.0 L-2605.8 2167.5 L-2624.4 2178.3 L-2642.6 2186.3 L-2660.4 2191.5 L-2677.6 2194.0 L-2694.4 2193.8 L-2710.8 2190.8 L-2728.2 2188.6 L-2746.6 2187.1 L-2766.1 2186.3 L-2786.7 2186.3 L-2808.2 2187.1 L-2830.9 2188.6 L-2854.5 2190.8 L-2879.2 2193.8 L-2900.8 2196.4 L-2919.4 2198.6 L-2934.8 2200.5 L-2947.2 2202.0 L-2956.4 2203.1 L-2962.6 2203.9 L-2965.7 2204.3 L-2965.7 2204.3 L-2966.8 2203.7 L-2968.8 2202.5 L-2972.0 2200.8 L-2976.1 2198.5 L-2981.4 2195.7 L-2987.6 2192.2 L-2994.9 2188.2 L-3003.3 2183.7 L-3014.1 2175.9 L-3027.5 2164.8 L-3043.4 2150.5 L-3061.7 2133.0 L-3082.6 2112.3 L-3105.9 2088.3 L-3131.8 2061.1 L-3160.2 2030.7 L-3185.1 2003.1 L-3206.6 1978.5 L-3224.6 1956.8 L-3239.2 1938.0 L-3250.4 1922.0 L-3258.2 1909.0 L-3262.5 1898.9 L-3263.3 1891.7 L-3261.7 1877.7 L-3257.6 1856.9 L-3251.1 1829.3 L-3242.0 1794.9 L-3230.5 1753.7 L-3216.5 1705.7 L-3200.0 1650.9 L-3181.0 1589.3 L-3162.1 1532.9 L-3143.1 1481.7 L-3124.1 1435.6 L-3105.2 1394.7 L-3086.2 1359.0 L-3067.2 1328.4 L-3048.3 1303.0 L-3029.3 1282.7 L-3007.6 1262.8 L-2983.2 1243.2 L-2956.0 1223.9 L-2926.0 1204.9 L-2893.4 1186.2 L-2858.0 1167.8 L-2819.8 1149.7 L-2778.9 1132.0 L-2742.1 1116.7 L-2709.2 1104.1 L-2680.4 1094.0 L-2655.6 1086.4 L-2634.8 1081.4 L-2618.1 1078.9 L-2605.4 1079.0 L-2596.7 1081.6 L-2583.0 1083.2 L-2564.4 1083.6 L-2540.9 1082.8 L-2512.5 1081.0 L-2479.1 1078.0 L-2440.8 1073.9 L-2397.5 1068.7 L-2349.3 1062.4 L-2303.9 1055.3 L-2261.2 1047.4 L-2221.3 1038.8 L-2184.1 1029.3 L-2149.7 1019.2 L-2118.1 1008.2 L-2089.3 996.5 L-2063.2 984.0 L-2036.7 968.3 L-2010.0 949.5 L-1982.9 927.5 L-1955.5 902.4 L-1927.8 874.0 L-1899.7 842.5 L-1871.3 807.9 L-1842.6 770.0 L-1819.1 733.3 L-1800.9 697.8 L-1787.8 663.3 L-1780.0 630.0 L-1777.4 597.7 L-1780.0 566.6 L-1787.8 536.7 L-1800.9 507.8 L-1816.0 482.5 L-1833.1 460.8 L-1852.4 442.7 L-1873.7 428.2 L-1897.1 417.3 L-1922.5 410.0 L-1950.1 406.2 L-1979.6 406.0 L-2012.4 407.0 L-2048.3 409.2 L-2087.3 412.6 L-2129.5 417.2 L-2174.8 423.0 L-2223.3 429.9 L-2275.0 438.0 L-2329.8 447.4 L-2381.6 454.7 L-2430.4 459.9 L-2476.2 463.2 L-2519.0 464.4 L-2558.8 463.6 L-2595.6 460.8 L-2629.4 456.0 L-2660.2 449.1 L-2689.9 439.6 L-2718.3 427.5 L-2745.6 412.7 L-2771.7 395.3 L-2796.6 375.2 L-2820.4 352.5 L-2843.0 327.2 L-2864.4 299.2 L-2884.3 272.2 L-2902.8 246.0 L-2919.8 220.8 L-2935.4 196.6 L-2949.5 173.2 L-2962.2 150.8 L-2973.4 129.3 L-2983.1 108.7 L-2994.4 89.5 L-3007.2 71.7 L-3021.6 55.2 L-3037.5 40.2 L-3055.0 26.5 L-3074.0 14.3 L-3094.6 3.4 L-3116.7 -6.1 L-3136.0 -14.4 L-3152.6 -21.6 L-3166.4 -27.5 L-3177.4 -32.3 L-3185.7 -35.8 L-3191.2 -38.2 L-3194.0 -39.4 L-3194.0 -39.4 L-3192.5 -40.5 L-3189.6 -42.6 L-3185.1 -45.9 L-3179.2 -50.2 L-3171.8 -55.5 L-3162.9 -62.0 L-3152.6 -69.6 L-3140.8 -78.2 L-3125.1 -87.4 L-3105.7 -97.1 L-3082.6 -107.3 L-3055.6 -118.2 L-3024.8 -129.5 L-2990.3 -141.5 L-2952.0 -153.9 L-2909.9 -166.9 L-2866.7 -181.3 L-2822.4 -196.9 L-2777.1 -213.9 L-2730.8 -232.2 L-2683.3 -251.8 L-2634.8 -272.8 L-2585.3 -295.0 L-2534.6 -318.6 L-2484.7 -339.6 L-2435.5 -358.0 L-2387.0 -373.9 L-2339.3 -387.2 L-2292.2 -397.9 L-2245.9 -406.0 L-2200.3 -411.6 L-2155.4 -414.6 L-2115.0 -416.6 L-2079.2 -417.7 L-2047.8 -417.8 L-2021.1 -416.9 L-1998.8 -415.0 L-1981.0 -412.2 L-1967.8 -408.4 L-1959.1 -403.7 L-1947.8 -401.2 L-1933.7 -401.0 L-1917.1 -403.1 L-1897.8 -407.5 L-1875.8 -414.2 L-1851.2 -423.2 L-1823.9 -434.5 L-1794.0 -448.0 L-1765.5 -461.6 L-1738.5 -475.1 L-1712.9 -488.7 L-1688.8 -502.2 L-1666.2 -515.8 L-1645.0 -529.3 L-1625.3 -542.8 L-1607.0 -556.4 L-1582.1 -572.2 L-1550.6 -590.2 L-1512.5 -610.5 L-1467.8 -633.0 L-1416.5 -657.8 L-1358.5 -684.8 L-1294.0 -714.0 L-1222.8 -745.5 L-1159.4 -773.2 L-1103.8 -797.2 L-1055.9 -817.3 L-1015.8 -833.7 L-983.5 -846.3 L-958.9 -855.1 L-942.1 -860.1 L-933.0 -861.3 L-924.3 -861.7 L-916.0 -861.3 L-908.0 -860.0 L-900.3 -857.9 L-893.0 -854.9 L-886.0 -851.1 L-879.4 -846.5 L-873.2 -841.1 L-860.7 -836.5 L-842.1 -832.7 L-817.3 -829.7 L-786.3 -827.6 L-749.2 -826.3 L-705.9 -825.9 L-656.3 -826.3 L-600.7 -827.5 L-549.2 -829.0 L-502.0 -830.6 L-459.1 -832.5 L-420.4 -834.7 L-385.9 -837.0 L-355.7 -839.5 L-329.7 -842.3 L-307.9 -845.3 L-285.3 -850.0 L-261.9 -856.4 L-237.7 -864.4 L-212.6 -874.2 L-186.8 -885.7 L-160.1 -898.8 L-132.5 -913.6 L-104.2 -930.2 L-78.1 -944.8 L-54.3 -957.5 L-32.9 -968.2 L-13.8 -977.0 L3.1 -983.9 L17.6 -988.8 L29.8 -991.8 L39.7 -992.8 L53.9 -993.2 L72.4 -992.8 L95.1 -991.6 L122.1 -989.8 L153.3 -987.2 L188.8 -983.9 L228.5 -979.9 L272.6 -975.1 L312.1 -970.6 L347.3 -966.3 L378.0 -962.2 L404.3 -958.3 L426.1 -954.7 L443.5 -951.3 L456.5 -948.0 L465.0 -945.1 L472.4 -941.4 L478.7 -937.1 L483.9 -932.1 L488.0 -926.5 L491.0 -920.2 L492.9 -913.3 L493.6 -905.6 L493.3 -897.4 L496.0 -890.6 L501.7 -885.3 L510.5 -881.4 L522.3 -879.0 L537.2 -878.1 L555.1 -878.7 L576.1 -880.7 L600.1 -884.3 L641.8 -897.3 L701.2 -919.9 L778.3 -952.0 L873.0 -993.6 L985.4 -1044.7 L1115.5 -1105.4 L1263.3 -1175.5 L1428.8 -1255.2 L1579.1 -1327.2 L1714.2 -1391.3 L1834.1 -1447.6 L1938.9 -1496.2 L2028.5 -1537.0 L2102.9 -1570.0 L2162.1 -1595.2 L2206.1 -1612.6 L2245.1 -1629.0 L2279.0 -1644.3 L2307.9 -1658.6 L2331.7 -1671.9 L2350.5 -1684.2 L2364.2 -1695.4 L2372.9 -1705.6 L2376.6 -1714.7 L2379.2 -1724.1 L2380.7 -1733.6 L2381.2 -1743.4 L2380.6 -1753.3 L2378.9 -1763.4 L2376.1 -1773.8 L2372.3 -1784.3 L2367.5 -1795.0 L2360.1 -1804.7 L2350.2 -1813.3 L2337.7 -1820.9 L2322.7 -1827.4 L2305.3 -1832.9 L2285.2 -1837.3 L2262.7 -1840.6 L2237.7 -1842.9 L2215.9 -1846.5 L2197.5 -1851.6 L2182.5 -1857.9 L2170.7 -1865.7 L2162.3 -1874.8 L2157.2 -1885.3 L2155.4 -1897.1 L2157.0 -1910.3 L2162.5 -1930.0 L2171.9 -1956.2 L2185.2 -1988.9 L2202.4 -2028.2 L2223.6 -2073.9 L2248.6 -2126.2 L2277.6 -2184.9 L2310.5 -2250.2 L2344.4 -2320.6 L2379.3 -2396.1 L2415.3 -2476.8 L2452.2 -2562.6 L2490.2 -2653.4 L2529.3 -2749.5 L2569.3 -2850.6 L2610.4 -2956.9 L2644.7 -3051.4 L2672.3 -3134.3 L2693.2 -3205.4 L2707.4 -3264.7 L2714.9 -3312.4 L2715.6 -3348.3 L2709.6 -3372.6 L2696.9 -3385.0 L2687.0 -3397.1 L2680.0 -3408.6 L2675.7 -3419.6 L2674.2 -3430.2 L2675.5 -3440.2 L2679.6 -3449.8 L2686.6 -3458.9 L2696.3 -3467.6 L2707.6 -3475.7 L2720.3 -3483.4 L2734.4 -3490.5 L2750.1 -3497.2 L2767.2 -3503.4 L2785.9 -3509.1 L2806.0 -3514.4 L2827.5 -3519.1 L2851.9 -3528.5 L2879.1 -3542.4 L2909.1 -3560.9 L2941.9 -3584.1 L2977.5 -3611.8 L3015.9 -3644.1 L3057.1 -3681.1 L3101.1 -3722.6 L3139.7 -3758.9 L3172.7 -3790.1 L3200.2 -3816.0 L3222.2 -3836.8 L3238.7 -3852.4 L3249.7 -3862.7 L3255.2 -3867.9 L3255.2 -3867.9 L3259.4 -3866.3 L3267.8 -3862.9 L3280.4 -3857.9 L3297.2 -3851.2 L3318.2 -3842.9 L3343.4 -3832.8 L3372.8 -3821.1 L3406.3 -3807.8 L3437.2 -3785.7 L3465.3 -3754.9 L3490.7 -3715.5 L3513.3 -3667.4 L3533.2 -3610.6 L3550.3 -3545.1 L3564.7 -3470.9 L3576.3 -3388.0 L3592.0 -3313.0 L3611.6 -3245.9 L3635.2 -3186.7 L3662.8 -3135.3 L3694.3 -3091.8 L3729.9 -3056.2 L3769.4 -3028.4 L3812.9 -3008.5 L3860.4 -2988.9 L3911.8 -2969.6 L3967.3 -2950.5 L4026.7 -2931.6 L4090.1 -2913.1 L4157.5 -2894.8 L4228.9 -2876.7 L4304.2 -2859.0 L4376.6 -2844.2 L4446.1 -2832.5 L4512.7 -2823.9 L4576.4 -2818.2 L4637.2 -2815.6 L4695.1 -2816.1 L4750.0 -2819.6 L4802.0 -2826.1 L4851.1 -2829.4 L4897.1 -2829.7 L4940.2 -2826.7 L4980.3 -2820.7 L5017.5 -2811.4 L5051.6 -2799.1 L5082.8 -2783.6 L5111.0 -2764.9 L5135.6 -2748.6 L5156.8 -2734.6 L5174.4 -2723.0 L5188.5 -2713.6 L5199.0 -2706.7 L5206.1 -2702.0 L5209.6 -2699.7 L5209.6 -2699.7 L5209.4 -2696.9 L5209.1 -2691.3 L5208.6 -2682.9 L5207.9 -2671.7 L5207.0 -2657.8 L5206.0 -2641.0 L5204.7 -2621.4 L5203.4 -2599.1 L5200.1 -2576.0 L5195.0 -2552.2 L5188.0 -2527.6 L5179.1 -2502.2 L5168.3 -2476.2 L5155.7 -2449.3 L5141.2 -2421.8 L5124.9 -2393.4 L5110.1 -2364.0 L5096.9 -2333.3 L5085.2 -2301.6 L5075.1 -2268.7 L5066.6 -2234.6 L5059.6 -2199.4 L5054.2 -2163.1 L5050.4 -2125.6 L5049.5 -2077.9 L5051.6 -2020.0 L5056.7 -1951.9 L5064.7 -1873.5 L5075.6 -1784.9 L5089.6 -1686.0 L5106.4 -1577.0 L5126.3 -1457.7 L5142.5 -1351.8 L5155.2 -1259.3 L5164.4 -1180.3 L5169.9 -1114.7 L5171.9 -1062.5 L5170.4 -1023.7 L5165.2 -998.3 L5156.5 -986.3 L5142.2 -972.0 L5122.3 -955.3 L5096.8 -936.3 L5065.6 -914.9 L5028.9 -891.2 L4986.5 -865.1 L4938.5 -836.7 L4884.9 -805.9 L4825.1 -774.7 L4758.9 -743.0 L4686.4 -711.0 L4607.7 -678.5 L4522.7 -645.7 L4431.4 -612.4 L4333.8 -578.7 L4229.9 -544.5 L4132.8 -510.9 L4042.6 -477.7 L3959.2 -445.0 L3882.7 -412.8 L3812.9 -381.1 L3750.0 -349.9 L3694.0 -319.1 L3644.7 -288.9 L3594.0 -254.3 L3541.9 -215.4 L3488.3 -172.1 L3433.2 -124.5 L3376.7 -72.6 L3318.7 -16.3 L3259.2 44.3 L3198.3 109.2 L3144.8 169.7 L3098.6 225.7 L3059.9 277.2 L3028.5 324.2 L3004.4 366.8 L2987.8 405.0 L2978.5 438.7 L2976.6 467.9 L2975.6 496.0 L2975.5 523.2 L2976.3 549.3 L2978.0 574.4 L2980.7 598.4 L2984.3 621.4 L2988.7 643.4 L2994.1 664.3 L2998.4 686.2 L3001.7 709.0 L3003.8 732.8 L3004.8 757.5 L3004.8 783.2 L3003.7 809.8 L3001.4 837.3 L2998.1 865.8 L2993.7 894.0 L2988.0 921.9 L2981.2 949.5 L2973.2 976.8 L2964.0 1003.7 L2953.6 1030.4 L2942.1 1056.7 L2929.4 1082.8 L2914.3 1106.7 L2896.9 1128.5 L2877.1 1148.1 L2854.9 1165.6 L2830.3 1181.0 L2803.4 1194.2 L2774.1 1205.3 L2742.4 1214.3 L2700.5 1221.8 L2648.2 1227.8 L2585.7 1232.3 L2512.9 1235.2 L2429.8 1236.7 L2336.4 1236.7 L2232.7 1235.2 L2118.7 1232.3 L2006.4 1231.2 L1895.7 1232.0 L1786.7 1234.8 L1679.4 1239.4 L1573.7 1246.0 L1469.6 1254.5 L1367.2 1264.9 L1266.5 1277.2 L1173.1 1287.0 L1087.2 1294.2 L1008.6 1298.8 L937.4 1301.0 L873.7 1300.5 L817.3 1297.5 L768.3 1292.0 L726.7 1283.9 L689.3 1276.0 L655.9 1268.2 L626.7 1260.7 L601.7 1253.3 L580.8 1246.1 L564.0 1239.0 L551.3 1232.2 L542.8 1225.5 L535.2 1218.1 L528.5 1210.1 L522.8 1201.5 L518.0 1192.1 L514.2 1182.2 L511.3 1171.5 L509.3 1160.2 L508.2 1148.2 L509.6 1134.5 L513.3 1119.0 L519.3 1101.8 L527.8 1082.8 L538.6 1062.0 L551.8 1039.5 L567.3 1015.2 L585.2 989.2 L602.4 963.2 L618.7 937.3 L634.3 911.5 L649.1 885.7 L663.1 860.0 L676.3 834.3 L688.8 808.8 L700.4 783.2 L710.4 759.6 L718.8 737.7 L725.5 717.7 L730.5 699.4 L733.9 683.1 L735.7 668.5 L735.8 655.8 L734.2 644.9 L731.1 634.9 L726.6 625.9 L720.5 617.9 L712.9 610.9 L703.8 604.8 L693.3 599.7 L681.2 595.6 L667.6 592.4 L649.7 592.2 L627.4 594.9 L600.7 600.5 L569.6 609.0 L534.2 620.5 L494.4 634.9 L450.2 652.2 L401.7 672.4 L358.6 691.6 L321.1 709.8 L289.0 727.0 L262.5 743.2 L241.5 758.4 L226.0 772.6 L215.9 785.7 L211.4 797.8 L208.1 810.2 L206.1 822.8 L205.3 835.6 L205.7 848.6 L207.4 861.8 L210.3 875.3 L214.4 889.0 L219.8 902.9 L227.6 917.6 L237.6 933.2 L250.0 949.6 L264.7 966.8 L281.7 984.9 L301.1 1003.8 L322.8 1023.6 L346.8 1044.2 L368.3 1064.3 L387.4 1084.0 L404.1 1103.3 L418.2 1122.1 L430.0 1140.5 L439.2 1158.4 L446.0 1175.9 L450.4 1193.0 L452.9 1209.1 L453.6 1224.2 L452.5 1238.3 L449.5 1251.4 L444.7 1263.5 L438.1 1274.6 L429.7 1284.8 L419.4 1293.9 L406.9 1303.0 L392.1 1312.2 L375.0 1321.2 L355.7 1330.3 L334.2 1339.3 L310.3 1348.4 L284.2 1357.3 L255.9 1366.3 L227.6 1374.1 L199.5 1380.7 L171.6 1386.1 L143.7 1390.3 L116.0 1393.4 L88.4 1395.2 L61.0 1395.9 L33.7 1395.4 L-7.7 1397.2 L-63.2 1401.6 L-132.7 1408.3 L-216.3 1417.4 L-314.0 1429.0 L-425.8 1443.0 L-551.6 1459.4 L-691.5 1478.2 L-817.1 1495.7 L-928.4 1511.8 L-1025.3 1526.5 L-1108.0 1539.9 L-1176.3 1551.9 L-1230.3 1562.5 L-1270.1 1571.8 L-1295.5 1579.7 L-1317.7 1586.7 L-1336.7 1592.6 L-1352.6 1597.6 L-1365.3 1601.5 L-1374.8 1604.5 L-1381.2 1606.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.4 1607.5 L-1384.5 1605.7 L-1384.8 1602.3 L-1385.3 1597.2 L-1385.9 1590.3 L-1386.7 1581.7 L-1387.6 1571.4 Z M-2136.5 1827.8 L-2148.2 1810.8 L-2153.8 1792.4 L-2153.3 1772.8 L-2146.9 1751.9 L-2134.3 1729.7 L-2115.8 1706.3 L-2091.1 1681.6 L-2060.5 1655.6 L-2023.7 1628.3 L-1987.6 1606.5 L-1951.9 1590.2 L-1916.9 1579.3 L-1882.3 1574.0 L-1848.3 1574.1 L-1814.9 1579.7 L-1782.0 1590.7 L-1749.6 1607.3 L-1720.4 1623.3 L-1694.2 1638.8 L-1671.2 1653.7 L-1651.3 1668.2 L-1634.4 1682.1 L-1620.7 1695.4 L-1610.1 1708.3 L-1602.7 1720.6 L-1601.5 1732.5 L-1606.6 1743.9 L-1617.9 1754.9 L-1635.6 1765.4 L-1659.5 1775.6 L-1689.8 1785.2 L-1726.3 1794.5 L-1769.1 1803.3 L-1807.4 1810.2 L-1841.3 1815.3 L-1870.8 1818.5 L-1895.7 1819.8 L-1916.2 1819.2 L-1932.3 1816.8 L-1943.9 1812.5 L-1951.0 1806.4 L-1958.3 1801.0 L-1965.7 1796.3 L-1973.2 1792.5 L-1980.9 1789.4 L-1988.6 1787.1 L-1996.6 1785.6 L-2004.6 1784.8 L-2012.8 1784.8 L-2020.8 1786.4 L-2028.6 1789.6 L-2036.3 1794.4 L-2043.8 1800.9 L-2051.1 1808.9 L-2058.2 1818.5 L-2065.2 1829.8 L-2071.9 1842.6 L-2077.9 1853.8 L-2083.0 1863.5 L-2087.2 1871.5 L-2090.6 1877.9 L-2093.2 1882.7 L-2094.8 1885.9 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2095.7 1887.6 L-2097.2 1885.4 L-2100.1 1881.2 L-2104.4 1874.8 L-2110.3 1866.2 L-2117.6 1855.6 L-2126.3 1842.8 Z" filter="url(#brilho)"/>
+          <path class="serra" d="M0.0 329.7 Q87.0 270.8 130.4 300.2 Q173.9 329.7 217.4 288.4 Q260.9 247.2 304.4 276.6 Q347.8 306.1 413.1 264.9 Q478.3 223.7 532.6 259.0 Q587.0 294.3 641.4 253.1 Q695.7 211.9 750.0 194.2 Q804.3 176.6 847.8 200.1 Q891.3 223.7 945.6 188.4 L1000.0 153.1"/>
+          <text class="rot-geo" x="500" y="801">Baía de Guanabara</text>
+          <text class="rot-geo" x="717" y="99">Serra dos Órgãos</text>
+          <g filter="url(#brilho)"><path class="fio" d="M165.2 506.3 Q287.6 521.1 391.3 454.5" style="--k:0"/><path class="fio-pulso" d="M165.2 506.3 Q287.6 521.1 391.3 454.5" style="--k:0"/><path class="fio" d="M391.3 454.5 Q585.0 313.3 821.7 275.5" style="--k:1"/><path class="fio-pulso" d="M391.3 454.5 Q585.0 313.3 821.7 275.5" style="--k:1"/><path class="fio" d="M391.3 454.5 Q449.4 328.3 395.7 200.2" style="--k:2"/><path class="fio-pulso" d="M391.3 454.5 Q449.4 328.3 395.7 200.2" style="--k:2"/></g>
+        </svg>
+        <button type="button" class="pino rot-baixo" data-cidade="Santa Cruz da Serra" style="left:16.52%;top:56.57%;--k:0" aria-pressed="false"><span class="pino-ponto"></span><span class="pino-nome">Santa Cruz da Serra</span></button>
+        <button type="button" class="pino" data-cidade="Piabetá" style="left:39.13%;top:50.78%;--k:1" aria-pressed="false"><span class="pino-ponto"></span><span class="pino-nome">Piabetá</span></button>
+        <button type="button" class="pino" data-cidade="Guapimirim" style="left:82.17%;top:30.78%;--k:2" aria-pressed="false"><span class="pino-ponto"></span><span class="pino-nome">Guapimirim</span></button>
+        <button type="button" class="pino" data-cidade="Petrópolis" style="left:39.57%;top:22.36%;--k:3" aria-pressed="false"><span class="pino-ponto"></span><span class="pino-nome">Petrópolis</span></button>
+      </div>
+
+      <div class="cob-card glass" id="cob-card">
+        <div class="abas" role="group" aria-label="Escolha a cidade"><button type="button" class="aba" data-cidade="Santa Cruz da Serra" aria-pressed="false">Santa Cruz da Serra</button><button type="button" class="aba" data-cidade="Piabetá" aria-pressed="false">Piabetá</button><button type="button" class="aba" data-cidade="Guapimirim" aria-pressed="false">Guapimirim</button><button type="button" class="aba" data-cidade="Petrópolis" aria-pressed="false">Petrópolis</button></div>
+        <div class="cob-info" aria-live="polite">
+          <h3 class="t3" id="cob-nome">Santa Cruz da Serra</h3>
+          <p class="cob-sub">Bairros atendidos. Toque no seu para consultar:</p>
+          <div class="bairros" id="cob-bairros"></div>
+          <a href="#consulta" class="btn btn-full" id="cob-cta" data-consultar data-cidade="Santa Cruz da Serra">Consultar em Santa Cruz da Serra</a>
+          <p class="cob-nota">Não achou seu bairro? Consulte mesmo assim: um consultor confere o seu endereço.</p>
+        </div>
+      </div>
+    </div>
+    <p class="mapa-fonte">Mapa ilustrativo. Contorno: MapSVG (CC BY 4.0).</p>
   </div>
 </section>
 
-<!-- ============ BENEFÍCIOS ============ -->
-<section class="beneficios">
+<!-- ============ VELOCIDADE ============ -->
+<section class="vel">
+  <span class="bolha b5" aria-hidden="true"></span>
   <div class="wrap">
-    <h2><span>Chega de estresse com internet lenta</span> <b>na sua casa:</b></h2>
-    <div class="ben">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/19.png" alt="" width="71" height="71" loading="lazy">
-      <p>Veja seus jogos sem perder nenhum lance;</p>
+    <div class="vel-topo">
+      <h2 class="t2">Chega de internet lenta em casa</h2>
+      <p class="lede">A tecnologia mesh espalha o sinal com força e estabilidade em qualquer canto da casa e conecta vários aparelhos ao mesmo tempo, sem perder velocidade.</p>
     </div>
-    <div class="ben">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/25.png" alt="" width="71" height="71" loading="lazy">
-      <p>Assista seus reels ou shorts com ultra velocidade;</p>
-    </div>
-    <div class="ben">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/21.png" alt="" width="71" height="71" loading="lazy">
-      <p>Realize reuniões sem travar ou perder decisões importantes.</p>
-    </div>
-    <div class="ben">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/23.png" alt="" width="71" height="71" loading="lazy">
-      <p>Curta aquele filme ou série sem parar na cena mais emocionante;</p>
-    </div>
+    <div class="peq vel-cards">
+        <figure class="foto-card"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/controle.webp" alt="Controle de videogame sobre a mesa" width="900" height="830" loading="lazy"><figcaption class="glass">Jogue do início ao fim da partida, sem queda</figcaption></figure>
+        <figure class="foto-card"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/familia.webp" alt="Família usando celular, videogame e tablet ao mesmo tempo" width="880" height="610" loading="lazy"><figcaption class="glass">A família toda online ao mesmo tempo</figcaption></figure>
+        <figure class="foto-card"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/estudante.webp" alt="Estudante assistindo aula no notebook" width="880" height="600" loading="lazy"><figcaption class="glass">Aula e reunião ao vivo sem travar</figcaption></figure>
+        <figure class="foto-card"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/upload.webp" alt="Notebook enviando arquivos para a nuvem" width="880" height="875" loading="lazy"><figcaption class="glass">Upload de verdade pra quem trabalha de casa</figcaption></figure>
+      </div>
   </div>
 </section>
 
 <!-- ============ DEPOIMENTOS ============ -->
 <section class="depo">
+  <span class="bolha b6" aria-hidden="true"></span>
   <div class="wrap">
-    <h2>O que nossos clientes estão dizendo?</h2>
-    <div class="depo-list">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/31.png" alt="Depoimento de cliente: Pura verdade, super recomendo. Tatiane Brito" width="1060" height="407" loading="lazy">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/29.png" alt="Depoimento de cliente: Tem 3 meses que eu mudei a minha internet pra Fibralink e estou amando. Vaninha Teixeira" width="1060" height="407" loading="lazy">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/27.png" alt="Depoimento de cliente: Internet top faço minhas lives tranquilo. Marcos Jacy De Oliveira" width="1060" height="407" loading="lazy">
+    <div class="topo"><h2 class="t2">Quem já é Fibralink</h2></div>
+    <div class="depo-grid">
+      <figure class="foto-card depo-foto"><img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/amigos.webp" alt="Amigos comemorando em frente ao computador" width="800" height="909" loading="lazy"><figcaption class="glass">Mais de 10 anos conectando o Rio de Janeiro</figcaption></figure>
+      <figure><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Pura verdade, super recomendo.”</blockquote><figcaption>Tatiane Brito</figcaption></figure>
+      <figure><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Tem 3 meses que eu mudei a minha internet pra Fibralink e estou amando. Acabou o stress!”</blockquote><figcaption>Vaninha Teixeira</figcaption></figure>
+      <figure><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Internet top, faço minhas lives tranquilo.”</blockquote><figcaption>Marcos Jacy De Oliveira</figcaption></figure>
     </div>
-  </div>
-</section>
-
-<!-- ============ MESH ============ -->
-<section class="mesh">
-  <div class="wrap">
-    <h2>A tecnologia mesh te entrega mais velocidade de Internet:</h2>
-    <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/34.png" alt="Casa conectada com tecnologia mesh" width="577" height="543" loading="lazy">
-    <div class="txt">
-      <p>Uma rede inteligente que garante conexão forte, estável e rápida em qualquer canto da sua casa.</p>
-      <p>Com a Fibralink, você conecta múltiplos dispositivos sem perder velocidade.</p>
-      <p>Ideal para quem precisa de uma internet rápida e confiável para trabalhar, jogar ou desfrutar de entretenimento online.</p>
-    </div>
-    <a href="#formulario" class="btn" data-plano="1 Giga + Fibralink TV" data-tv="1">QUERO CONTRATAR</a>
-  </div>
-</section>
-
-<!-- ============ EMPRESARIAL ============ -->
-<section class="emp">
-  <div class="wrap">
-    <h2>Conheça nosso plano empresarial</h2>
-    <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/44.png" alt="Equipe trabalhando em escritório" width="271" height="309" loading="lazy">
-    <div class="txt">
-      <p>Um serviço que se adapta ao crescimento da sua empresa, a Fibralink é a parceira ideal para manter sua organização sempre conectada e pronta para qualquer desafio.</p>
-      <p>Entre em contato agora e descubra como podemos ajudar a transformar a conectividade do seu negócio.</p>
-    </div>
-    <a href="#formulario" class="btn" data-plano="Plano empresarial">QUERO ESSE PLANO</a>
   </div>
 </section>
 
 <!-- ============ APP ============ -->
-<section class="app">
-  <div class="wrap">
-    <h2>Tudo que você precisa, em um só app!</h2>
+<section class="app" id="app">
+  <div class="wrap app-grid">
     <img class="foto" src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/46.png" alt="Cliente usando o app da Fibralink" width="316" height="411" loading="lazy">
-    <p class="intro">Com o aplicativo da Fibralink, você tem controle total do seu plano na palma da mão.<b>Acesso completo:</b></p>
-    <ul>
-      <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/50.png" alt="" width="55" height="55" loading="lazy"><span><b>2ª via da fatura e pagamento:</b> Realize seus pagamentos de forma rápida e segura.</span></li>
-      <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/48.png" alt="" width="55" height="55" loading="lazy"><span><b>Suporte técnico fácil:</b> Resolva tudo pelo app com nosso time de especialistas.</span></li>
-      <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/52.png" alt="" width="55" height="55" loading="lazy"><span><b>Conteúdos exclusivos:</b> Diversos conteúdos para facilitar sua experiência.</span></li>
-    </ul>
-    <div class="lojas">
-      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/54.png" alt="Google Play e App Store" width="139" height="100" loading="lazy">
-      <p><b>Disponível no Google Play e na App Store.</b></p>
+    <div>
+      <h2 class="t2">Tudo do seu plano em um só app</h2>
+      <p class="lede">Com o aplicativo da Fibralink, você resolve tudo pelo celular.</p>
+      <ul>
+        <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/50.png" alt="" width="55" height="55" loading="lazy"><span><b>2ª via e pagamento</b>Pague a fatura de forma rápida e segura.</span></li>
+        <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/48.png" alt="" width="55" height="55" loading="lazy"><span><b>Suporte técnico</b>Fale com nossos especialistas pelo app.</span></li>
+        <li><img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/52.png" alt="" width="55" height="55" loading="lazy"><span><b>Conteúdos exclusivos</b>Dicas pra aproveitar melhor a sua internet.</span></li>
+      </ul>
+      <div class="lojas">
+        <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/54.png" alt="Google Play e App Store" width="139" height="100" loading="lazy">
+        <p>Disponível no Google Play e na App Store.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ RODAPÉ ============ -->
-<section class="rod1"><div class="wrap"><h2>FIBRALINK | INTERNET 100% FIBRA ÓPTICA</h2></div></section>
-<footer class="rod2"><div class="wrap">Fibralink 2026 • V4 Company | Colli&amp;Co</div></footer>
+<!-- ============ EMPRESAS ============ -->
+<section class="empresas">
+  <div class="wrap">
+    <div class="emp-box">
+      <img src="https://lps.fibralink.com.br/_cdn/lps.fibralink.com.br-fibralink/1796654806/imagens/44.png" alt="" width="271" height="309" loading="lazy">
+      <div>
+        <h2 class="t3">Tem empresa? Conheça o plano empresarial</h2>
+        <p>Internet que acompanha o crescimento do seu negócio, sempre conectada e estável.</p>
+      </div>
+      <a href="#consulta" class="btn btn-linha" data-consultar data-plano="Plano empresarial">Falar sobre o plano empresarial</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HORIZONTE ============ -->
+<div class="horizonte-wrap"><section class="horizonte" id="horizonte">
+  <span class="sol" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2 class="t2">Chega no seu endereço?<br>Descubra em 30 segundos.</h2>
+    <p class="lede">Informe sua cidade e bairro e um consultor te responde no WhatsApp.</p>
+    <div class="acao"><a href="#consulta" class="btn" data-consultar>Consultar agora</a></div>
+  </div>
+</section></div>
+
+<footer>
+  <div class="wrap">
+    <img src="https://cdn.jsdelivr.net/gh/RafaCamargoo/fibralink@49faa08/assets/logo.webp" alt="Fibralink" width="216" height="145" loading="lazy">
+    <p class="t">Fibralink | Internet 100% fibra óptica</p>
+    <p>Fibralink 2026 • V4 Company | Colli&amp;Co</p>
+  </div>
+</footer>
+
+<!-- Barra fixa no celular -->
+<div class="barra" id="barra">
+  <div class="txt"><b>1 Giga + Fibralink TV</b>R$ 99,90 + R$ 39,90/mês</div>
+  <a href="#consulta" class="btn" data-consultar data-plano="1 Giga + Fibralink TV" data-tv="1">Consultar</a>
+</div>
+
+<!-- Janela do formulário -->
+<dialog class="janela" id="janela" aria-label="Consultar disponibilidade">
+  <button class="fechar" type="button" id="fechar" aria-label="Fechar">×</button>
+  <div class="rolagem" id="janela-slot">
+      <div class="card" id="consulta">
+        <div class="flag">Consulte em 30 segundos</div>
+        <h3>Chega no seu endereço?</h3>
+        <p class="lead">Preencha e fale direto com um consultor no WhatsApp.</p>
+        <form id="lead-form" novalidate>
+          <div class="plano-pill" id="plano-pill"><span>Plano: <b id="plano-pill-txt"></b></span><button type="button" id="plano-limpa">trocar</button></div>
+          <input type="hidden" name="plano_interesse" id="plano_interesse" value="">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="telefone">WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" inputmode="numeric" maxlength="15" placeholder="(21) 91234-5678" autocomplete="tel" required>
+          </div>
+          <div class="campo">
+            <label for="ja-cliente">Você já é cliente?</label>
+            <select id="ja-cliente" name="ja_cliente" required>
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option value="Sim">Sim</option>
+              <option value="Não">Não</option>
+            </select>
+          </div>
+          <div class="bloco-cliente" id="bloco-cliente" hidden>
+            <p class="texto-cliente">Como você já é nosso cliente, vamos te direcionar direto para o suporte ao cliente.</p>
+            <a class="btn-whatsapp" id="btn-suporte-whatsapp" href="#" target="_blank" rel="noopener">Falar com o suporte no WhatsApp</a>
+          </div>
+          <div class="bloco-novo-lead" id="bloco-novo-lead" hidden>
+            <div class="campo">
+              <label for="cidade">Cidade</label>
+              <select id="cidade" name="cidade" required>
+                <option value="" disabled selected>Selecione a cidade</option>
+                <option value="Petrópolis">Petrópolis</option>
+                <option value="Santa Cruz da Serra">Santa Cruz da Serra</option>
+                <option value="Guapimirim">Guapimirim</option>
+                <option value="Piabetá">Piabetá</option>
+              </select>
+            </div>
+            <div class="campo" id="campo-bairro" hidden></div>
+            <label class="tv-opt" id="tv-opt">
+              <input type="checkbox" id="interesse-tv" value="Sim">
+              <span class="sw" aria-hidden="true"></span>
+              <span class="txt"><b>Também quero os canais do Watch</b><small>Opcional · + R$ 39,90/mês, com a internet de 600 Mega ou 1 Giga</small></span>
+            </label>
+            <button type="submit" class="btn-enviar">Conversar com o consultor no WhatsApp</button>
+          </div>
+        </form>
+        <p class="legal">Seus dados são usados só para o atendimento da Fibralink.</p>
+      </div>
+  </div>
+</dialog>
 
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBWKL635" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script>
-/* ===== Grade de canais da Fibralink TV (Power Elite WBD) ===== */
 (function(){
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mouseFino = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var $ = function(s, c){ return (c||document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* ---------- Quebra de texto em palavras ---------- */
+  function palavras(el, marcaDestaque){
+    var i = 0;
+    (function q(node, dest){
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if (n.nodeType === 3){
+          var frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(p){
+            if (!p) return;
+            if (/^\s+$/.test(p)){ frag.appendChild(document.createTextNode(p)); return; }
+            var s = document.createElement('span'); s.className = 'w' + (dest ? ' dest' : ''); s.style.setProperty('--i', i++); s.textContent = p; frag.appendChild(s);
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1){ q(n, dest || (marcaDestaque && n.hasAttribute('data-d'))); }
+      });
+    })(el, false);
+    return $$('.w', el);
+  }
+  palavras($('#h1'));
+  var frasePal = palavras($('#frase'), true);
+
+  /* ---------- Abertura ---------- */
+  var intro = $('#intro');
+  function comeca(){ document.documentElement.classList.add('pronto'); }
+  if (reduz){ intro.remove(); comeca(); }
+  else {
+    setTimeout(function(){ intro.classList.add('sai'); setTimeout(comeca, 250); setTimeout(function(){ intro.remove(); }, 850); }, 1750);
+  }
+
+  /* ---------- Menu e barra fixa ---------- */
+  var nav = $('#nav'), barra = $('#barra'), hero = $('.hero'), formSlot = $('.hero-acoes');
+  var vh = function(){ return window.innerHeight; };
+
+  /* ---------- Scroll: texto que acende, cidades, horizonte ---------- */
+  var acende = $('.acende'), cobertura = $('.cobertura'), horiz = $('#horizonte'), sol = $('.sol', horiz);
+  var cidades = $$('#cidades li');
+  var progCob = 0;
+  function prog(el, ini, fim){ var r = el.getBoundingClientRect(), h = vh(); return Math.min(1, Math.max(0, (h*ini - r.top) / (h*ini - h*fim + r.height*0))); }
+  function noScroll(){
+    var y = window.scrollY;
+    nav.classList.toggle('solid', y > 40);
+    barra.classList.toggle('on', y > hero.offsetHeight * .75 && !janela.open);
+    // texto que acende: do momento em que entra (85%) até 35% da tela
+    if (!reduz){
+      var p = prog(acende, .85, .2), n = Math.round(p * frasePal.length * 1.15);
+      frasePal.forEach(function(w, k){ w.classList.toggle('on', k < n); });
+      // cobertura
+      var rc = cobertura.getBoundingClientRect();
+      progCob = Math.min(1, Math.max(0, (vh() - rc.top) / (rc.height * .9)));
+      // horizonte nascendo
+      var rh = horiz.getBoundingClientRect(), ph = Math.min(1, Math.max(0, (vh() - rh.top) / (rh.height + vh()*.2)));
+      sol.style.setProperty('--sobe', (30 - ph * 30) + '%');
+      sol.style.setProperty('--brilho', (.35 + ph * .65).toFixed(3));
+    }
+  }
+  var pend = false;
+  window.addEventListener('scroll', function(){ if (!pend){ pend = true; requestAnimationFrame(function(){ pend = false; noScroll(); }); } }, {passive:true});
+  window.addEventListener('resize', noScroll);
+  if (reduz){ frasePal.forEach(function(w){ w.classList.add('on'); }); }
+
+  /* ---------- Onda de fibra (fita de luz abaixo do hero) ---------- */
+  (function(){
+    var c = document.getElementById('onda'); if (!c) return;
+    var g = c.getContext('2d'), W = 0, H = 0, dpr = 1, vivo = false, t0 = performance.now();
+    function mede(){ var r = c.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 1.5); W = r.width; H = r.height; c.width = W*dpr; c.height = H*dpr; g.setTransform(dpr,0,0,dpr,0,0); }
+    var FITAS = [
+      {cy:.62, amp:.18, larg:.40, fase:0,   alfa:1,   vel:1},
+      {cy:.72, amp:.10, larg:.20, fase:2.6, alfa:.5,  vel:.8}
+    ];
+    function ponto(f, u, t, o){
+      var x = -W*.12 + u*W*1.24;
+      var fase = u*Math.PI*1.9 + t*.00030*f.vel + f.fase;
+      var cy = H*f.cy + Math.sin(fase)*H*f.amp + Math.sin(u*Math.PI*1.2 - t*.00016)*H*.06;
+      var giro = Math.cos(fase*.9 + t*.00024);
+      return {x:x, y:cy + o*H*f.larg*giro, g:giro};
+    }
+    function quadro(t){
+      g.globalCompositeOperation = 'source-over';
+      g.clearRect(0, 0, W, H);
+      var bg = g.createRadialGradient(W*.5, H*.55, 0, W*.5, H*.55, W*.6);
+      bg.addColorStop(0, 'rgba(30,96,202,.30)'); bg.addColorStop(1, 'rgba(2,13,58,0)');
+      g.globalCompositeOperation = 'lighter';
+      var SEG = W < 640 ? 90 : 160, FIOS = W < 640 ? 14 : 22;
+      FITAS.forEach(function(f){
+        // corpo de vidro: quadriláteros, mais claros onde a fita fica de lado
+        var a0 = ponto(f, 0, t, -.5), b0 = ponto(f, 0, t, .5);
+        for (var k = 1; k <= SEG; k++){
+          var u = k/SEG, a1 = ponto(f, u, t, -.5), b1 = ponto(f, u, t, .5);
+          var lado = 1 - Math.abs(a1.g);             // 1 = fita de perfil
+          var frente = a1.g > 0;                     // qual face aparece
+          var luz = Math.round(45 + 40*lado);
+          g.fillStyle = 'hsla(212,100%,' + luz + '%,' + ((.08 + .30*lado*lado) * f.alfa).toFixed(3) + ')';
+          g.beginPath(); g.moveTo(a0.x, a0.y); g.lineTo(a1.x, a1.y); g.lineTo(b1.x, b1.y); g.lineTo(b0.x, b0.y); g.closePath(); g.fill();
+          a0 = a1; b0 = b1;
+        }
+        // fios internos (textura de fibra)
+        g.lineWidth = 1;
+        for (var i = 1; i < FIOS; i++){
+          var o = i/FIOS - .5;
+          g.beginPath();
+          for (var k2 = 0; k2 <= SEG; k2 += 2){ var q = ponto(f, k2/SEG, t, o); if (k2) g.lineTo(q.x, q.y); else g.moveTo(q.x, q.y); }
+          g.strokeStyle = 'rgba(120,190,255,' + (.05 * f.alfa).toFixed(3) + ')'; g.stroke();
+        }
+        // bordas com brilho: azul-gelo de um lado, amarelo Fibralink do outro
+        [[-.5, 'rgba(185,215,255,', 'rgba(120,170,255,.8)'], [.5, 'rgba(185,215,255,', 'rgba(120,170,255,.8)']].forEach(function(b){
+          g.beginPath();
+          for (var k3 = 0; k3 <= SEG; k3++){ var q = ponto(f, k3/SEG, t, b[0]); if (k3) g.lineTo(q.x, q.y); else g.moveTo(q.x, q.y); }
+          g.shadowBlur = 14; g.shadowColor = b[2];
+          g.strokeStyle = b[1] + (.8 * f.alfa).toFixed(3) + ')'; g.lineWidth = 1.8; g.stroke();
+          g.shadowBlur = 0;
+        });
+      });
+    }
+    function laco(t){ if (!vivo) return; quadro(t - t0); requestAnimationFrame(laco); }
+    mede(); window.addEventListener('resize', function(){ mede(); if (!vivo) quadro(9000); });
+    var calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (calmo || !('IntersectionObserver' in window)) quadro(9000);
+    else new IntersectionObserver(function(e){ vivo = e[0].isIntersecting; if (vivo) requestAnimationFrame(laco); }).observe(c);
+  })();
+
+  /* ---------- Faixas de canais ---------- */
+  var l1 = ['Premiere','SporTV','ESPN','Telecine','Globo','TNT','Multishow','GNT','Discovery','Megapix','CNN Brasil','Combate','BandSports','HGTV','Universal TV','Gloob'];
+  var l2 = ['ge tv','TNT Séries','Space','AMC','SBT','Band','Record TV','Food Network','Animal Planet','Discovery Kids','Manual do Mundo','TCM','Studio Universal','Sony One','Universal+','BIS'];
+  function enche(id, lista){ $('#' + id).innerHTML = lista.concat(lista).map(function(n){ return '<span>' + n + '</span>'; }).join(''); }
+  enche('mq1', l1); enche('mq2', l2);
+  enche('mq0', ['Premiere','SporTV','ESPN','Telecine','Globo','TNT','Multishow','GNT','Discovery','Megapix','CNN Brasil','Combate']);
+
+  /* ---------- Grade de canais (Power Elite WBD) ---------- */
   var GRADE = [
     {t:'Esportes', c:['Premiere 1 a 8','SporTV','SporTV 2','SporTV 3','ge tv','ESPN','ESPN 2','ESPN 3','ESPN 4','ESPN 5','ESPN 6','BandSports','Combate','N Sports','N Sports+*']},
     {t:'Filmes e séries', c:['Telecine Premium*','Telecine Action*','Telecine Pipoca*','Telecine Fun*','Telecine Touch*','Telecine Cult*','Megapix*','AMC*','Film&Arts*','Globoplay Novelas*','Universal TV','Universal Reality','Universal Premiere','Studio Universal','USA','Adult Swim','TNT','TNT Séries','TNT Novelas','TCM','Space']},
@@ -657,49 +1198,90 @@
     {t:'Infantil', c:['Gloob*','Gloobinho*','Moonbug*','Discovery Kids','Dumdum']},
     {t:'Sob demanda', c:['Sony One','Universal+','W Collection','Edye','Itaú Cultural Play','Xpeed']}
   ];
-  var tabs = document.getElementById('tabs'), panels = document.getElementById('panels');
+  var tabs = $('#tabs'), panels = $('#panels');
   GRADE.forEach(function(g, i){
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'tab'; b.textContent = g.t;
-    b.setAttribute('role','tab'); b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+    b.type = 'button'; b.className = 'tab'; b.textContent = g.t; b.id = 'tab' + i;
+    b.setAttribute('role','tab'); b.setAttribute('aria-selected', i === 0 ? 'true' : 'false'); b.setAttribute('aria-controls','panel' + i);
     var p = document.createElement('div');
-    p.className = 'panel' + (i === 0 ? ' on' : ''); p.setAttribute('role','tabpanel');
+    p.className = 'panel' + (i === 0 ? ' on' : ''); p.id = 'panel' + i; p.setAttribute('role','tabpanel'); p.setAttribute('aria-labelledby','tab' + i);
     g.c.forEach(function(nome){
-      var vod = nome.slice(-1) === '*';
-      var s = document.createElement('span'); s.className = 'ch';
-      s.textContent = vod ? nome.slice(0, -1) : nome;
+      var vod = nome.slice(-1) === '*', s = document.createElement('span');
+      s.className = 'ch'; s.textContent = vod ? nome.slice(0, -1) : nome;
       if (vod){ var tag = document.createElement('i'); tag.textContent = 'VOD'; s.appendChild(tag); }
       p.appendChild(s);
     });
     b.addEventListener('click', function(){
-      tabs.querySelectorAll('.tab').forEach(function(x){ x.setAttribute('aria-selected','false'); });
-      panels.querySelectorAll('.panel').forEach(function(x){ x.classList.remove('on'); });
+      $$('.tab', tabs).forEach(function(x){ x.setAttribute('aria-selected','false'); });
+      $$('.panel', panels).forEach(function(x){ x.classList.remove('on'); });
       b.setAttribute('aria-selected','true'); p.classList.add('on');
     });
     tabs.appendChild(b); panels.appendChild(p);
   });
+
+  /* ---------- Tilt dos planos (só com mouse) ---------- */
+  if (mouseFino && !reduz){
+    $$('.tilt').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect(), x = (e.clientX - r.left)/r.width, y = (e.clientY - r.top)/r.height;
+        card.classList.add('on');
+        card.style.transform = 'rotateY(' + ((x - .5) * 12) + 'deg) rotateX(' + ((.5 - y) * 10) + 'deg)';
+        card.style.setProperty('--gx', (x*100) + '%'); card.style.setProperty('--gy', (y*100) + '%');
+      });
+      card.addEventListener('pointerleave', function(){ card.classList.remove('on'); card.style.transform = ''; });
+    });
+  }
+
+  /* ---------- Janela do formulário ---------- */
+  var janela = $('#janela'), jSlot = $('#janela-slot'), card = $('#consulta');
+  var planoInput = $('#plano_interesse'), pill = $('#plano-pill'), pillTxt = $('#plano-pill-txt');
+  var interesseTv = $('#interesse-tv'), tvOpt = $('#tv-opt');
+  function setTv(on){ interesseTv.checked = !!on; tvOpt.classList.toggle('on', !!on); }
+  interesseTv.addEventListener('change', function(){ setTv(interesseTv.checked); });
+  $('#plano-limpa').addEventListener('click', function(){ planoInput.value = ''; pill.classList.remove('on'); });
+
+  function heroVisivel(){ return false; }
+  function abre(){
+    if (typeof janela.showModal !== 'function'){ card.scrollIntoView({behavior:'smooth', block:'center'}); return; }
+    jSlot.appendChild(card); janela.showModal(); barra.classList.remove('on');
+    setTimeout(function(){ var n = $('#nome'); if (n && !n.value) n.focus(); }, 60);
+  }
+  janela.addEventListener('close', function(){ noScroll(); });
+  $('#fechar').addEventListener('click', function(){ janela.close(); });
+  janela.addEventListener('click', function(e){ if (e.target === janela) janela.close(); });
+
+  $$('[data-consultar]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      window.__cidadePre = a.dataset.cidade || ''; window.__bairroPre = a.dataset.bairro || '';
+      if (window.__aplicaCidade) window.__aplicaCidade();
+      if (a.dataset.plano){
+        planoInput.value = a.dataset.plano; pillTxt.textContent = a.dataset.plano; pill.classList.add('on');
+        if (a.dataset.tv) setTv(true);
+        if (a.dataset.plano === 'Plano empresarial') setTv(false);
+      }
+      e.preventDefault();
+      if (heroVisivel() && !janela.open){ card.scrollIntoView({behavior: reduz ? 'auto' : 'smooth', block:'center'}); setTimeout(function(){ $('#nome').focus({preventScroll:true}); }, 500); }
+      else abre();
+    });
+  });
+
+  noScroll();
 })();
 
-/* ===== Formulário: mesmo script da LP atual + plano escolhido + interesse no Watch ===== */
+/* ===== Formulário: mesmo fluxo da LP atual e da referência ===== */
 (() => {
   const WHATSAPP_SUPORTE = '558007505596';
-
-  // WhatsApp comercial da FibraLink — recebe quem concluiu o cadastro (fluxo "não é cliente")
   const WHATSAPP_COMERCIAL = '558007505596';
-
-  // Mesmos webhooks da LP atual (n8n): teste + produção
   const WEBHOOK_URLS = [
     'https://automation.opscap.collieassociados.com/webhook-test/form-novo',
     'https://automation.opscap.collieassociados.com/webhook/form-novo',
   ];
-
   const BAIRROS_POR_CIDADE = {
     'Petrópolis': ['Alto da Serra', 'Bingen', 'Cascatinha', 'Castelânea', 'Castrioto', 'Centro', 'Duarte da Silveira', 'Floresta', 'Independência', 'Itamarati', 'Mosela', 'Quarteirão Ingelheim', 'Quissamã', 'Quitandinha', 'Retiro', 'Siméria', 'São Sebastião', 'Valparaíso', 'Vila Felipe'],
     'Santa Cruz da Serra': ['Barro Branco', 'Parada Angélica', 'Parada Morabi', 'Parque Eldorado', 'Santa Cruz da Serra', 'Saracuruna'],
     'Guapimirim': ['Bairro Ideal', 'Bananal', 'Caneca Fina', 'Capim', 'Centro', 'Cotia', 'Iconha', 'Jardim Guapimirim', 'Limoeiro', 'Paiol', 'Parada Ideal', 'Parada Modelo', 'Parque Fleixal', 'Praça Niterói', 'Quinta Mariana', 'Serra da Caneca Fina', 'Vale do Jequitibá'],
     'Piabetá': ['Cachoeira Grande', 'Citrolândia', 'Fragoso', 'Inhomirim', 'Jardim Nazareno', 'Limeira', 'Meio da Serra', 'Parque Caçula', 'Pau Grande', 'Piabetá', "Rio d'Ouro", 'Vila Felipe', 'Vila Inhomirim'],
   };
-
   const form = document.getElementById('lead-form');
   const telefoneInput = document.getElementById('telefone');
   const jaClienteSelect = document.getElementById('ja-cliente');
@@ -709,32 +1291,11 @@
   const campoBairro = document.getElementById('campo-bairro');
   const btnSuporteWhatsapp = document.getElementById('btn-suporte-whatsapp');
   const interesseTv = document.getElementById('interesse-tv');
-  const tvOpt = document.getElementById('tv-opt');
-  const planoInput = document.getElementById('plano_interesse');
-  const planoPill = document.getElementById('plano-pill');
-  const planoPillTxt = document.getElementById('plano-pill-txt');
 
   const params = new URLSearchParams(window.location.search);
   const utms = {};
-  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'].forEach(k => {
-    if (params.get(k)) utms[k] = params.get(k);
-  });
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'].forEach(k => { if (params.get(k)) utms[k] = params.get(k); });
 
-  // Toggle visual do Watch
-  interesseTv.addEventListener('change', () => tvOpt.classList.toggle('on', interesseTv.checked));
-
-  // Botões da página levam o plano escolhido para o formulário
-  document.querySelectorAll('[data-plano]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      planoInput.value = btn.dataset.plano;
-      planoPillTxt.textContent = btn.dataset.plano;
-      planoPill.classList.add('on');
-      if (btn.dataset.tv) { interesseTv.checked = true; tvOpt.classList.add('on'); }
-      if (btn.dataset.plano === 'Plano empresarial') { interesseTv.checked = false; tvOpt.classList.remove('on'); }
-    });
-  });
-
-  // Máscara de telefone
   telefoneInput.addEventListener('input', () => {
     let v = telefoneInput.value.replace(/\D/g, '').slice(0, 11);
     if (v.length > 10) v = v.replace(/^(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
@@ -744,7 +1305,6 @@
     telefoneInput.value = v;
   });
 
-  // Já é cliente? -> suporte OU cidade/bairro
   jaClienteSelect.addEventListener('change', () => {
     const ehCliente = jaClienteSelect.value === 'Sim';
     blocoCliente.hidden = !ehCliente;
@@ -757,101 +1317,88 @@
       cidadeSelect.value = '';
       campoBairro.hidden = true;
       campoBairro.innerHTML = '';
+      aplicaCidade();
     }
   });
 
-  // Cidade -> bairros
   cidadeSelect.addEventListener('change', () => {
     const cidade = cidadeSelect.value;
     campoBairro.innerHTML = '';
     campoBairro.hidden = !cidade;
     if (!cidade) return;
-
     const label = document.createElement('label');
-    label.setAttribute('for', 'bairro');
-    label.textContent = 'Bairro';
+    label.setAttribute('for', 'bairro'); label.textContent = 'Bairro';
     campoBairro.appendChild(label);
-
     const select = document.createElement('select');
     select.id = 'bairro'; select.name = 'bairro'; select.required = true;
     const optionVazia = document.createElement('option');
-    optionVazia.value = ''; optionVazia.disabled = true; optionVazia.selected = true;
-    optionVazia.textContent = 'Selecione o bairro';
+    optionVazia.value = ''; optionVazia.disabled = true; optionVazia.selected = true; optionVazia.textContent = 'Selecione o bairro';
     select.appendChild(optionVazia);
     (BAIRROS_POR_CIDADE[cidade] || []).forEach(bairro => {
-      const option = document.createElement('option');
-      option.value = bairro; option.textContent = bairro;
-      select.appendChild(option);
+      const option = document.createElement('option'); option.value = bairro; option.textContent = bairro; select.appendChild(option);
     });
-    const optionOutro = document.createElement('option');
-    optionOutro.value = 'Outro'; optionOutro.textContent = 'Outro';
+    const optionOutro = document.createElement('option'); optionOutro.value = 'Outro'; optionOutro.textContent = 'Outro';
     select.appendChild(optionOutro);
     campoBairro.appendChild(select);
-
     const inputOutro = document.createElement('input');
     inputOutro.type = 'text'; inputOutro.id = 'bairro-outro'; inputOutro.name = 'bairro_outro';
     inputOutro.placeholder = 'Digite o nome do seu bairro'; inputOutro.hidden = true;
     campoBairro.appendChild(inputOutro);
-
     select.addEventListener('change', () => {
       const ehOutro = select.value === 'Outro';
-      inputOutro.hidden = !ehOutro;
-      inputOutro.required = ehOutro;
+      inputOutro.hidden = !ehOutro; inputOutro.required = ehOutro;
       if (!ehOutro) inputOutro.value = '';
     });
   });
 
-  // Envio (fluxo "não é cliente")
+  // Cidade e bairro vindos do mapa de cobertura
+  function aplicaCidade() {
+    const c = window.__cidadePre;
+    if (!c || blocoNovoLead.hidden) return;
+    cidadeSelect.value = c;
+    cidadeSelect.dispatchEvent(new Event('change'));
+    const b = window.__bairroPre, sel = document.getElementById('bairro');
+    if (b && sel) sel.value = b;
+  }
+  window.__aplicaCidade = aplicaCidade;
+  window.FIBRA_BAIRROS = BAIRROS_POR_CIDADE;
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
-
     const payload = Object.assign(Object.fromEntries(new FormData(form)), utms);
     if (payload.bairro === 'Outro' && payload.bairro_outro) payload.bairro = payload.bairro_outro;
     delete payload.bairro_outro;
-
-    // NOVO (pedido da Flávia no check-in de 15/12): interesse em TV + página de origem
     payload.interesse_tv = interesseTv.checked ? 'Sim' : 'Não';
     payload.pagina = 'lp-internet-watch';
     if (!payload.plano_interesse) delete payload.plano_interesse;
-
     if (window.dataLayer) window.dataLayer.push({ event: 'form_submit', ...payload });
-
-    await Promise.allSettled(
-      WEBHOOK_URLS.map(url => fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      }))
-    );
-
+    await Promise.allSettled(WEBHOOK_URLS.map(url => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })));
     const mensagem = interesseTv.checked
       ? 'Olá! Vim do Google LP e tenho interesse nos planos da FibraLink com os canais do Watch'
       : 'Olá! Vim do Google LP e tenho interesse nos planos da FibraLink';
-    const waLink = `https://wa.me/${WHATSAPP_COMERCIAL}?text=${encodeURIComponent(mensagem)}`;
-    window.location.href = waLink;
+    window.location.href = `https://wa.me/${WHATSAPP_COMERCIAL}?text=${encodeURIComponent(mensagem)}`;
   });
 
   form.addEventListener('input', () => {
-    if (window.dataLayer && !window.__formStarted) {
-      window.dataLayer.push({ event: 'form_start' });
-      window.__formStarted = true;
-    }
+    if (window.dataLayer && !window.__formStarted) { window.dataLayer.push({ event: 'form_start' }); window.__formStarted = true; }
   }, { once: true });
 })();
 </script>
+
 <script>
-/* ===== Animações e interações (v3) ===== */
+/* ===== v10 · animações da referência ===== */
 (function(){
   var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var mouseFino = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var $ = function(s, c){ return (c||document).querySelector(s); };
   var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+  var vh = function(){ return window.innerHeight; };
 
-  /* --- Título do hero palavra por palavra --- */
-  var h1 = document.querySelector('.hero h1');
-  if (h1 && !reduz){
+  /* 2. Títulos de seção palavra por palavra */
+  function palavras(el){
     var i = 0;
-    (function quebra(node){
+    (function q(node){
       Array.prototype.slice.call(node.childNodes).forEach(function(n){
         if (n.nodeType === 3){
           var frag = document.createDocumentFragment();
@@ -861,141 +1408,113 @@
             var s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = p; frag.appendChild(s);
           });
           n.parentNode.replaceChild(frag, n);
-        } else if (n.nodeType === 1) quebra(n);
+        } else if (n.nodeType === 1 && n.tagName !== 'BR'){ q(n); }
       });
-    })(h1);
+    })(el);
   }
+  $$('h2.t2, .grade h3').forEach(function(h){ palavras(h); h.classList.add('tw'); });
 
-  /* --- Marca os elementos que entram ao rolar --- */
+  /* 5. Entradas em sequência */
   function marca(sel, tipo, passo, base){
-    $$(sel).forEach(function(el, idx){
-      el.classList.add('rv'); if (tipo) el.classList.add(tipo);
-      el.style.setProperty('--d', ((base||0) + idx*(passo||0)) + 's');
-    });
+    $$(sel).forEach(function(el, k){ el.classList.add('rv'); if (tipo) el.classList.add(tipo); el.style.setProperty('--d', ((base||0) + k*(passo||0)).toFixed(2) + 's'); });
   }
-  marca('.hero .sub', '', 0, .55);
-  marca('.hero .preco', 'rv-z', 0, .75);
-  marca('.hero .card', 'rv-up', 0, .9);
-  marca('.selos p', 'rv-z', .12);
-  marca('.planos h2', '');
-  marca('.planos-grid .plano', 'rv-up', .15);
-  marca('.planos .obs', '');
-  marca('.tv h2', 'rv-z');
-  marca('.tv .txt', '', 0, .1);
-  marca('.destaques div', 'rv-z', .08);
-  marca('.marquee', '');
-  marca('.tv-preco', 'rv-up');
-  marca('.grade h3, .grade .hint, .tabs', '', .08);
-  marca('.n1 .t', 'rv-z'); marca('.n1 p.d', '', 0, .12);
-  marca('.beneficios h2', 'rv-l');
-  marca('.ben', 'rv-l', .1);
-  marca('.depo h2', 'rv-l');
-  $$('.depo-list img').forEach(function(el, idx){ el.classList.add('rv', idx % 2 ? 'rv-r' : 'rv-l'); el.style.setProperty('--d', (idx*.12)+'s'); });
-  marca('.mesh h2', ''); marca('.mesh img', 'rv-z'); marca('.mesh .txt p', '', .1); 
-  marca('.emp h2', ''); marca('.emp img', 'rv-r'); marca('.emp .txt p', '', .1);
-  marca('.app h2', ''); marca('.app .foto', 'rv-z'); marca('.app .intro', ''); marca('.app li', 'rv-l', .12); marca('.lojas', 'rv-z');
-  marca('section:not(.hero) .btn', 'rv-z', 0, .1);
-  marca('.rod1 h2', 'rv-z');
-  $$('.ben').forEach(function(el, idx){ el.querySelector('img').style.setProperty('--i', idx); });
+  marca('.acende .rotulo'); marca('.acende .fonte', '', 0, .2);
+  marca('section:not(.hero) .topo .lede', '', 0, .35);
+  marca('.planos-grid .plano', 'rv-z', .15, .2);
+  marca('.planos .obs', '', 0, .2);
+  marca('.bento div', '', .1, .1);
+  marca('.marquee', '', 0, .2);
+  marca('.tv-preco', 'rv-z', 0, .1);
+  marca('.tabs', '', 0, .2);
+  
+  marca('.vel .grande', 'rv-z', 0, .1);
+  marca('.vel .peq figure', '', .1, .25); marca('.acende-foto', 'rv-z', 0, .2); marca('.depo-foto', 'rv-z');
+  marca('.depo figure', '', .12, .15);
+  marca('.app .foto', 'rv-z');
+  marca('.app li', '', .12, .3);
+  marca('.lojas', '', 0, .5);
+  marca('.emp-box', 'rv-z');
+  marca('section:not(.hero) .acao', '', 0, .45);
 
-  /* --- Contadores --- */
-  function conta(el){
-    var fim = +el.dataset.count, t0 = null, dur = 1400;
-    function passo(t){ if (!t0) t0 = t; var p = Math.min((t - t0)/dur, 1); el.textContent = Math.round(fim * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); }
-    el.textContent = '0'; requestAnimationFrame(passo);
-  }
-
-  if ('IntersectionObserver' in window && !reduz){
+  var alvos = $$('.tw, .rv, .plano');
+  if (reduz || !('IntersectionObserver' in window)) alvos.forEach(function(el){ el.classList.add('in'); });
+  else {
     var io = new IntersectionObserver(function(ents){
-      ents.forEach(function(e){
-        if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        $$('[data-count]', e.target).forEach(function(c){ if (!c.dataset.done){ c.dataset.done = 1; conta(c); } });
-        io.unobserve(e.target);
-      });
-    }, {threshold:.14, rootMargin:'0px 0px -6% 0px'});
-    $$('.rv').forEach(function(el){ io.observe(el); });
-  } else {
-    $$('.rv').forEach(function(el){ el.classList.add('in'); });
+      ents.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.18, rootMargin:'0px 0px -8% 0px'});
+    alvos.forEach(function(el){ io.observe(el); });
   }
 
-  /* --- Faixas de canais correndo --- */
-  var linha1 = ['Premiere','SporTV','ESPN','Telecine','Globo','TNT','Multishow','GNT','Discovery','Megapix','CNN Brasil','Combate','BandSports','HGTV','Universal','Gloob'];
-  var linha2 = ['ge tv','TNT Séries','Space','AMC','SBT','Band','Record TV','Food Network','Animal Planet','Discovery Kids','Manual do Mundo','TCM','Studio Universal','Sony One','Universal+','BIS'];
-  function enche(id, lista){
-    var el = document.getElementById(id); if (!el) return;
-    var html = lista.concat(lista).map(function(n){ return '<span>' + n + '</span>'; }).join('');
-    el.innerHTML = html;
-  }
-  enche('mq1', linha1); enche('mq2', linha2);
-
-  /* --- Chips da grade entram em sequência ao trocar de aba --- */
-  function numera(){ $$('.panel').forEach(function(p){ $$('.ch', p).forEach(function(c, k){ c.style.setProperty('--i', k); }); }); }
-  numera();
-
-  /* --- Barra de progresso + parallax leve no scroll --- */
-  var bar = document.getElementById('progress'), hero = document.querySelector('.hero'), ticking = false;
-  function onScroll(){
-    var h = document.documentElement, max = h.scrollHeight - h.clientHeight, y = h.scrollTop || document.body.scrollTop;
-    bar.style.transform = 'scaleX(' + (max > 0 ? y/max : 0) + ')';
-    if (!reduz && y < 1200) hero.style.backgroundPosition = 'center calc(50% + ' + (y * .25) + 'px)';
-    ticking = false;
-  }
-  window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
-  onScroll();
-
-  if (reduz) return;
-
-  /* --- Luz que segue o mouse/dedo no hero e na seção da TV --- */
-  function luz(sec){
-    if (!sec) return;
-    function move(x, y){ var r = sec.getBoundingClientRect(); sec.style.setProperty('--mx', (x - r.left) + 'px'); sec.style.setProperty('--my', (y - r.top) + 'px'); }
-    sec.addEventListener('pointermove', function(e){ move(e.clientX, e.clientY); });
-    sec.addEventListener('touchmove', function(e){ var t = e.touches[0]; move(t.clientX, t.clientY); }, {passive:true});
-  }
-  luz(hero); luz(document.querySelector('.tv'));
-
-  if (!mouseFino){
-    /* No celular: luz do hero passeia sozinha */
-    var a = 0;
-    (function vaga(){ a += .008; hero.style.setProperty('--mx', (50 + Math.cos(a)*35) + '%'); hero.style.setProperty('--my', (35 + Math.sin(a*1.3)*20) + '%'); requestAnimationFrame(vaga); })();
-    return;
-  }
-
-  /* --- Desktop: parallax do rapaz e das imagens com o mouse --- */
-  var guy = document.querySelector('.hero .guy');
-  hero.addEventListener('pointermove', function(e){
-    var r = hero.getBoundingClientRect(), dx = (e.clientX - r.left)/r.width - .5, dy = (e.clientY - r.top)/r.height - .5;
-    if (guy) guy.style.transform = 'translate(' + (dx * -24) + 'px,' + (dy * -14) + 'px)';
-  });
-  $$('.mesh, .emp, .app').forEach(function(sec){
-    var img = sec.querySelector('.mesh img, .emp img, .app .foto');
-    sec.addEventListener('pointermove', function(e){
-      var r = sec.getBoundingClientRect(), dx = (e.clientX - r.left)/r.width - .5, dy = (e.clientY - r.top)/r.height - .5;
-      img.style.translate = (dx * 18) + 'px ' + (dy * 14) + 'px';
+  /* 4. Seções empilhando */
+  var pilha = ['.hero', '.acende', '.planos', '.tv', '.cobertura', '.vel', '.depo', '.app'].map(function(s){ return $(s); }).filter(Boolean);
+  function ajustaPilha(){
+    pilha.forEach(function(sec, k){
+      sec.classList.add('pilha');
+      sec.style.zIndex = 3 + k;
+      var h = sec.offsetHeight;
+      sec.style.setProperty('--fix', Math.min(0, vh() - h) + 'px');
     });
-    sec.addEventListener('pointerleave', function(){ img.style.translate = '0 0'; });
-  });
+  }
+  /* empilhamento desligado na v12 */
 
-  /* --- Tilt 3D + reflexo nos cards de plano --- */
-  $$('.plano .tilt').forEach(function(card){
-    card.addEventListener('pointermove', function(e){
-      var r = card.getBoundingClientRect(), x = (e.clientX - r.left)/r.width, y = (e.clientY - r.top)/r.height;
-      card.classList.add('on');
-      card.style.transform = 'rotateY(' + ((x - .5) * 14) + 'deg) rotateX(' + ((.5 - y) * 12) + 'deg) scale(1.02)';
-      card.style.setProperty('--gx', (x*100) + '%'); card.style.setProperty('--gy', (y*100) + '%');
-    });
-    card.addEventListener('pointerleave', function(){ card.classList.remove('on'); card.style.transform = ''; });
-  });
+  /* 6, 7, 9. Animações ligadas ao scroll */
+  var grade = $('.grade'), horiz = $('#horizonte'), nav = $('#nav');
+  function entre(a){ return Math.min(1, Math.max(0, a)); }
+  function scroll(){
+    nav.classList.toggle('solid', window.scrollY > 40);
+    if (reduz) return;
+    var h = vh();
+    // grade: card cresce até o tamanho final
+    var rg = grade.getBoundingClientRect(), pg = entre((h - rg.top) / (h * .7));
+    grade.style.transform = 'scale(' + (.86 + pg * .14).toFixed(3) + ')';
+    // chamada final: painel cresce enquanto o sol nasce
+    var rh = horiz.getBoundingClientRect(), ph = entre((h - rh.top) / (h * .8));
+    horiz.style.transform = 'scale(' + (.88 + ph * .12).toFixed(3) + ')';
+  }
+  var pend = false;
+  window.addEventListener('scroll', function(){ if (!pend){ pend = true; requestAnimationFrame(function(){ pend = false; scroll(); }); } }, {passive:true});
+  window.addEventListener('resize', scroll);
+  scroll();
 
-  /* --- Botões magnéticos --- */
-  $$('.btn').forEach(function(b){
-    b.addEventListener('pointermove', function(e){
-      var r = b.getBoundingClientRect();
-      b.style.translate = ((e.clientX - r.left - r.width/2) * .12) + 'px ' + ((e.clientY - r.top - r.height/2) * .25) + 'px';
-    });
-    b.addEventListener('pointerleave', function(){ b.style.translate = '0 0'; });
+  if (!mouseFino || reduz) return;
+
+  /* 10. Luz que acompanha o mouse nos cards */
+  $$('.bento div, .vel .grande, .depo figure:not(.foto-card), .emp-box, .tv-preco, .pc-body, .grade, .app ul').forEach(function(el){
+    el.classList.add('spot');
+    el.addEventListener('pointermove', function(e){ var r = el.getBoundingClientRect(); el.style.setProperty('--sx', (e.clientX - r.left) + 'px'); el.style.setProperty('--sy', (e.clientY - r.top) + 'px'); });
   });
+})();
+</script>
+
+<script>
+/* ===== v16 · cobertura: mapa da região com cidades clicáveis ===== */
+(function(){
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var BAIRROS = window.FIBRA_BAIRROS || {};
+  var reg = document.getElementById('regiao'), costa = document.getElementById('costa');
+  var botoes = Array.prototype.slice.call(document.querySelectorAll('.regiao [data-cidade]:not(#cob-cta)'));
+  var nome = document.getElementById('cob-nome'), lista = document.getElementById('cob-bairros'), cta = document.getElementById('cob-cta');
+
+  function escolhe(c){
+    botoes.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.cidade === c ? 'true' : 'false'); });
+    nome.textContent = c;
+    cta.dataset.cidade = c; cta.textContent = 'Consultar em ' + c;
+    lista.innerHTML = '';
+    (BAIRROS[c] || []).forEach(function(bn, k){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'bairro'; b.textContent = bn;
+      b.style.setProperty('--k', k);
+      b.addEventListener('click', function(){ cta.dataset.bairro = bn; cta.click(); delete cta.dataset.bairro; });
+      lista.appendChild(b);
+    });
+    lista.classList.remove('troca'); void lista.offsetWidth; lista.classList.add('troca');
+  }
+  botoes.forEach(function(b){ b.addEventListener('click', function(){ escolhe(b.dataset.cidade); }); });
+  escolhe('Santa Cruz da Serra');
+
+  // contorno neon desenhando quando a seção entra
+  var L = costa.getTotalLength(); costa.style.setProperty('--L', L);
+  if (reduz || !('IntersectionObserver' in window)) reg.classList.add('on');
+  else new IntersectionObserver(function(e, o){ if (e[0].isIntersecting){ reg.classList.add('on'); o.disconnect(); } }, {threshold:.3}).observe(reg);
 })();
 </script>
 </body>
